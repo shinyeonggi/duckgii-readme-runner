@@ -1,0 +1,13 @@
+[1;32m$[0m docker logs wordpress 2>&1 | tail -n 12
+Debug (bootstrap): Setting RequestsLibrary::$source to wp-core (0.016s)
+Debug (bootstrap): Setting RequestsLibrary::$class_name to \WpOrg\Requests\Requests (0.016s)
+Debug (bootstrap): Loaded WordPress (0.146s)
+Debug (hooks): Processing hook "before_run_command" with 1 callbacks (0.146s)
+Debug (hooks): On hook "before_run_command": WP_CLI\Bootstrap\RegisterDeferredCommands->add_deferred_commands() (0.146s)
+Debug (bootstrap): Running command: core install (0.146s)
+Debug (bootstrap): Resolving argument aliases: admin_pass (0.146s)
+Debug (http): HTTP GET request to https://yeoshin.42.fr/2026/12/02/%ec%95%88%eb%85%95%ed%95%98%ec%84%b8%ec%9a%94/ (0.294s)
+Debug (http): HTTP GET request to https://yeoshin.42.fr/index.php/2026/12/02/%ec%95%88%eb%85%95%ed%95%98%ec%84%b8%ec%9a%94/ (0.301s)
+sh: 1: /usr/sbin/sendmail: not found
+Success: WordPress installed successfully.
+Success: Created user 2.

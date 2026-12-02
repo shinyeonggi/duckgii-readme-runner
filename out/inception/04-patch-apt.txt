@@ -1,0 +1,12 @@
+[1;32m$[0m for f in srcs/requirements/*/Dockerfile; do sed -i "/^FROM debian:bullseye/a RUN sed -i \"s|deb.debian.org/debian-security|archive.debian.org/debian-security|\" /etc/apt/sources.list" $f; done && git diff srcs/requirements/nginx/Dockerfile
+diff --git a/srcs/requirements/nginx/Dockerfile b/srcs/requirements/nginx/Dockerfile
+index 99751a1..807df7b 100644
+--- a/srcs/requirements/nginx/Dockerfile
++++ b/srcs/requirements/nginx/Dockerfile
+@@ -1,5 +1,6 @@
+ # 베이스 이미지: Debian
+ FROM debian:bullseye
++RUN sed -i "s|deb.debian.org/debian-security|archive.debian.org/debian-security|" /etc/apt/sources.list
+ 
+ # 필수 패키지 설치
+ RUN apt-get update && apt-get install -y \

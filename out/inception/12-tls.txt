@@ -1,0 +1,6 @@
+[1;32m$[0m echo | openssl s_client -connect yeoshin.42.fr:443 -tls1_2 2>/dev/null | grep -E "^New|Protocol  :"; echo | openssl s_client -connect yeoshin.42.fr:443 -tls1_3 2>/dev/null | grep -E "^New|Protocol  :"; echo "--- TLS 1.1 시도 ---"; echo | openssl s_client -connect yeoshin.42.fr:443 -tls1_1 2>&1 | grep -iE "no protocols" | head -n 1
+New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384
+    Protocol  : TLSv1.2
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+--- TLS 1.1 시도 ---
+40070A71D07A0000:error:0A0000BF:SSL routines:tls_setup_handshake:no protocols available:../ssl/statem/statem_lib.c:155:

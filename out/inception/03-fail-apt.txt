@@ -1,0 +1,8 @@
+[1;32m$[0m docker build -t nginx-test srcs/requirements/nginx 2>&1 | grep -E "404|E: Unable|ERROR|failed to solve" | head -n 6
+#7 1.920   404  Not Found [IP: 140.248.146.132 80]
+#7 1.923   404  Not Found [IP: 140.248.146.132 80]
+#7 2.023   404  Not Found [IP: 140.248.146.132 80]
+#7 2.123   404  Not Found [IP: 140.248.146.132 80]
+#7 2.331   404  Not Found [IP: 140.248.146.132 80]
+#7 2.425   404  Not Found [IP: 140.248.146.132 80]
+grep: write error: Broken pipe

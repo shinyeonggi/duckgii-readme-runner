@@ -1,6 +1,4 @@
-[1;32m$[0m make fclean
-make clean
-make[1]: Entering directory '/home/runner/inception'
+[1;32m$[0m make clean && make > /dev/null 2>&1 && sleep 25 && docker ps --format "{{.Names}}: {{.Status}}" && curl -ks https://yeoshin.42.fr/ | grep -o "<title>[^<]*</title>"
 docker compose -f srcs/docker-compose.yaml down --rmi all
  Container nginx Stopping 
  Container nginx Stopped 
@@ -15,16 +13,14 @@ docker compose -f srcs/docker-compose.yaml down --rmi all
  Container mariadb Removing 
  Container mariadb Removed 
  Image wordpress:latest Removing 
- Image nginx:latest Removing 
  Image mariadb:latest Removing 
+ Image nginx:latest Removing 
  Network srcs_intra Removing 
  Network srcs_intra Removed 
- Image nginx:latest Removed 
  Image wordpress:latest Removed 
  Image mariadb:latest Removed 
-make[1]: Leaving directory '/home/runner/inception'
-docker volume rm mariadbDB
-mariadbDB
-docker volume rm wordpressDB
-wordpressDB
-sudo rm -rf /home/yeoshin/data
+ Image nginx:latest Removed 
+nginx: Up 25 seconds
+wordpress: Up 24 seconds
+mariadb: Up 25 seconds
+<title>YEOSHIN</title>

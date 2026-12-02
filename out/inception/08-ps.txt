@@ -1,0 +1,5 @@
+[1;32m$[0m docker ps --format "table {{.Names}}\t{{.Image}}\t{{.Status}}\t{{.Ports}}"
+NAMES       IMAGE       STATUS          PORTS
+nginx       nginx       Up 10 seconds   0.0.0.0:443->443/tcp, [::]:443->443/tcp
+wordpress   wordpress   Up 10 seconds   
+mariadb     mariadb     Up 10 seconds   3306/tcp

@@ -1,0 +1,13 @@
+[1;32m$[0m sed -i "/archive.debian.org/a RUN apt-get update && apt-get install -y php7.4-zip" srcs/requirements/wordpress/Dockerfile && git diff srcs/requirements/wordpress/Dockerfile
+diff --git a/srcs/requirements/wordpress/Dockerfile b/srcs/requirements/wordpress/Dockerfile
+index acd677a..ae53810 100644
+--- a/srcs/requirements/wordpress/Dockerfile
++++ b/srcs/requirements/wordpress/Dockerfile
+@@ -1,5 +1,7 @@
+ # 베이스 이미지: 최신 Debian
+ FROM debian:bullseye
++RUN sed -i "s|deb.debian.org/debian-security|archive.debian.org/debian-security|" /etc/apt/sources.list
++RUN apt-get update && apt-get install -y php7.4-zip
+ 
+ # 필수 패키지 업데이트 및 설치
+ RUN apt-get update && apt-get install -y \

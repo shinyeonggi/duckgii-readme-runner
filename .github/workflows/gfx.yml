@@ -1,0 +1,20 @@
+name: gfx
+on:
+  push:
+    paths: ['.github/workflows/gfx.yml', 'scripts/gfx/**']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  mac:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/gfx/mac.sh
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/gfx/linux.sh

@@ -1,0 +1,97 @@
+name: aiapp
+on:
+  push:
+    paths: ['.github/workflows/aiapp.yml', 'scripts/aiapp/**']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  rag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OUT: ${{ github.workspace }}/out/rag_starter
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: capture
+        run: |
+          source scripts/common.sh; source scripts/aiapp/bg.sh
+          mkdir -p $OUT
+          shot $OUT/01-clone.txt $HOME "git clone https://github.com/duckgii/rag_starter.git"
+          R=$HOME/rag_starter
+          shot $OUT/02-ls.txt $R "ls"
+          shot $OUT/03-venv.txt $R "python3.11 -m venv .venv && source .venv/bin/activate && python --version"
+          export PATH=$R/.venv/bin:$PATH
+          shot $OUT/04-pip.txt $R "pip install -r backend/requirements.txt"
+          shot $OUT/05-env.txt $R "cp .env.example .env && cat .env"
+          ( cd $R && /usr/bin/time -f '%e' -o /tmp/idx_time python indexer.py > /tmp/idx.log 2>&1 ); echo "indexer exit $?"
+          bg_shot $OUT/06-indexer.txt "python indexer.py" /tmp/idx.log
+          echo "elapsed_sec=$(cat /tmp/idx_time)" > $OUT/06-indexer-time.txt
+          shot $OUT/06b-ls-after.txt $R "ls -lh *.pkl"
+          ( cd $R/backend && nohup python app.py > /tmp/backend.log 2>&1 & )
+          sleep 25
+          bg_shot $OUT/07a-backend.txt "cd backend && python app.py" /tmp/backend.log
+          shot $OUT/07b-npm-install.txt $R/frontend "npm install"
+          ( cd $R/frontend && nohup npm run dev > /tmp/front.log 2>&1 & )
+          sleep 10
+          bg_shot $OUT/07c-frontend.txt "cd frontend && npm run dev" /tmp/front.log
+          mkdir -p /tmp/shooter && cd /tmp/shooter && npm init -y >/dev/null && npm i -s playwright@1 >/dev/null && npx playwright install --with-deps chromium >/dev/null 2>&1
+          cp $GITHUB_WORKSPACE/scripts/aiapp/rag_shots.mjs . && node rag_shots.mjs | tee $OUT/zz-playwright-log.txt
+          sleep 3
+          bg_shot $OUT/10-backend-after-ask.txt "cd backend && python app.py" /tmp/backend.log
+      - name: commit
+        if: always()
+        run: |
+          source scripts/common.sh
+          commit_out
+  studia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      OUT: ${{ github.workspace }}/out/study-assistant
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: capture
+        run: |
+          source scripts/common.sh; source scripts/aiapp/bg.sh
+          mkdir -p $OUT
+          shot $OUT/01-clone.txt $HOME "git clone https://github.com/duckgii/study-assistant.git"
+          A=$HOME/study-assistant
+          shot $OUT/02-node.txt $A "node -v && npm -v"
+          shot $OUT/03-npm-ci.txt $A "npm ci"
+          shot $OUT/04a-cp-env.txt $A "cp .env.example .env"
+          cat > $A/.env <<EOF
+          AUTH_URL=http://localhost:3000
+          AUTH_SECRET=$(openssl rand -base64 32)
+          AUTH_TRUST_HOST=true
+          AUTH_GOOGLE_ID=
+          AUTH_GOOGLE_SECRET=
+          GEMINI_API_KEY=
+          DATABASE_URL=file:./dev.db
+          UPLOADS_DIR=./uploads
+          ADMIN_EMAIL=
+          EOF
+          sed -i 's/^ *//' $A/.env
+          shot $OUT/04b-env.txt $A "grep -v SECRET .env"
+          shot $OUT/05-prisma-generate.txt $A "npx prisma generate"
+          shot $OUT/06-prisma-migrate.txt $A "npx prisma migrate deploy"
+          ( cd $A && nohup npm run dev > /tmp/dev.log 2>&1 & )
+          sleep 20
+          bg_shot $OUT/07-dev.txt "npm run dev" /tmp/dev.log
+          cp scripts/aiapp/studia_seed.cjs $A/ && ( cd $A && node studia_seed.cjs ) && rm $A/studia_seed.cjs
+          pip install -q reportlab && ( cd /tmp && python3 $GITHUB_WORKSPACE/scripts/aiapp/make_pdf.py ) && cp /tmp/Sorting_Algorithms_Lecture.pdf $OUT/
+          mkdir -p /tmp/shooter && cd /tmp/shooter && npm init -y >/dev/null && npm i -s playwright@1 >/dev/null && npx playwright install --with-deps chromium >/dev/null 2>&1
+          cp $GITHUB_WORKSPACE/scripts/aiapp/studia_shots.mjs . && PDF=/tmp/Sorting_Algorithms_Lecture.pdf node studia_shots.mjs | tee $OUT/zz-playwright-log.txt
+          sleep 2
+          bg_shot $OUT/14-dev-after.txt "npm run dev" /tmp/dev.log
+      - name: commit
+        if: always()
+        run: |
+          source scripts/common.sh
+          commit_out

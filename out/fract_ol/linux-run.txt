@@ -1,0 +1,44 @@
+start ./fractol Mandelbrot wid= app=scripts/gfx/linux.sh: line 35: ./fractol: No such file or directory 
+skip m-mandelbrot (no window)
+start ./fractol Julia -0.4 0.6 wid= app=scripts/gfx/linux.sh: line 35: ./fractol: No such file or directory 
+skip m-julia (no window)
+start ./fractol_bonus Mandelbrot wid= app=scripts/gfx/linux.sh: line 35: ./fractol_bonus: No such file or directory 
+skip b-mandelbrot (no window)
+skip b-mandelbrot-zoom2 (no window)
+skip b-mandelbrot-zoom6 (no window)
+start ./fractol_bonus Mandelbrot wid= app=scripts/gfx/linux.sh: line 35: ./fractol_bonus: No such file or directory 
+key 204
+key 204
+key 204
+skip b-move-left3 (no window)
+start ./fractol_bonus Mandelbrot wid= app=scripts/gfx/linux.sh: line 35: ./fractol_bonus: No such file or directory 
+key 200
+skip b-color-q (no window)
+key 201
+skip b-color-w (no window)
+key 202
+skip b-color-e (no window)
+key 203
+skip b-color-r (no window)
+key 208
+ESC: exited
+start ./fractol_bonus Julia -0.4 0.6 wid= app=scripts/gfx/linux.sh: line 35: ./fractol_bonus: No such file or directory 
+skip b-julia-1 (no window)
+start ./fractol_bonus Julia -0.8 0.156 wid= app=scripts/gfx/linux.sh: line 35: ./fractol_bonus: No such file or directory 
+skip b-julia-2 (no window)
+start ./fractol_bonus Julia 0.285 0.01 wid= app=scripts/gfx/linux.sh: line 35: ./fractol_bonus: No such file or directory 
+skip b-julia-3 (no window)
+start ./fractol_bonus Julia -0.70176 -0.3842 wid= app=scripts/gfx/linux.sh: line 35: ./fractol_bonus: No such file or directory 
+skip b-julia-4 (no window)
+start ./fractol_bonus Burning_ship wid= app=scripts/gfx/linux.sh: line 35: ./fractol_bonus: No such file or directory 
+skip b-burning (no window)
+skip b-burning-zoom3 (no window)
+/home/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/fract_ol/img:
+total 8
+drwxr-xr-x 2 runner runner 4096 Dec  2 18:30 .
+drwxr-xr-x 3 runner runner 4096 Dec  2 18:30 ..
+
+/home/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/miniRT/img:
+total 8
+drwxr-xr-x 2 runner runner 4096 Dec  2 18:30 .
+drwxr-xr-x 3 runner runner 4096 Dec  2 18:31 ..

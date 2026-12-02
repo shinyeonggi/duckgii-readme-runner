@@ -1,0 +1,6 @@
+make: Entering directory '/home/runner/fract_ol/printf'
+cc -Wall -Wextra -Werror -c ft_printf.c -o ft_printf.o 
+cc -Wall -Wextra -Werror -c print_format.c -o print_format.o 
+cc -Wall -Wextra -Werror -c print_format2.c -o print_format2.o 
+ar rc libftprintf.a ft_printf.o print_format.o print_format2.o
+make: Leaving directory '/home/runner/fract_ol/printf'

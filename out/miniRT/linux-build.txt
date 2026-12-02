@@ -1,0 +1,15 @@
+[1;32m$[0m cc -Imlx_linux mandatory/main.c mandatory/utile.c mandatory/vector/vec_div_mul.c mandatory/vector/vec_init.c mandatory/vector/vec_plus_minus.c mandatory/vector/vec_pro.c mandatory/vector/vec_utile.c mandatory/ray/cam.c mandatory/ray/ray.c mandatory/ray/light.c mandatory/ray/phong_light.c mandatory/ray/shadow.c mandatory/sphere/sphere.c mandatory/sphere/object.c mandatory/sphere/plane.c mandatory/sphere/cylinder.c mandatory/hit/hit.c -Lmlx_linux -lmlx -lXext -lX11 -lm -lz -o miniRT
+mandatory/main.c: In function ‘main’:
+mandatory/main.c:75:32: error: passing argument 2 of ‘mlx_key_hook’ from incompatible pointer type [-Wincompatible-pointer-types]
+   75 |         mlx_key_hook(vars.win, key_hook, &vars);
+      |                                ^~~~~~~~
+      |                                |
+      |                                int (*)(int,  t_vars *) {aka int (*)(int,  struct s_vars *)}
+In file included from mandatory/minirt.h:16,
+                 from mandatory/main.c:13:
+mlx_linux/mlx.h:85:44: note: expected ‘int (*)(int,  void *)’ but argument is of type ‘int (*)(int,  t_vars *)’ {aka ‘int (*)(int,  struct s_vars *)’}
+   85 | int     mlx_key_hook (void *win_ptr, int (*funct_ptr)(int keycode,void *param), void *param);
+      |                                      ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+mandatory/minirt.h:29:17: note: ‘key_hook’ declared here
+   29 | int             key_hook(int keycode, t_vars *vars);
+      |                 ^~~~~~~~

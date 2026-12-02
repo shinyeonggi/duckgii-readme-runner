@@ -1,0 +1,7 @@
+-rw-r--r-- 1 runner runner 107316 Dec  2 18:30 mlx_linux/libmlx.a
+-rw-r--r-- 1 runner runner 107316 Dec  2 18:30 mlx_linux/libmlx_Linux.a
+make[1]: Entering directory '/home/runner/mlx_linux/test'
+gcc -I/usr/include -O3 -I.. -g   -c -o main.o main.c
+gcc -o mlx-test main.o -L.. -lmlx -L/usr/include/../lib -lXext -lX11 -lm -lbsd
+make[1]: Leaving directory '/home/runner/mlx_linux/test'
+make: Leaving directory '/home/runner/mlx_linux'

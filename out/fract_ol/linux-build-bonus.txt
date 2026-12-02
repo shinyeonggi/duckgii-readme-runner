@@ -1,0 +1,31 @@
+[1;32m$[0m cc -Wall -Wextra -Werror -Imlx_linux bonus/*.c libft/libft.a printf/libftprintf.a -Lmlx_linux -lmlx -lXext -lX11 -lm -lz -o fractol_bonus
+bonus/fractol_bonus.c: In function ‘prtimage’:
+bonus/fractol_bonus.c:59:32: error: passing argument 2 of ‘mlx_key_hook’ from incompatible pointer type [-Wincompatible-pointer-types]
+   59 |         mlx_key_hook(vars.win, key_hook, &vars);
+      |                                ^~~~~~~~
+      |                                |
+      |                                int (*)(int,  t_vars *) {aka int (*)(int,  struct s_vars *)}
+In file included from bonus/fractol_bonus.h:16,
+                 from bonus/fractol_bonus.c:13:
+mlx_linux/mlx.h:85:44: note: expected ‘int (*)(int,  void *)’ but argument is of type ‘int (*)(int,  t_vars *)’ {aka ‘int (*)(int,  struct s_vars *)’}
+   85 | int     mlx_key_hook (void *win_ptr, int (*funct_ptr)(int keycode,void *param), void *param);
+      |                                      ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+bonus/fractol_bonus.h:52:17: note: ‘key_hook’ declared here
+   52 | int             key_hook(int keycode, t_vars *vars);
+      |                 ^~~~~~~~
+bonus/fractol_bonus.c:60:34: error: passing argument 2 of ‘mlx_mouse_hook’ from incompatible pointer type [-Wincompatible-pointer-types]
+   60 |         mlx_mouse_hook(vars.win, mouse_hook, &vars);
+      |                                  ^~~~~~~~~~
+      |                                  |
+      |                                  int (*)(int,  int,  int,  t_vars *) {aka int (*)(int,  int,  int,  struct s_vars *)}
+mlx_linux/mlx.h:84:46: note: expected ‘int (*)(int,  int,  int,  void *)’ but argument is of type ‘int (*)(int,  int,  int,  t_vars *)’ {aka ‘int (*)(int,  int,  int,  struct s_vars *)’}
+   84 | int     mlx_mouse_hook (void *win_ptr, int (*funct_ptr)(int button,int x,int y,void *param), void *param);
+      |                                        ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+bonus/fractol_bonus.h:63:17: note: ‘mouse_hook’ declared here
+   63 | int             mouse_hook(int mouse_key, int x, int y, t_vars *vars);
+      |                 ^~~~~~~~~~
+bonus/ft_atod_bonus.c: In function ‘atod’:
+bonus/ft_atod_bonus.c:60:25: error: variable ‘len’ set but not used [-Werror=unused-but-set-variable]
+   60 |         int             len;
+      |                         ^~~
+cc1: all warnings being treated as errors

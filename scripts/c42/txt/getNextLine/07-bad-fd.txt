@@ -1,0 +1,4 @@
+#title: Terminal: 없는 파일
+#max: 40
+[1;32m$[0m ./gnl no_such_file.txt
+[fd -1] NULL (끝)

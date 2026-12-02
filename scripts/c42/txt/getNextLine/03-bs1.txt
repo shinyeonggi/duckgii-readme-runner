@@ -1,0 +1,9 @@
+#title: Terminal: BUFFER_SIZE=1
+#max: 40
+[1;32m$[0m cc -Wall -Wextra -Werror -D BUFFER_SIZE=1 main.c get_next_line.c get_next_line_utils.c -o gnl && ./gnl sample.txt
+[fd 3] first line
+[fd 3] second line
+[fd 3] 
+[fd 3] fourth line after empty line
+[fd 3] last line without newline  (개행 없이 끝난 줄)
+[fd 3] NULL (끝)

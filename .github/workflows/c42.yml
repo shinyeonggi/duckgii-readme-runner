@@ -9,7 +9,8 @@ concurrency:
   group: c42
   cancel-in-progress: false
 jobs:
-  linux:
+  capture:
+    if: contains(github.event.head_commit.message, '[capture]') || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -21,3 +22,26 @@ jobs:
         run: |
           source scripts/common.sh
           commit_out
+  render:
+    if: contains(github.event.head_commit.message, '[render]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: 글꼴, Playwright 설치
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk fonts-dejavu-core > /dev/null
+          npm init -y > /dev/null
+          npm i playwright@1.49.1 > /dev/null
+          npx playwright install --with-deps chromium > /dev/null
+      - name: 터미널 화면 렌더링
+        run: NODE_PATH=$PWD/node_modules node scripts/c42/render.js
+      - name: 이미지 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for d in scripts/c42/txt/*; do git add "assets/$(basename $d)"; done
+          git commit -q -m "c42: 실행 화면 이미지 렌더링" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((RANDOM % 10 + 3)); done
+          exit 1

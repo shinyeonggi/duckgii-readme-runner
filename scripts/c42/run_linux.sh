@@ -2,6 +2,19 @@
 # c42 그룹 2차: Ubuntu(x86_64, gcc)에서 ft_printf, push_swap, philosophers 실행 캡처
 # (Apple Silicon macOS에서는 ft_printf가 va_list 전달 방식 차이로 멈추고, 최신 clang 경고로 push_swap·philo 빌드가 실패했음)
 source scripts/common.sh
+# 명령마다 40초 제한. 끝나지 않으면 표시하고 넘어간다
+shot() {
+  local out="$1"; shift
+  local dir="$1"; shift
+  local cmd="$*"
+  mkdir -p "$(dirname "$out")"
+  {
+    printf '\033[1;32m$\033[0m %s\n' "$cmd"
+    ( cd "$dir" && timeout -k 5 40 bash -c "$cmd" 2>&1 < /dev/null )
+    [ $? -eq 124 ] && echo "[40초 안에 끝나지 않아 중단함]"
+    pkill -f philo_bonus 2>/dev/null; pkill -x philo 2>/dev/null
+  } > "$out" 2>/dev/null || true
+}
 S="$GITHUB_WORKSPACE/scripts/c42"
 O="$GITHUB_WORKSPACE/out"
 mkdir -p ~/demo && cd ~/demo

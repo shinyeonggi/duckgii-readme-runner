@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# inception: 글 화면과 글 목록 캡처 (워크플로에서 호출)
+# (사용 안 함) 예전 inception 캡처 보조 스크립트. 현재는 ops.yml에서 직접 캡처한다.
 set -u
 O=$1
 PW=$GITHUB_WORKSPACE/scripts/ops/pw.mjs

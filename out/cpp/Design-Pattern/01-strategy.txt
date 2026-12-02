@@ -1,0 +1,13 @@
+[1;34m~/Design-Pattern/1. 전략 패턴[0m [1;32m$[0m make
+c++ -fsanitize=address -g3  -c main.cpp -o main.o
+c++ -fsanitize=address -g3  -c FlyBehavior.cpp -o FlyBehavior.o
+c++ -fsanitize=address -g3  -c QuackBehavior.cpp -o QuackBehavior.o
+c++ -fsanitize=address -g3  -c Duck.cpp -o Duck.o
+c++ -fsanitize=address -g3  main.o FlyBehavior.o QuackBehavior.o Duck.o -o a.out
+[1;34m~/Design-Pattern/1. 전략 패턴[0m [1;32m$[0m ./a.out
+꽥
+날고 있어요!!
+로켓 추진으로 날아갑니다.
+[1;34m~/Design-Pattern/1. 전략 패턴[0m [1;32m$[0m make fclean
+rm -f main.o FlyBehavior.o QuackBehavior.o Duck.o
+rm -f a.out

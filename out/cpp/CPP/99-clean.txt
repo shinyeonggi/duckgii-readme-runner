@@ -1,0 +1,8 @@
+[1;34m~/CPP/cpp09/ex02[0m [1;32m$[0m make fclean
+rm -f main.o PmergeMe.o
+rm -f PmergeMe
+[1;34m~/CPP/cpp09/ex02[0m [1;32m$[0m ls
+main.cpp
+Makefile
+PmergeMe.cpp
+PmergeMe.hpp

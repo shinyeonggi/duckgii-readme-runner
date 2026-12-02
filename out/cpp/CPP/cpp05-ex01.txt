@@ -1,0 +1,29 @@
+[1;34m~/CPP/cpp05/ex01[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror -c main.cpp -o main.o
+c++ -std=c++98 -Wall -Wextra -Werror -c Bureaucrat.cpp -o Bureaucrat.o
+c++ -std=c++98 -Wall -Wextra -Werror -c Form.cpp -o Form.o
+c++ -std=c++98 -Wall -Wextra -Werror main.o Bureaucrat.o Form.o -o a.out
+[1;34m~/CPP/cpp05/ex01[0m [1;32m$[0m ./a.out
+yeoshin1, bureaucrat grade 10
+yeoshin2, bureaucrat grade 30
+linux, Form signed false, grade required sign 9, grade requird execute 9
+window, Form signed false, grade required sign 15, grade requird execute 15
+mac, Form signed false, grade required sign 40, grade requird execute 40
+
+
+yeoshin1 signed window
+yeoshin1 signed mac
+
+yeoshin1 couldn’t signed linux because Grade is not enough
+
+
+yeoshin2 couldn’t signed linux because Grade is not enough
+yeoshin2 couldn’t signed window because Form is already signed
+yeoshin2 couldn’t signed mac because Form is already signed
+
+
+Form default descructor is called
+Form default descructor is called
+Form default descructor is called
+Bureaucrat default destructor is called
+Bureaucrat default destructor is called

@@ -1,0 +1,9 @@
+[1;34m~[0m [1;32m$[0m git clone https://github.com/duckgii/Word_test.git
+Cloning into 'Word_test'...
+[1;34m~[0m [1;32m$[0m cd Word_test && ls
+main.cpp
+Makefile
+README.md
+Voca.cpp
+Voca.hpp
+words.txt

@@ -1,0 +1,51 @@
+[1;34m~/CPP/cpp03/ex03[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror -c main.cpp -o main.o
+c++ -std=c++98 -Wall -Wextra -Werror -c FragTrap.cpp -o FragTrap.o
+c++ -std=c++98 -Wall -Wextra -Werror -c ScavTrap.cpp -o ScavTrap.o
+c++ -std=c++98 -Wall -Wextra -Werror -c DiamondTrap.cpp -o DiamondTrap.o
+c++ -std=c++98 -Wall -Wextra -Werror main.o ClapTrap.cpp FragTrap.o ScavTrap.o DiamondTrap.o -o a.out
+[1;34m~/CPP/cpp03/ex03[0m [1;32m$[0m ./a.out
+FragTrap Default constructor called
+ScavTrap Default constructor called
+FragTrap Default constructor called
+ScavTrap Default constructor called
+ClapTrap Copy constructor called
+FragTrap Default constructor called
+ScavTrap Default constructor called
+DiamondTrap Copy constructor called
+
+
+
+DiamondTrap
+ScavTrap sungyoon3_clap_name attacks yeo, causing 20 points of damage!
+ClapTrap yeoshin3_clap_name takes 30 points of damage.
+ClapTrap yeoshin3_clap_name repairs 5 points of hit points.
+So ClapTrap yeoshin3_clap_name has  75 points of hit points.
+ScavTrap sungyoon3_clap_name attacks yeo, causing 20 points of damage!
+ClapTrap yeoshin3_clap_name takes 30 points of damage.
+ScavTrap sungyoon3_clap_name attacks yeo, causing 20 points of damage!
+ClapTrap yeoshin3_clap_name takes 30 points of damage.
+ScavTrap sungyoon3_clap_name attacks yeo, causing 20 points of damage!
+yeoshin3_clap_name hitpoint is less then amount.
+ClapTrap yeoshin3_clap_name takes 15 points of damage.
+ScavTrap sungyoon3_clap_name attacks yeo, causing 20 points of damage!
+yeoshin3_clap_name has no hitpoint
+ScavTrap sungyoon3_clap_name attacks yeo, causing 20 points of damage!
+yeoshin3_clap_name has no hitpoint
+ScavTrap sungyoon3_clap_name attacks yeo, causing 20 points of damage!
+yeoshin3_clap_name has no hitpoint
+Hello. My name is and sungyoon3_clap_name
+
+
+DiamondTrap Default destructor called
+ScavTrap Destructor called
+FragTrap Destructor called
+ClapTrap Destructor called
+DiamondTrap Default destructor called
+ScavTrap Destructor called
+FragTrap Destructor called
+ClapTrap Destructor called
+DiamondTrap Default destructor called
+ScavTrap Destructor called
+FragTrap Destructor called
+ClapTrap Destructor called

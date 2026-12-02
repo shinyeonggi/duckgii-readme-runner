@@ -1,0 +1,3 @@
+[1;34m~/advent-of-code-2024/day4[0m [1;32m$[0m c++ -o day4 day4.cpp
+[1;34m~/advent-of-code-2024/day4[0m [1;32m$[0m ./day4
+7

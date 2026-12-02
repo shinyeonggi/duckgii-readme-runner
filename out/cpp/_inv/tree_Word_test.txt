@@ -1,7 +1,0 @@
-./.gitignore
-./main.cpp
-./Makefile
-./README.md
-./Voca.cpp
-./Voca.hpp
-./words.txt

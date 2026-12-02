@@ -1,0 +1,11 @@
+[1;34m~/CPP/cpp01/ex03[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror -c main.cpp -o main.o
+c++ -std=c++98 -Wall -Wextra -Werror -c HumanA.cpp -o HumanA.o
+c++ -std=c++98 -Wall -Wextra -Werror -c HumanB.cpp -o HumanB.o
+c++ -std=c++98 -Wall -Wextra -Werror -c Weapon.cpp -o Weapon.o
+c++ -std=c++98 -Wall -Wextra -Werror main.o HumanA.o HumanB.o Weapon.o -o weapon
+[1;34m~/CPP/cpp01/ex03[0m [1;32m$[0m ./weapon
+Bob attacks with their crude spiked club
+Bob attacks with their some other type of club
+Jim attacks with their crude spiked club
+Jim attacks with their some other type of club

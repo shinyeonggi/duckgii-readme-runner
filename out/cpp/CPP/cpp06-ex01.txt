@@ -1,0 +1,7 @@
+[1;34m~/CPP/cpp06/ex01[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror -c main.cpp -o main.o
+c++ -std=c++98 -Wall -Wextra -Werror -c Serializer.cpp -o Serializer.o
+c++ -std=c++98 -Wall -Wextra -Werror main.o Serializer.o -o a.out
+[1;34m~/CPP/cpp06/ex01[0m [1;32m$[0m ./a.out
+before num : 0
+after num : 0

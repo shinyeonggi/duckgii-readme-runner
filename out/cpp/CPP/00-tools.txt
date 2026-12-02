@@ -1,0 +1,7 @@
+[1;34m~[0m [1;32m$[0m c++ --version
+Apple clang version 21.0.0 (clang-2100.1.1.101)
+Target: arm64-apple-darwin25.6.0
+Thread model: posix
+InstalledDir: /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
+[1;34m~[0m [1;32m$[0m make --version | head -1
+GNU Make 3.81

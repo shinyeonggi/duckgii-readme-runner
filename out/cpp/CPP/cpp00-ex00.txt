@@ -1,0 +1,9 @@
+[1;34m~/CPP/cpp00/ex00[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror -c Megaphone.cpp -o Megaphone.o
+c++ -std=c++98 -Wall -Wextra -Werror Megaphone.o -o megaphone
+[1;34m~/CPP/cpp00/ex00[0m [1;32m$[0m ./megaphone "shhhhh... I think the students are asleep..."
+SHHHHH... I THINK THE STUDENTS ARE ASLEEP... 
+[1;34m~/CPP/cpp00/ex00[0m [1;32m$[0m ./megaphone Damnit " ! " "Sorry students, I thought this thing was off."
+DAMNIT  !  SORRY STUDENTS, I THOUGHT THIS THING WAS OFF. 
+[1;34m~/CPP/cpp00/ex00[0m [1;32m$[0m ./megaphone
+* LOUD AND UNBEARABLE FEEDBACK NOISE *

@@ -1,0 +1,10 @@
+[1;34m~/CPP/cpp03/ex02[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror -c main.cpp -o main.o
+c++ -std=c++98 -Wall -Wextra -Werror -c ClapTrap.cpp -o ClapTrap.o
+ClapTrap.cpp:8:44: error: delegating constructors are permitted only in C++11
+    8 | ClapTrap::ClapTrap(std::string initname) : ClapTrap()
+      |                                            ^~~~~~~~
+1 error generated.
+make: *** [ClapTrap.o] Error 1
+[1;34m~/CPP/cpp03/ex02[0m [1;32m$[0m ./a.out
+bash: ./a.out: No such file or directory

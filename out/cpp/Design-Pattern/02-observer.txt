@@ -1,0 +1,44 @@
+[1;34m~/Design-Pattern/2. 옵저버 패턴[0m [1;32m$[0m c++ -Wall -Wextra -Werror *.cpp -o observer
+In file included from CurrentDataDisplay.cpp:1:
+In file included from ./CurrentDataDisplay.hpp:4:
+In file included from ./WeatherData.hpp:4:
+./interface.hpp:11:29: error: unused parameter 'temp' [-Werror,-Wunused-parameter]
+   11 |                 virtual void    update(float temp, float humidity, float pressure) {};
+      |                                              ^
+./interface.hpp:11:41: error: unused parameter 'humidity' [-Werror,-Wunused-parameter]
+   11 |                 virtual void    update(float temp, float humidity, float pressure) {};
+      |                                                          ^
+./interface.hpp:11:57: error: unused parameter 'pressure' [-Werror,-Wunused-parameter]
+   11 |                 virtual void    update(float temp, float humidity, float pressure) {};
+      |                                                                          ^
+CurrentDataDisplay.cpp:10:74: error: unused parameter 'pressure' [-Werror,-Wunused-parameter]
+   10 | void    CurrentDataDisplay::update(float temperature, float humidity, float pressure)
+      |                                                                             ^
+4 errors generated.
+In file included from main.cpp:1:
+In file included from ./CurrentDataDisplay.hpp:4:
+In file included from ./WeatherData.hpp:4:
+./interface.hpp:11:29: error: unused parameter 'temp' [-Werror,-Wunused-parameter]
+   11 |                 virtual void    update(float temp, float humidity, float pressure) {};
+      |                                              ^
+./interface.hpp:11:41: error: unused parameter 'humidity' [-Werror,-Wunused-parameter]
+   11 |                 virtual void    update(float temp, float humidity, float pressure) {};
+      |                                                          ^
+./interface.hpp:11:57: error: unused parameter 'pressure' [-Werror,-Wunused-parameter]
+   11 |                 virtual void    update(float temp, float humidity, float pressure) {};
+      |                                                                          ^
+3 errors generated.
+In file included from WeatherData.cpp:1:
+In file included from ./WeatherData.hpp:4:
+./interface.hpp:11:29: error: unused parameter 'temp' [-Werror,-Wunused-parameter]
+   11 |                 virtual void    update(float temp, float humidity, float pressure) {};
+      |                                              ^
+./interface.hpp:11:41: error: unused parameter 'humidity' [-Werror,-Wunused-parameter]
+   11 |                 virtual void    update(float temp, float humidity, float pressure) {};
+      |                                                          ^
+./interface.hpp:11:57: error: unused parameter 'pressure' [-Werror,-Wunused-parameter]
+   11 |                 virtual void    update(float temp, float humidity, float pressure) {};
+      |                                                                          ^
+3 errors generated.
+[1;34m~/Design-Pattern/2. 옵저버 패턴[0m [1;32m$[0m ./observer
+bash: ./observer: No such file or directory

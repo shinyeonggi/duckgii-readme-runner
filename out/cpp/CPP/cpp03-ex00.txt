@@ -1,0 +1,35 @@
+[1;34m~/CPP/cpp03/ex00[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror -c main.cpp -o main.o
+c++ -std=c++98 -Wall -Wextra -Werror -c ClapTrap.cpp -o ClapTrap.o
+c++ -std=c++98 -Wall -Wextra -Werror main.o ClapTrap.o -o a.out
+[1;34m~/CPP/cpp03/ex00[0m [1;32m$[0m ./a.out
+ClapTrap Default constructor called
+ClapTrap Default constructor called
+ClapTrap Copy constructor called
+ClapTrap Copy assignment operator called
+ClapTrap sungyoon attacks yeoshin, causing 0 points of damage!
+ClapTrap yeoshin takes 0 points of damage.
+ClapTrap yeoshin repairs 5 points of hit points.
+So ClapTrap yeoshin has  15 points of hit points.
+ClapTrap sungyoon attacks yeoshin, causing 0 points of damage!
+ClapTrap yeoshin takes 0 points of damage.
+ClapTrap sungyoon attacks yeoshin, causing 0 points of damage!
+ClapTrap yeoshin takes 0 points of damage.
+ClapTrap sungyoon attacks yeoshin, causing 0 points of damage!
+ClapTrap yeoshin takes 0 points of damage.
+ClapTrap sungyoon attacks yeoshin, causing 0 points of damage!
+ClapTrap yeoshin takes 0 points of damage.
+ClapTrap sungyoon attacks yeoshin, causing 0 points of damage!
+ClapTrap yeoshin takes 0 points of damage.
+ClapTrap sungyoon attacks yeoshin, causing 0 points of damage!
+ClapTrap yeoshin takes 0 points of damage.
+ClapTrap sungyoon attacks yeoshin, causing 0 points of damage!
+ClapTrap yeoshin takes 0 points of damage.
+ClapTrap sungyoon attacks yeoshin, causing 0 points of damage!
+ClapTrap yeoshin takes 0 points of damage.
+ClapTrap sungyoon attacks yeoshin, causing 0 points of damage!
+ClapTrap yeoshin takes 0 points of damage.
+sungyoon has no EnergyPoint
+ClapTrap Destructor called
+ClapTrap Destructor called
+ClapTrap Destructor called

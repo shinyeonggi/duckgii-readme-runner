@@ -1,0 +1,8 @@
+day1 file=stdin
+day2 file=t
+day3 file=input.txt
+day4 file=input2.txt
+day5 file=input2.txt
+day6 file=input.txt
+day7 file=input.txt
+day16 file=input.txt

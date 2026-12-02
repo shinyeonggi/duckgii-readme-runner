@@ -1,0 +1,19 @@
+[1;34m~/CPP/cpp08/ex00[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror -c main.cpp -o main.o
+c++ -std=c++98 -Wall -Wextra -Werror main.o -o a.out
+[1;34m~/CPP/cpp08/ex00[0m [1;32m$[0m ./a.out
+not found
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+not found
+not found
+not found
+not found

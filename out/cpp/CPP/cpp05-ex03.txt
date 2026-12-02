@@ -1,0 +1,45 @@
+[1;34m~/CPP/cpp05/ex03[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror -c main.cpp -o main.o
+c++ -std=c++98 -Wall -Wextra -Werror -c PresidentialPardonForm.cpp -o PresidentialPardonForm.o
+c++ -std=c++98 -Wall -Wextra -Werror -c RobotomyRequestForm.cpp -o RobotomyRequestForm.o
+c++ -std=c++98 -Wall -Wextra -Werror -c ShrubberyCreationForm.cpp -o ShrubberyCreationForm.o
+c++ -std=c++98 -Wall -Wextra -Werror -c Bureaucrat.cpp -o Bureaucrat.o
+c++ -std=c++98 -Wall -Wextra -Werror -c AForm.cpp -o AForm.o
+c++ -std=c++98 -Wall -Wextra -Werror -c Intern.cpp -o Intern.o
+c++ -std=c++98 -Wall -Wextra -Werror main.o PresidentialPardonForm.o RobotomyRequestForm.o ShrubberyCreationForm.o Bureaucrat.o AForm.o Intern.o -o a.out
+[1;34m~/CPP/cpp05/ex03[0m [1;32m$[0m ./a.out
+Intern Default constructor is called
+Form name is invalid!!
+yeoshin1, bureaucrat grade 10
+yeoshin2, bureaucrat grade 1
+linux, AForm signed false, grade required sign 25, grade requird execute 5
+window, AForm signed false, grade required sign 72, grade requird execute 45
+centos, AForm signed false, grade required sign 145, grade requird execute 137
+
+
+yeoshin1 signed linux
+yeoshin1 signed window
+yeoshin1 signed centos
+
+yeoshin1 couldn’t signed linux because Form is already signed
+
+
+yeoshin2 couldn’t signed linux because Form is already signed
+yeoshin2 couldn’t signed window because Form is already signed
+yeoshin2 couldn’t signed centos because Form is already signed
+
+
+ShrubberyCreationForm default destructor is called
+AForm default descructor is called
+RobotomyRequestForm default destructor is called
+AForm default descructor is called
+PresidentialPardonForm default destructor is called
+AForm default descructor is called
+Bureaucrat default destructor is called
+Bureaucrat default destructor is called
+Grade is too Low!!
+RobotomyRequestForm default destructor is called
+AForm default descructor is called
+ShrubberyCreationForm default destructor is called
+AForm default descructor is called
+Intern destructor is called

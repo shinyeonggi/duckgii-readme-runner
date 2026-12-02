@@ -1,0 +1,14 @@
+[1;34m~[0m [1;32m$[0m git clone https://github.com/duckgii/CPP.git
+Cloning into 'CPP'...
+[1;34m~[0m [1;32m$[0m cd CPP && ls
+cpp00
+cpp01
+cpp02
+cpp03
+cpp04
+cpp05
+cpp06
+cpp07
+cpp08
+cpp09
+README.md

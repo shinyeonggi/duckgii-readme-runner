@@ -1,0 +1,12 @@
+[1;34m~/CPP/cpp09/ex01[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror -c main.cpp -o main.o
+c++ -std=c++98 -Wall -Wextra -Werror -c RPN.cpp -o RPN.o
+c++ -std=c++98 -Wall -Wextra -Werror main.o RPN.o -o RPN
+[1;34m~/CPP/cpp09/ex01[0m [1;32m$[0m ./RPN "8 9 * 9 - 9 - 9 - 4 - 1 +"
+42
+[1;34m~/CPP/cpp09/ex01[0m [1;32m$[0m ./RPN "7 7 * 7 -"
+42
+[1;34m~/CPP/cpp09/ex01[0m [1;32m$[0m ./RPN "1 2 * 2 / 2 * 2 4 - +"
+0
+[1;34m~/CPP/cpp09/ex01[0m [1;32m$[0m ./RPN "(1 + 1)"
+Error

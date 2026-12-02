@@ -1,0 +1,20 @@
+[1;34m~/boj[0m [1;32m$[0m c++ -std=c++17 -O2 -o 16719 16719.cpp
+[1;34m~/boj[0m [1;32m$[0m ./16719 < examples/16719-1.txt
+A
+AC
+OAC
+ZOAC
+[1;34m~/boj[0m [1;32m$[0m ./16719 < examples/16719-2.txt
+A
+AC
+BAC
+[1;34m~/boj[0m [1;32m$[0m ./16719 < examples/16719-3.txt
+A
+AI
+AIK
+AINK
+ALINK
+ARLINK
+ARTLINK
+SARTLINK
+STARTLINK

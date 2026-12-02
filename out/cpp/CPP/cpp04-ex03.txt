@@ -1,0 +1,11 @@
+[1;34m~/CPP/cpp04/ex03[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror -c main.cpp -o main.o
+c++ -std=c++98 -Wall -Wextra -Werror -c AMateria.cpp -o AMateria.o
+c++ -std=c++98 -Wall -Wextra -Werror -c Character.cpp -o Character.o
+c++ -std=c++98 -Wall -Wextra -Werror -c Cure.cpp -o Cure.o
+c++ -std=c++98 -Wall -Wextra -Werror -c Ice.cpp -o Ice.o
+c++ -std=c++98 -Wall -Wextra -Werror -c MateriaSource.cpp -o MateriaSource.o
+c++ -std=c++98 -Wall -Wextra -Werror main.o AMateria.o Character.o Cure.o Ice.o MateriaSource.o -o a.out
+[1;34m~/CPP/cpp04/ex03[0m [1;32m$[0m ./a.out
+* shoots an ice bolt at bob *
+* heals bob’s wounds *

@@ -1,0 +1,34 @@
+[1;34m~/CPP/cpp00/ex01[0m [1;32m$[0m ./phonebook
+Input command [1. ADD, 2. SEARCH, 3. EXIT] : SEARCH
+You should Add first!
+Input command [1. ADD, 2. SEARCH, 3. EXIT] : ADD
+Input first name : Yeonggi
+Input last name : Shin
+Input nickname : duckgii
+Input phone number : 010-1234-5678
+Phone Number should consist of Number
+Input phone number : 01012345678
+Input darkest secret : I love diving
+Input command [1. ADD, 2. SEARCH, 3. EXIT] : ADD
+Input first name : Christopher
+Input last name : Columbus
+Input nickname : explorer
+Input phone number : 01098765432
+Input darkest secret : lost at sea
+Input command [1. ADD, 2. SEARCH, 3. EXIT] : SEARCH
+---------------------------------------------
+|     index|first name| last name|  nickname|
+---------------------------------------------
+|         1|   Yeonggi|      Shin|   duckgii|
+---------------------------------------------
+|         2|Christoph.|  Columbus|  explorer|
+---------------------------------------------
+Input index : 2
+first name is : Christopher
+last name is : Columbus
+nick name is : explorer
+phone number is : 01098765432
+darkest secret is : lost at sea
+Input command [1. ADD, 2. SEARCH, 3. EXIT] : HELLO
+Input command is wrong!!
+Input command [1. ADD, 2. SEARCH, 3. EXIT] : EXIT

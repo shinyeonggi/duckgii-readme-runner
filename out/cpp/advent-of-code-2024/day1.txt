@@ -1,0 +1,3 @@
+[1;34m~/advent-of-code-2024/day1[0m [1;32m$[0m c++ -o day1 day1.cpp
+[1;34m~/advent-of-code-2024/day1[0m [1;32m$[0m ./day1 < input.txt
+2982031

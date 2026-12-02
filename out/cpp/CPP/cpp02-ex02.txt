@@ -1,0 +1,12 @@
+[1;34m~/CPP/cpp02/ex02[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror  -c main.cpp -o main.o
+c++ -std=c++98 -Wall -Wextra -Werror  -c Fixed.cpp -o Fixed.o
+c++ -std=c++98 -Wall -Wextra -Werror  main.o Fixed.o -o a.out
+[1;34m~/CPP/cpp02/ex02[0m [1;32m$[0m ./a.out
+0
+0.00390625
+0.00390625
+0.00390625
+0.0078125
+10.1016
+10.1016

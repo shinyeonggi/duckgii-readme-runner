@@ -1,0 +1,10 @@
+[1;34m~/CPP/cpp07/ex00[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror -c main.cpp -o main.o
+c++ -std=c++98 -Wall -Wextra -Werror main.o -o a.out
+[1;34m~/CPP/cpp07/ex00[0m [1;32m$[0m ./a.out
+a = 3, b = 2
+min( a, b ) = 2
+max( a, b ) = 3
+c = chaine2, d = chaine1
+min( c, d ) = chaine1
+max( c, d ) = chaine2

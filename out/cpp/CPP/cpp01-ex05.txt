@@ -1,0 +1,10 @@
+[1;34m~/CPP/cpp01/ex05[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror -c main.cpp -o main.o
+c++ -std=c++98 -Wall -Wextra -Werror -c Harl.cpp -o Harl.o
+c++ -std=c++98 -Wall -Wextra -Werror main.o Harl.o -o harl
+[1;34m~/CPP/cpp01/ex05[0m [1;32m$[0m ./harl
+It's DEBUG Level!!
+It's INFO Level!!
+It's WARNING Level!!
+It's ERROR Level!!
+input is invalid!!

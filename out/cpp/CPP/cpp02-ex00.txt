@@ -1,0 +1,20 @@
+[1;34m~/CPP/cpp02/ex00[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror -c main.cpp -o main.o
+c++ -std=c++98 -Wall -Wextra -Werror -c Fixed.cpp -o Fixed.o
+c++ -std=c++98 -Wall -Wextra -Werror main.o Fixed.o -o a.out
+[1;34m~/CPP/cpp02/ex00[0m [1;32m$[0m ./a.out
+Default constructor called
+Copy constructor called
+getRawBits member function called
+Default constructor called
+Copy assignment operator called
+getRawBits member function called
+getRawBits member function called
+0
+getRawBits member function called
+0
+getRawBits member function called
+0
+Destructor called
+Destructor called
+Destructor called

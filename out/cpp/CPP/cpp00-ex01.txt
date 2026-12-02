@@ -1,0 +1,5 @@
+[1;34m~/CPP/cpp00/ex01[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror -c Contact.cpp -o Contact.o
+c++ -std=c++98 -Wall -Wextra -Werror -c PhoneBook.cpp -o PhoneBook.o
+c++ -std=c++98 -Wall -Wextra -Werror -c main.cpp -o main.o
+c++ -std=c++98 -Wall -Wextra -Werror Contact.o PhoneBook.o main.o -o phonebook

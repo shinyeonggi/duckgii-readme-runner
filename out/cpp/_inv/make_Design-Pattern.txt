@@ -1,6 +1,0 @@
-===== ./1.
-cat: ./1.: No such file or directory
-===== 전략
-cat: 전략: No such file or directory
-===== 패턴/Makefile
-cat: 패턴/Makefile: No such file or directory

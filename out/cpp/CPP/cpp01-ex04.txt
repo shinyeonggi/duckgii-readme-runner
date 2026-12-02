@@ -1,0 +1,10 @@
+[1;34m~/CPP/cpp01/ex04[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror -c main.cpp -o main.o
+c++ -std=c++98 -Wall -Wextra -Werror main.o -o sed
+[1;34m~/CPP/cpp01/ex04[0m [1;32m$[0m printf 'Hello world\nHello 42 Seoul\n' > hello.txt
+[1;34m~/CPP/cpp01/ex04[0m [1;32m$[0m ./sed hello.txt Hello Bonjour
+[1;34m~/CPP/cpp01/ex04[0m [1;32m$[0m cat hello.txt.replace
+Bonjour world
+Bonjour 42 Seoul
+[1;34m~/CPP/cpp01/ex04[0m [1;32m$[0m ./sed hello.txt Hello
+input is wrong!!

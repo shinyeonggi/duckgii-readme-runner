@@ -1,0 +1,25 @@
+[1;34m~/CPP/cpp06/ex00[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror -c main.cpp -o main.o
+c++ -std=c++98 -Wall -Wextra -Werror -c ScalarConverter.cpp -o ScalarConverter.o
+c++ -std=c++98 -Wall -Wextra -Werror main.o ScalarConverter.o -o a.out
+[1;34m~/CPP/cpp06/ex00[0m [1;32m$[0m ./a.out 0
+char : Non displayable
+int : 0
+float : 0.0f
+double : 0.0
+[1;34m~/CPP/cpp06/ex00[0m [1;32m$[0m ./a.out nan
+char : impossible
+int : impossible
+float : nanf
+double : nan
+[1;34m~/CPP/cpp06/ex00[0m [1;32m$[0m ./a.out 42.0f
+char : '*'
+int : 42
+float : 42.0f
+double : 42.0
+[1;34m~/CPP/cpp06/ex00[0m [1;32m$[0m ./a.out a
+Input value is invalid!!!!!!
+[1;34m~/CPP/cpp06/ex00[0m [1;32m$[0m ./a.out -inff
+Input value is invalid!!!!!!
+[1;34m~/CPP/cpp06/ex00[0m [1;32m$[0m ./a.out hello
+Input value is invalid!!!!!!

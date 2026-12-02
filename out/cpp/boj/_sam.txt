@@ -1,0 +1,120 @@
+[1;34m~/boj/sam[0m [1;32m$[0m ls
+1.cpp
+2.cpp
+a.out.dSYM
+aa
+main1.cpp
+main2.cpp
+sample_input.txt
+sample_input2.txt
+test0
+test1
+[1;34m~/boj/sam[0m [1;32m$[0m head -c 600 1.cpp
+#include <utility>
+#include <iostream>
+#include <bitset>
+
+using namespace std;
+
+int	big = 0;
+int	small = 0;
+int bigCount;
+
+#define MAX_N 1000
+#define MAX_M 20
+
+int input[MAX_N][MAX_N];
+pair<int, int> spots[10000];
+
+struct Result {
+	int y, x;
+};
+
+void init(int N, int M, int Map[MAX_N][MAX_N])
+{
+	big = N;
+	small = M;
+	int idx = 0;
+
+	for (int i = 0; i < MAX_N; i++)
+	{
+		for (int j = 0; j < MAX_N; j++)
+		{
+			input[i][j] = Map[i][j];
+			if (input[i][j] == 1)
+			{
+				spots[idx] = {i, j};
+				idx++;
+			}
+		}
+	}
+	bigCount = idx;
+}
+
+Result findTreasureChest(int Pieces[MAX_M][MAX_M])
+{
+	Result res;
+	p[1;34m~/boj/sam[0m [1;32m$[0m head -c 600 main1.cpp
+#ifndef _CRT_SECURE_NO_WARNINGS
+#define _CRT_SECURE_NO_WARNINGS
+#endif
+
+#include <stdio.h>
+#include <iostream>
+
+#define MAX_N 1000
+#define MAX_M 20
+
+struct Result {
+	int y, x;
+};
+
+extern void init(int N, int M, int Map[MAX_N][MAX_N]);
+extern Result findTreasureChest(int Pieces[MAX_M][MAX_M]);
+
+/////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////
+
+static int mSeed;
+static int pseudo_rand(void)
+{
+	mSeed = mSeed * 431345 + 2531999;
+	return mSeed & 0x7FFFFFFF;
+}
+
+static int Map[MAX_N][MAX_N];
+static int [1;34m~/boj/sam[0m [1;32m$[0m head -c 300 sample_input.txt
+5 100
+15 5 5
+0
+1
+0
+24579
+1034
+0
+21520
+16384
+176
+464
+21616
+20488
+19456
+1024
+0
+301413356 5 4 3
+655243746 6 8 7
+597006 9 11 12
+511081305 6 9 7
+950090227 7 7 14
+50 7 20
+0 0
+256 0
+576 0
+512 0
+4608 0
+0 0
+805306880 1026
+67113984 17408
+0 8201
+536870912 2050
+536870912 16395

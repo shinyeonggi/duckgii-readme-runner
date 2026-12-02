@@ -1,0 +1,60 @@
+[1;34m~/CPP/cpp04/ex02[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror -c main.cpp -o main.o
+c++ -std=c++98 -Wall -Wextra -Werror -c AAnimal.cpp -o AAnimal.o
+c++ -std=c++98 -Wall -Wextra -Werror -c Cat.cpp -o Cat.o
+c++ -std=c++98 -Wall -Wextra -Werror -c Dog.cpp -o Dog.o
+c++ -std=c++98 -Wall -Wextra -Werror -c WrongAnimal.cpp -o WrongAnimal.o
+c++ -std=c++98 -Wall -Wextra -Werror -c WrongCat.cpp -o WrongCat.o
+c++ -std=c++98 -Wall -Wextra -Werror -c Brain.cpp -o Brain.o
+c++ -std=c++98 -Wall -Wextra -Werror main.o AAnimal.o Cat.o Dog.o WrongAnimal.o WrongCat.o Brain.o -o a.out
+[1;34m~/CPP/cpp04/ex02[0m [1;32m$[0m ./a.out
+AAnimal Default construtror is called
+Dog Default construtror is called
+Brain Default construtror is called
+AAnimal Copy constructor is called
+Dog Copy constructor is called
+Brain Default construtror is called
+Brain Copy assignment operator is called
+AAnimal Default construtror is called
+Cat Default construtror is called
+Brain Default construtror is called
+AAnimal Copy constructor is called
+Cat Copy constructor is called
+Brain Default construtror is called
+Brain Copy assignment operator is called
+WrongAnimal Default construtror is called
+WrongAnimal Copy constructor is called
+WrongAnimal Default construtror is called
+WrongCat Default construtror is called
+WrongAnimal Copy constructor is called
+WrongCat Copy constructor is called
+
+
+Dog 
+Woofffffffffffffff
+Cat 
+Meowwwwwwwwwwww
+wrong 
+Wrongggggggggg
+wrong 
+Wrongggggggggg
+
+
+WrongCat Default destructor is called
+WrongAnimal Default destructor is called
+WrongCat Default destructor is called
+WrongAnimal Default destructor is called
+WrongAnimal Default destructor is called
+WrongAnimal Default destructor is called
+Brain Default destructor is called
+Cat Default destructor is called
+AAnimal Default destructor is called
+Brain Default destructor is called
+Cat Default destructor is called
+AAnimal Default destructor is called
+Brain Default destructor is called
+Dog Default destructor is called
+AAnimal Default destructor is called
+Brain Default destructor is called
+Dog Default destructor is called
+AAnimal Default destructor is called

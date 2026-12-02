@@ -1,0 +1,13 @@
+[1;34m~/CPP/cpp02/ex03[0m [1;32m$[0m make
+c++ -std=c++98 -Wall -Wextra -Werror  -c main.cpp -o main.o
+c++ -std=c++98 -Wall -Wextra -Werror  -c Fixed.cpp -o Fixed.o
+c++ -std=c++98 -Wall -Wextra -Werror  -c Point.cpp -o Point.o
+c++ -std=c++98 -Wall -Wextra -Werror  -c bsp.cpp -o bsp.o
+c++ -std=c++98 -Wall -Wextra -Werror  main.o Fixed.o Point.o bsp.o -o a.out
+[1;34m~/CPP/cpp02/ex03[0m [1;32m$[0m ./a.out
+in : 1
+out : 0
+out : 0
+in : 1
+out : 0
+out : 0

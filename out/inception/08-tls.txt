@@ -1,4 +1,8 @@
 [1;32m$[0m echo | openssl s_client -connect yeoshin.42.fr:443 -tls1_2 2>/dev/null | grep -E "Protocol|Cipher is"; echo | openssl s_client -connect yeoshin.42.fr:443 -tls1_3 2>/dev/null | grep -E "Protocol|Cipher is"; echo "--- TLS 1.1 시도 ---"; echo | openssl s_client -connect yeoshin.42.fr:443 -tls1_1 2>&1 | grep -iE "alert|error|no protocols" | head -n 3
+New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384
+Protocol: TLSv1.2
+    Protocol  : TLSv1.2
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Protocol: TLSv1.3
 --- TLS 1.1 시도 ---
-40B7864EFD7B0000:error:8000006F:system library:BIO_connect:Connection refused:../crypto/bio/bio_sock2.c:183:calling connect()
-40B7864EFD7B0000:error:10000067:BIO routines:BIO_connect:connect error:../crypto/bio/bio_sock2.c:185:
+40B7ABA050740000:error:0A0000BF:SSL routines:tls_setup_handshake:no protocols available:../ssl/statem/statem_lib.c:155:

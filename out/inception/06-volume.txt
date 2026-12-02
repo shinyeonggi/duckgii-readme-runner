@@ -1,2 +1,5 @@
 [1;32m$[0m docker volume ls && ls /home/yeoshin/data/wordpress | head -n 12
 DRIVER    VOLUME NAME
+local     mariadbDB
+local     wordpressDB
+index.nginx-debian.html

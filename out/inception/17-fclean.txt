@@ -2,7 +2,29 @@
 make clean
 make[1]: Entering directory '/home/runner/inception'
 docker compose -f srcs/docker-compose.yaml down --rmi all
+ Container nginx Stopping 
+ Container nginx Stopped 
+ Container nginx Removing 
+ Container nginx Removed 
+ Container wordpress Stopping 
+ Container wordpress Stopped 
+ Container wordpress Removing 
+ Container wordpress Removed 
+ Container mariadb Stopping 
+ Container mariadb Stopped 
+ Container mariadb Removing 
+ Container mariadb Removed 
+ Image wordpress:latest Removing 
+ Image nginx:latest Removing 
+ Image mariadb:latest Removing 
+ Network srcs_intra Removing 
+ Network srcs_intra Removed 
+ Image nginx:latest Removed 
+ Image wordpress:latest Removed 
+ Image mariadb:latest Removed 
 make[1]: Leaving directory '/home/runner/inception'
 docker volume rm mariadbDB
-Error response from daemon: get mariadbDB: no such volume
-make: *** [Makefile:22: fclean] Error 1
+mariadbDB
+docker volume rm wordpressDB
+wordpressDB
+sudo rm -rf /home/yeoshin/data

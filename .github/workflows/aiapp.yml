@@ -7,6 +7,7 @@ permissions:
   contents: write
 jobs:
   rag:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[rag]') || contains(github.event.head_commit.message, '[all]')
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
@@ -49,6 +50,7 @@ jobs:
           source scripts/common.sh
           commit_out
   studia:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[studia]') || contains(github.event.head_commit.message, '[all]')
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
@@ -60,7 +62,7 @@ jobs:
       - name: capture
         run: |
           source scripts/common.sh; source scripts/aiapp/bg.sh
-          mkdir -p $OUT
+          rm -rf $OUT; mkdir -p $OUT
           shot $OUT/01-clone.txt $HOME "git clone https://github.com/duckgii/study-assistant.git"
           A=$HOME/study-assistant
           shot $OUT/02-node.txt $A "node -v && npm -v"
@@ -75,7 +77,7 @@ jobs:
           GEMINI_API_KEY=
           DATABASE_URL=file:./dev.db
           UPLOADS_DIR=./uploads
-          ADMIN_EMAIL=
+          ADMIN_EMAIL=demo@example.com
           EOF
           sed -i 's/^ *//' $A/.env
           shot $OUT/04b-env.txt $A "grep -v SECRET .env"
@@ -89,7 +91,7 @@ jobs:
           mkdir -p /tmp/shooter && cd /tmp/shooter && npm init -y >/dev/null && npm i -s playwright@1 >/dev/null && npx playwright install --with-deps chromium >/dev/null 2>&1
           cp $GITHUB_WORKSPACE/scripts/aiapp/studia_shots.mjs . && PDF=/tmp/Sorting_Algorithms_Lecture.pdf node studia_shots.mjs | tee $OUT/zz-playwright-log.txt
           sleep 2
-          bg_shot $OUT/14-dev-after.txt "npm run dev" /tmp/dev.log
+          bg_shot $OUT/27-dev-after.txt "npm run dev" /tmp/dev.log
       - name: commit
         if: always()
         run: |

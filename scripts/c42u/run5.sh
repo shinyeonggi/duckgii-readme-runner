@@ -33,4 +33,5 @@ capt u14b-bonus-must-eat-count "Terminal: 보너스 7번씩 먹고 종료 (집�
 capt u15-bonus-death-4 "Terminal: 보너스 4명, 310 200 100 (사망)" 40 $B 10 "./philo_bonus 4 310 200 100"
 capt u16-bonus-death-1 "Terminal: 보너스 1명 (사망)" 20 $B 10 "./philo_bonus 1 800 200 200"
 capt u05c-mandatory-must-eat "Terminal: ./philo 5 800 200 200 3" 45 $M 20 "./philo 5 800 200 200 3"
-ls "$T"; head -n 5 "$T"/t*.txt
+ls "$T"
+exit 0

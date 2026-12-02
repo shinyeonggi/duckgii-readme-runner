@@ -1,0 +1,21 @@
+[1;32m$[0m cat srcs/.env
+# wordpress
+DBNAME=wordpress_db
+DBUSER=wpuser
+DBPASS=change-me-db
+DBHOST=mariadb
+URL=https://yeoshin.42.fr
+TITLE=YEOSHIN
+ADMIN_USER=wpcli
+ADMIN_PASSWORD=change-me-admin
+ADMIN_EMAIL=wpcli@example.com
+USER=bob
+USER_EMAIL=bob@example.com
+ROLE=subscriber
+USER_PASS=change-me-user
+# mariadb
+MARIADB_ROOT=root
+MARIADB_ROOT_PASSWORD=change-me-root
+MARIADB_DATABASE=wordpress_db
+MARIADB_USER=wpuser
+MARIADB_PASSWORD=change-me-db

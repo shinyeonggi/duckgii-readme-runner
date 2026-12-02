@@ -1,0 +1,17 @@
+[1;32m$[0m git clone https://github.com/duckgii/inception.git && ls -a inception inception/srcs
+Cloning into 'inception'...
+inception:
+.
+..
+.git
+.gitignore
+Makefile
+README.md
+srcs
+
+inception/srcs:
+.
+..
+.env
+docker-compose.yaml
+requirements

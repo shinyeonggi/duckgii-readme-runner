@@ -4,7 +4,8 @@ source scripts/common.sh
 O=$GITHUB_WORKSPACE/out
 F=$O/fract_ol
 M=$O/miniRT
-mkdir -p $F $M
+T=$O/team-miniRT
+mkdir -p $F $M $T
 shotx() { local out=$1 dir=$2 disp=$3 act=$4; { printf '\033[1;32m$\033[0m %s\n' "$disp"; ( cd "$dir" && bash -c "$act" 2>&1 ); } > "$out" 2>/dev/null || true; }
 cd ~
 shot $F/00-env.txt ~ "sw_vers; cc --version | head -1"
@@ -33,4 +34,13 @@ sleep 10
 screencapture -x $M/mac-screen.png 2> $M/mac-screen-err.txt
 kill $(cat /tmp/mpid) 2>/dev/null
 shot $M/04-fclean.txt ~/miniRT "make fclean"
+shot $T/01-clone.txt ~ "git clone https://github.com/team-miniRT/miniRT.git team-miniRT"
+shot $T/02-make.txt ~/team-miniRT "make"
+shot $T/03-make-bonus.txt ~/team-miniRT "make bonus"
+shot $T/04-ls.txt ~/team-miniRT "ls -l miniRT"
+shotx $T/05-noarg.txt ~/team-miniRT "./miniRT" "perl -e 'alarm 20; exec @ARGV' ./miniRT"
+( cd ~/team-miniRT && ./miniRT b.rt > /tmp/t.log 2>&1 & echo $! > /tmp/tpid )
+sleep 25
+screencapture -x $T/mac-screen.png 2> $T/mac-screen-err.txt
+kill $(cat /tmp/tpid) 2>/dev/null
 commit_out

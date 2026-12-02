@@ -1,27 +1,27 @@
-repo-a bin=miniRT_bonus scene=a.rt wid=2097153 ok=1 sec=13 mean=0.283105 log=
+repo-a bin=miniRT_bonus scene=a.rt wid=2097153 ok=1 sec=13 mean=0.281232 log=
 repo-b bin=miniRT_bonus scene=b.rt wid= ok=0 sec=0 mean=0 log=miniRT: camera: Resource temporarily unavailable 
-repo-cam_test bin=miniRT_bonus scene=cam_test.rt wid=2097153 ok=1 sec=10 mean=0.234918 log=
-repo-cones bin=miniRT_bonus scene=cones.rt wid=2097153 ok=1 sec=8 mean=0.014436 log=
-repo-two_lights bin=miniRT_bonus scene=two_lights.rt wid=2097153 ok=1 sec=26 mean=0.0358629 log=
-demo-01_sphere bin=miniRT_bonus scene=scenes/01_sphere.rt wid=2097153 ok=1 sec=15 mean=0.415044 log=
-demo-02_cylinder bin=miniRT_bonus scene=scenes/02_cylinder.rt wid=2097153 ok=1 sec=92 mean=0.357528 log=
-demo-03_cone bin=miniRT_bonus scene=scenes/03_cone.rt wid=2097153 ok=1 sec=56 mean=0.372724 log=
-demo-04_multi_light bin=miniRT_bonus scene=scenes/04_multi_light.rt wid=2097153 ok=1 sec=31 mean=0.31309 log=
-demo-05_checker bin=miniRT_bonus scene=scenes/05_checker.rt wid=2097153 ok=1 sec=17 mean=0.314354 log=
-demo-06_earth_bump bin=miniRT_bonus scene=scenes/06_earth_bump.rt wid=2097153 ok=1 sec=12 mean=0.0778573 log=
-demo-07_all bin=miniRT_bonus scene=scenes/07_all.rt wid=2097153 ok=1 sec=185 mean=0.539637 log=
+repo-cam_test bin=miniRT_bonus scene=cam_test.rt wid=2097153 ok=1 sec=8 mean=0.171294 log=
+repo-cones bin=miniRT_bonus scene=cones.rt wid=2097153 ok=1 sec=8 mean=0.0105262 log=
+repo-two_lights bin=miniRT_bonus scene=two_lights.rt wid=2097153 ok=1 sec=24 mean=0.0261501 log=
+demo-01_sphere bin=miniRT_bonus scene=scenes/01_sphere.rt wid=2097153 ok=1 sec=15 mean=0.419446 log=
+demo-02_cylinder bin=miniRT_bonus scene=scenes/02_cylinder.rt wid=2097153 ok=1 sec=83 mean=0.376855 log=
+demo-03_cone bin=miniRT_bonus scene=scenes/03_cone.rt wid=2097153 ok=1 sec=50 mean=0.387672 log=
+demo-04_multi_light bin=miniRT_bonus scene=scenes/04_multi_light.rt wid=2097153 ok=1 sec=29 mean=0.312972 log=
+demo-05_checker bin=miniRT_bonus scene=scenes/05_checker.rt wid=2097153 ok=1 sec=17 mean=0.336145 log=
+demo-06_earth_bump bin=miniRT_bonus scene=scenes/06_earth_bump.rt wid=2097153 ok=1 sec=12 mean=0.056771 log=
+demo-07_all bin=miniRT_bonus scene=scenes/07_all.rt wid=2097153 ok=1 sec=166 mean=0.54855 log=
 mandatory-b bin=miniRT scene=b.rt wid= ok=0 sec=0 mean=0 log=miniRT: camera: Resource temporarily unavailable 
-total 3828
-drwxr-xr-x 2 runner runner   4096 Dec  2 19:13 .
-drwxr-xr-x 5 runner runner   4096 Dec  2 19:04 ..
--rw-r--r-- 1 runner runner 401462 Dec  2 19:06 demo-01_sphere.png
--rw-r--r-- 1 runner runner 429405 Dec  2 19:08 demo-02_cylinder.png
--rw-r--r-- 1 runner runner 290535 Dec  2 19:09 demo-03_cone.png
--rw-r--r-- 1 runner runner 479520 Dec  2 19:10 demo-04_multi_light.png
--rw-r--r-- 1 runner runner 480314 Dec  2 19:10 demo-05_checker.png
--rw-r--r-- 1 runner runner 843903 Dec  2 19:10 demo-06_earth_bump.png
--rw-r--r-- 1 runner runner 448376 Dec  2 19:13 demo-07_all.png
--rw-r--r-- 1 runner runner  73952 Dec  2 19:05 repo-a.png
--rw-r--r-- 1 runner runner 176389 Dec  2 19:06 repo-cam_test.png
--rw-r--r-- 1 runner runner  66388 Dec  2 19:06 repo-cones.png
--rw-r--r-- 1 runner runner 189836 Dec  2 19:06 repo-two_lights.png
+total 1960
+drwxr-xr-x 2 runner runner   4096 Dec  2 19:30 .
+drwxr-xr-x 5 runner runner   4096 Dec  2 19:21 ..
+-rw-r--r-- 1 runner runner 178397 Dec  2 19:30 demo-01_sphere.png
+-rw-r--r-- 1 runner runner 200946 Dec  2 19:30 demo-02_cylinder.png
+-rw-r--r-- 1 runner runner 144956 Dec  2 19:30 demo-03_cone.png
+-rw-r--r-- 1 runner runner 294481 Dec  2 19:30 demo-04_multi_light.png
+-rw-r--r-- 1 runner runner 261984 Dec  2 19:30 demo-05_checker.png
+-rw-r--r-- 1 runner runner 371756 Dec  2 19:30 demo-06_earth_bump.png
+-rw-r--r-- 1 runner runner 285755 Dec  2 19:30 demo-07_all.png
+-rw-r--r-- 1 runner runner  52808 Dec  2 19:30 repo-a.png
+-rw-r--r-- 1 runner runner  72697 Dec  2 19:30 repo-cam_test.png
+-rw-r--r-- 1 runner runner  34996 Dec  2 19:30 repo-cones.png
+-rw-r--r-- 1 runner runner  85332 Dec  2 19:30 repo-two_lights.png

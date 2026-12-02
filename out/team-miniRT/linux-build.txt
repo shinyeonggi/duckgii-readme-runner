@@ -6,5 +6,5 @@ mandatory/ray/phong_light.c: In function ‘phong_lighting’:
 mandatory/ray/phong_light.c:19:26: warning: variable ‘l’ set but not used [-Wunused-but-set-variable]
    19 |         t_light         *l;
       |                          ^
--rwxr-xr-x 1 runner runner 132368 Dec  2 19:05 miniRT
--rwxr-xr-x 1 runner runner 132624 Dec  2 19:05 miniRT_bonus
+-rwxr-xr-x 1 runner runner 132368 Dec  2 19:22 miniRT
+-rwxr-xr-x 1 runner runner 132624 Dec  2 19:23 miniRT_bonus

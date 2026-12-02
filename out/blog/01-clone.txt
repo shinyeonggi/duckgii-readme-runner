@@ -1,0 +1,11 @@
+[1;32m$[0m git clone https://github.com/duckgii/duckgii.github.io.git && ls duckgii.github.io
+Cloning into 'duckgii.github.io'...
+Gemfile
+LICENSE
+README.md
+_config.yml
+_data
+_plugins
+_posts
+_tabs
+index.html

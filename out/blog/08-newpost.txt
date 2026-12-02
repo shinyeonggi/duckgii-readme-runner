@@ -1,0 +1,11 @@
+[1;32m$[0m ls _posts | tail -n 3 && head -n 8 _posts/$(ls _posts | tail -n 1)
+2026-12-01-briefing-2026-12-01.md
+2026-12-02-briefing-2026-12-02.md
+---
+title: "12월 2일 IT 브리핑: AWS 트레이니움4, 앤트로픽 AI 개발 속도제한"
+date: 2026-12-02 07:38:00 +0900
+categories: [시사 브리핑, IT]
+tags: [aws, ai 반도체, 반도체 수출, ai 안전, 보안, ai 에이전트]
+description: AWS 트레이니움4와 GPU 200만 개 증설, 11월 수출 역대 최대, 앤트로픽 차기 모델 훈련 연기, 금융권 연쇄 해킹.
+---
+

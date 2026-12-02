@@ -1,0 +1,10 @@
+[1;32m$[0m bundle exec jekyll serve --detach
+Configuration file: /home/runner/duckgii.github.io/_config.yml
+            Source: /home/runner/duckgii.github.io
+       Destination: /home/runner/duckgii.github.io/_site
+ Incremental build: disabled. Enable with --incremental
+      Generating... 
+                    done in 0.625 seconds.
+ Auto-regeneration: disabled when running server detached.
+    Server address: http://127.0.0.1:4000/
+Server detached with pid '3989'. Run `pkill -f jekyll' or `kill -9 3989' to stop the server.

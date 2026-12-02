@@ -1,0 +1,1 @@
+[1;32m$[0m pkill -f "jekyll serve" && echo "서버 종료"

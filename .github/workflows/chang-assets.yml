@@ -1,0 +1,29 @@
+name: chang-assets
+on:
+  push:
+    paths: ['.github/workflows/chang-assets.yml', 'scripts/web/chang_assets.mjs', 'scripts/web/term_render.mjs', 'assets-src/chang-bbo/**']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: setup
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-color-emoji fonts-dejavu-core >/dev/null
+          cp -r scripts/web /tmp/pw && cd /tmp/pw && npm install --silent && npx playwright install --with-deps chromium >/dev/null
+      - name: build
+        run: |
+          cp scripts/web/chang_assets.mjs scripts/web/term_render.mjs /tmp/pw/
+          (cd /tmp/pw && node chang_assets.mjs $GITHUB_WORKSPACE)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/chang-bbo
+          git commit -q -m "chang-bbo README 이미지 갱신" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((RANDOM % 10 + 3)); done
+          exit 1

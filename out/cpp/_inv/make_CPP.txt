@@ -1,0 +1,1131 @@
+===== ./cpp00/ex00/Makefile
+CC = c++
+NAME = megaphone
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+SRCS = Megaphone.cpp
+SRCS_OBJS = Megaphone.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp00/ex01/Makefile
+CC = c++
+NAME = phonebook
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+SRCS = Contact.cpp PhoneBook.cpp main.cpp
+SRCS_OBJS = Contact.o PhoneBook.o main.o
+SRCS_HPPS =  Contact.hpp PhoneBook.hpp
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp $(SRCS_HPPS)
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp00/ex02/Makefile
+CC = c++
+NAME = account
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+SRCS = Account.cpp tests.cpp
+SRCS_OBJS = Account.o tests.o
+SRCS_HPPS = Account.hpp
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp $(SRCS_HPPS)
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp01/ex00/Makefile
+CC = c++
+NAME = zombie
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+SRCS = main.cpp \
+		newZombie.cpp \
+		randomChump.cpp \
+		Zombie.cpp
+SRCS_OBJS = main.o \
+		newZombie.o \
+		randomChump.o \
+		Zombie.o
+SRCS_HPPS = Zombie.hpp
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp01/ex01/Makefile
+CC = c++
+NAME = zombie
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+SRCS = main.cpp \
+		zombieHorde.cpp \
+		Zombie.cpp
+SRCS_OBJS = main.o \
+		Zombie.o \
+		zombieHorde.o
+SRCS_HPPS = Zombie.hpp
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp01/ex02/Makefile
+CC = c++
+NAME = zombie
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+SRCS = main.cpp
+
+SRCS_OBJS = main.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp01/ex03/Makefile
+CC = c++
+NAME = weapon
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+SRCS = main.cpp \
+		HumanA.cpp \
+		HumanB.cpp \
+		Weapon.cpp
+SRCS_OBJS = main.o \
+		HumanA.o \
+		HumanB.o \
+		Weapon.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp01/ex04/Makefile
+CC = c++
+NAME = sed
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+SRCS = main.cpp
+SRCS_OBJS = main.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp01/ex05/Makefile
+CC = c++
+NAME = harl
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+SRCS = main.cpp \
+		Harl.cpp
+SRCS_OBJS = main.o \
+			Harl.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp01/ex06/Makefile
+CC = c++
+NAME = harlFilter
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+SRCS = main.cpp \
+		Harl.cpp
+SRCS_OBJS = main.o \
+			Harl.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp02/ex00/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+SRCS = main.cpp \
+		Fixed.cpp
+SRCS_OBJS = main.o \
+			Fixed.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp02/ex01/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+SRCS = main.cpp \
+		Fixed.cpp
+SRCS_OBJS = main.o \
+			Fixed.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp02/ex02/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror #-fsanitize=address -g3
+SRCS = main.cpp \
+		Fixed.cpp
+SRCS_OBJS = main.o \
+			Fixed.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp02/ex03/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror #-fsanitize=address -g3
+SRCS = main.cpp \
+		Fixed.cpp \
+		Point.cpp \
+		bsp.cpp 
+SRCS_OBJS = main.o \
+			Fixed.o \
+			Point.o \
+			bsp.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp03/ex00/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+SRCS = main.cpp \
+		ClapTrap.cpp
+SRCS_OBJS = main.o \
+			ClapTrap.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp03/ex01/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+SRCS = main.cpp \
+		ClapTrap.cpp \
+		ScavTrap.cpp
+SRCS_OBJS = main.o \
+			ClapTrap.o \
+			ScavTrap.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp03/ex02/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+
+SRCS = main.cpp \
+		ClapTrap.cpp \
+		ScavTrap.cpp \
+		FragTrap.cpp
+
+SRCS_OBJS = main.o \
+			ClapTrap.o \
+			ScavTrap.o \
+			FragTrap.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp03/ex03/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+SRCS = main.cpp \
+		ClapTrap.cpp \
+		FragTrap.cpp \
+		ScavTrap.cpp \
+		DiamondTrap.cpp
+
+SRCS_OBJS = main.o \
+			ClapTrap.cpp \
+			FragTrap.o \
+			ScavTrap.o \
+			DiamondTrap.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp04/ex00/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+SRCS = main.cpp \
+		Animal.cpp \
+		Cat.cpp \
+		Dog.cpp \
+		WrongAnimal.cpp \
+		WrongCat.cpp
+SRCS_OBJS = main.o \
+			Animal.o \
+			Cat.o \
+			Dog.o \
+			WrongAnimal.o \
+			WrongCat.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp04/ex01/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+SRCS = main.cpp \
+		Animal.cpp \
+		Cat.cpp \
+		Dog.cpp \
+		WrongAnimal.cpp \
+		WrongCat.cpp \
+		Brain.cpp
+SRCS_OBJS = main.o \
+			Animal.o \
+			Cat.o \
+			Dog.o \
+			WrongAnimal.o \
+			WrongCat.o \
+			Brain.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp04/ex02/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+SRCS = main.cpp \
+		AAnimal.cpp \
+		Cat.cpp \
+		Dog.cpp \
+		WrongAnimal.cpp \
+		WrongCat.cpp \
+		Brain.cpp
+SRCS_OBJS = main.o \
+			AAnimal.o \
+			Cat.o \
+			Dog.o \
+			WrongAnimal.o \
+			WrongCat.o \
+			Brain.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp04/ex03/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+SRCS = main.cpp \
+		AMateria.cpp \
+		Character.cpp \
+		Cure.cpp \
+		Ice.cpp \
+		MateriaSource.cpp
+SRCS_OBJS = main.o \
+			AMateria.o \
+			Character.o \
+			Cure.o \
+			Ice.o \
+			MateriaSource.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp05/ex00/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+
+SRCS = main.cpp \
+		Bureaucrat.cpp
+
+SRCS_OBJS = main.o \
+			Bureaucrat.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp05/ex01/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+
+SRCS = main.cpp \
+		Bureaucrat.cpp \
+		Form.cpp
+
+SRCS_OBJS = main.o \
+			Bureaucrat.o \
+			Form.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp05/ex02/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+
+SRCS = main.cpp \
+		Bureaucrat.cpp \
+		PresidentialPardonForm.cpp\
+		RobotomyRequestForm.cpp\
+		ShrubberyCreationForm.cpp\
+		AForm.cpp
+
+SRCS_OBJS = main.o \
+			PresidentialPardonForm.o\
+			RobotomyRequestForm.o\
+			ShrubberyCreationForm.o\
+			Bureaucrat.o \
+			AForm.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+	rm -f centos_shrubbery
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp05/ex03/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+
+SRCS = main.cpp \
+		Bureaucrat.cpp \
+		PresidentialPardonForm.cpp\
+		RobotomyRequestForm.cpp\
+		ShrubberyCreationForm.cpp\
+		AForm.cpp\
+		Intern.cpp
+
+SRCS_OBJS = main.o \
+			PresidentialPardonForm.o\
+			RobotomyRequestForm.o\
+			ShrubberyCreationForm.o\
+			Bureaucrat.o \
+			AForm.o\
+			Intern.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+	rm -f centos_shrubbery
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp06/ex00/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+
+SRCS = main.cpp \
+		ScalarConverter.cpp
+
+SRCS_OBJS = main.o \
+			ScalarConverter.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp06/ex01/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+
+SRCS = main.cpp \
+		Serializer.cpp
+
+SRCS_OBJS = main.o \
+			Serializer.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp06/ex02/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+
+SRCS = main.cpp \
+		func.cpp
+
+SRCS_OBJS = main.o \
+			func.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp07/ex00/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+
+SRCS = main.cpp 
+
+SRCS_OBJS = main.o 
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp07/ex01/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+
+SRCS = main.cpp 
+
+SRCS_OBJS = main.o 
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp07/ex02/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+
+SRCS = main.cpp 
+
+SRCS_OBJS = main.o 
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp08/ex00/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+
+SRCS = main.cpp 
+
+SRCS_OBJS = main.o 
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp08/ex01/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+
+SRCS = main.cpp \
+		Span.cpp
+		
+SRCS_OBJS = main.o \
+			Span.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp08/ex02/Makefile
+CC = c++
+NAME = a.out
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+
+SRCS = main.cpp 
+
+SRCS_OBJS = main.o 
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp09/ex00/Makefile
+CC = c++
+NAME = btc
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+
+SRCS = main.cpp \
+		BitcoinExchange.cpp
+		
+SRCS_OBJS = main.o \
+			BitcoinExchange.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp09/ex01/Makefile
+CC = c++
+NAME = RPN
+CFLAGS = -std=c++98 -Wall -Wextra -Werror
+
+SRCS = main.cpp \
+		RPN.cpp
+		
+SRCS_OBJS = main.o \
+			RPN.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re===== ./cpp09/ex02/Makefile
+CC = c++
+NAME = PmergeMe
+CFLAGS = -std=c++98 -fsanitize=address -Wall -Wextra -Werror
+
+SRCS = main.cpp \
+		PmergeMe.cpp
+		
+SRCS_OBJS = main.o \
+			PmergeMe.o
+
+all : $(NAME)
+
+clean :
+	rm -f $(SRCS_OBJS)
+
+fclean : clean
+	rm -f $(NAME)
+
+re:
+	make fclean
+	make all
+
+$(NAME) : $(SRCS_OBJS)
+		$(CC) $(CFLAGS) $^ -o $@
+
+%.o: %.cpp
+	$(CC) $(CFLAGS) -c $< -o $@
+
+.PHONY : all clean fclean re

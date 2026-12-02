@@ -46,9 +46,13 @@ cc -Wall -Wextra -Werror -c ft_lstmap_bonus.c -o ft_lstmap_bonus.o
 ar rc libft.a ft_atoi.o ft_bzero.o ft_isalpha.o ft_memcmp.o ft_strdup.o ft_strnstr.o ft_atoi.o ft_isascii.o ft_memcpy.o ft_strlcat.o ft_strrchr.o ft_bzero.o ft_isdigit.o ft_memmove.o ft_strlcpy.o ft_calloc.o ft_isprint.o ft_memset.o ft_strlen.o ft_tolower.o ft_isalnum.o ft_memchr.o ft_strchr.o ft_strncmp.o ft_toupper.o ft_substr.o ft_strjoin.o ft_strtrim.o ft_split.o ft_itoa.o ft_strmapi.o ft_striteri.o ft_putchar_fd.o ft_putstr_fd.o ft_putendl_fd.o ft_putnbr_fd.o ft_lstnew_bonus.o ft_lstadd_front_bonus.o ft_lstsize_bonus.o ft_lstlast_bonus.o ft_lstadd_back_bonus.o ft_lstdelone_bonus.o ft_lstclear_bonus.o ft_lstiter_bonus.o ft_lstmap_bonus.o
 touch bonus
 cc -Wall -Wextra -Werror  -Imlx -c mandatory/fractol.c -o mandatory/fractol.o
-In file included from mandatory/fractol.c:13:
-mandatory/fractol.h:16:11: fatal error: 'mlx.h' file not found
-   16 | # include <mlx.h>
-      |           ^~~~~~~
+cc -Wall -Wextra -Werror  -Imlx -c mandatory/fractol_utils.c -o mandatory/fractol_utils.o
+cc -Wall -Wextra -Werror  -Imlx -c mandatory/key_hook.c -o mandatory/key_hook.o
+cc -Wall -Wextra -Werror  -Imlx -c mandatory/mouse_hook.c -o mandatory/mouse_hook.o
+cc -Wall -Wextra -Werror  -Imlx -c mandatory/calculate_type.c -o mandatory/calculate_type.o
+cc -Wall -Wextra -Werror  -Imlx -c mandatory/ft_atod.c -o mandatory/ft_atod.o
+mandatory/ft_atod.c:60:7: error: variable 'len' set but not used [-Werror,-Wunused-but-set-variable]
+   60 |         int             len;
+      |                         ^
 1 error generated.
-make: *** [mandatory/fractol.o] Error 1
+make: *** [mandatory/ft_atod.o] Error 1

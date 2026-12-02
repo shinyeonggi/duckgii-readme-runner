@@ -1,0 +1,6 @@
+[1;32m$[0m make bonus
+bonus_file/rt_parser/get_cone_data_bonus.c:31:12: error: variable 'frist' set but not used [-Werror,-Wunused-but-set-variable]
+   31 |         t_object        *frist;
+      |                          ^
+1 error generated.
+make: *** [obj/get_cone_data_bonus.o] Error 1

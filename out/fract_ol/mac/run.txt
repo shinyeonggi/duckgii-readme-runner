@@ -1,0 +1,41 @@
+win Fractol: 
+could not create image from window
+cap /Users/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/fract_ol/mac/m-mandelbrot.png
+win Fractol: 
+could not create image from window
+cap /Users/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/fract_ol/mac/m-julia.png
+win Fractol: 
+scroll 314 472 -1 2
+could not create image from window
+cap /Users/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/fract_ol/mac/m-scroll-neg2.png
+scroll 314 472 1 2
+could not create image from window
+cap /Users/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/fract_ol/mac/m-scroll-pos2.png
+key 53
+ESC: exited
+win Fractol: 
+could not create image from window
+cap /Users/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/fract_ol/mac/b-mandelbrot.png
+key 123
+key 123
+key 123
+could not create image from window
+cap /Users/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/fract_ol/mac/b-left3.png
+key 12
+could not create image from window
+cap /Users/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/fract_ol/mac/b-color-q.png
+key 13
+could not create image from window
+cap /Users/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/fract_ol/mac/b-color-w.png
+key 14
+could not create image from window
+cap /Users/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/fract_ol/mac/b-color-e.png
+key 15
+could not create image from window
+cap /Users/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/fract_ol/mac/b-color-r.png
+win Fractol: 
+could not create image from window
+cap /Users/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/fract_ol/mac/b-burning.png
+win Fractol: 
+could not create image from window
+cap /Users/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/fract_ol/mac/b-julia-2.png

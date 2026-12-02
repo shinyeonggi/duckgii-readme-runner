@@ -1,8 +1,12 @@
 [1;32m$[0m make bonus
 cc -Wall -Wextra -Werror  -Imlx -c bonus/fractol_bonus.c -o bonus/fractol_bonus.o
-In file included from bonus/fractol_bonus.c:13:
-bonus/fractol_bonus.h:16:11: fatal error: 'mlx.h' file not found
-   16 | # include <mlx.h>
-      |           ^~~~~~~
+cc -Wall -Wextra -Werror  -Imlx -c bonus/fractol_utils_bonus.c -o bonus/fractol_utils_bonus.o
+cc -Wall -Wextra -Werror  -Imlx -c bonus/key_hook_bonus.c -o bonus/key_hook_bonus.o
+cc -Wall -Wextra -Werror  -Imlx -c bonus/mouse_hook_bonus.c -o bonus/mouse_hook_bonus.o
+cc -Wall -Wextra -Werror  -Imlx -c bonus/calculate_type_bonus.c -o bonus/calculate_type_bonus.o
+cc -Wall -Wextra -Werror  -Imlx -c bonus/ft_atod_bonus.c -o bonus/ft_atod_bonus.o
+bonus/ft_atod_bonus.c:60:7: error: variable 'len' set but not used [-Werror,-Wunused-but-set-variable]
+   60 |         int             len;
+      |                         ^
 1 error generated.
-make: *** [bonus/fractol_bonus.o] Error 1
+make: *** [bonus/ft_atod_bonus.o] Error 1

@@ -1,0 +1,4 @@
+win miniRT: 63 0 0 1200 900
+cap /Users/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/miniRT/mac/rt-scene.png
+key 53
+ESC: still running

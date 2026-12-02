@@ -1,0 +1,6 @@
+win miniRT: 
+could not create image from window
+cap /Users/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/team-miniRT/mac/mandatory-b.png
+win miniRT: 
+could not create image from window
+cap /Users/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/team-miniRT/mac/bonus-a.png

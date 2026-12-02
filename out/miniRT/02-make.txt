@@ -1,8 +1,19 @@
 [1;32m$[0m make
 cc -Imlx  -Imlx -c mandatory/main.c -o mandatory/main.o 
-In file included from mandatory/main.c:13:
-mandatory/minirt.h:16:11: fatal error: 'mlx.h' file not found
-   16 | # include <mlx.h>
-      |           ^~~~~~~
-1 error generated.
-make: *** [mandatory/main.o] Error 1
+cc -Imlx  -Imlx -c mandatory/utile.c -o mandatory/utile.o 
+cc -Imlx  -Imlx -c mandatory/vector/vec_div_mul.c -o mandatory/vector/vec_div_mul.o 
+cc -Imlx  -Imlx -c mandatory/vector/vec_init.c -o mandatory/vector/vec_init.o 
+cc -Imlx  -Imlx -c mandatory/vector/vec_plus_minus.c -o mandatory/vector/vec_plus_minus.o 
+cc -Imlx  -Imlx -c mandatory/vector/vec_pro.c -o mandatory/vector/vec_pro.o 
+cc -Imlx  -Imlx -c mandatory/vector/vec_utile.c -o mandatory/vector/vec_utile.o 
+cc -Imlx  -Imlx -c mandatory/ray/cam.c -o mandatory/ray/cam.o 
+cc -Imlx  -Imlx -c mandatory/ray/ray.c -o mandatory/ray/ray.o 
+cc -Imlx  -Imlx -c mandatory/ray/light.c -o mandatory/ray/light.o 
+cc -Imlx  -Imlx -c mandatory/ray/phong_light.c -o mandatory/ray/phong_light.o 
+cc -Imlx  -Imlx -c mandatory/ray/shadow.c -o mandatory/ray/shadow.o 
+cc -Imlx  -Imlx -c mandatory/sphere/sphere.c -o mandatory/sphere/sphere.o 
+cc -Imlx  -Imlx -c mandatory/sphere/object.c -o mandatory/sphere/object.o 
+cc -Imlx  -Imlx -c mandatory/sphere/plane.c -o mandatory/sphere/plane.o 
+cc -Imlx  -Imlx -c mandatory/sphere/cylinder.c -o mandatory/sphere/cylinder.o 
+cc -Imlx  -Imlx -c mandatory/hit/hit.c -o mandatory/hit/hit.o 
+cc -Imlx  -lmlx -framework OpenGL -framework AppKit mandatory/main.o mandatory/utile.o mandatory/vector/vec_div_mul.o mandatory/vector/vec_init.o mandatory/vector/vec_plus_minus.o mandatory/vector/vec_pro.o mandatory/vector/vec_utile.o mandatory/ray/cam.o mandatory/ray/ray.o mandatory/ray/light.o mandatory/ray/phong_light.o mandatory/ray/shadow.o mandatory/sphere/sphere.o mandatory/sphere/object.o mandatory/sphere/plane.o mandatory/sphere/cylinder.o mandatory/hit/hit.o -o miniRT 

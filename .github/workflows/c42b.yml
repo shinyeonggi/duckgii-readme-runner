@@ -1,0 +1,35 @@
+name: c42b
+on:
+  push:
+    paths: ['.github/workflows/c42b.yml', 'scripts/c42b/**']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: c42b
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: 실행 캡처 (Ubuntu x86_64)
+        run: bash scripts/c42b/run2.sh
+      - name: 글꼴, Playwright 설치
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk fonts-dejavu-core > /dev/null
+          npm init -y > /dev/null
+          npm i playwright@1.49.1 > /dev/null
+          npx playwright install --with-deps chromium > /dev/null
+      - name: 터미널 화면 렌더링
+        run: NODE_PATH=$PWD/node_modules node scripts/c42/render.js
+      - name: 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/c42/txt assets/ft_printf assets/pushswap assets/philosophers assets/getNextLine
+          git commit -q -m "c42b: ft_printf, push_swap, philosophers 실행 화면" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((RANDOM % 10 + 3)); done
+          exit 1

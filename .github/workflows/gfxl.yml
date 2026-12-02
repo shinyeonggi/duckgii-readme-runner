@@ -1,0 +1,23 @@
+name: gfxl
+on:
+  push:
+    paths: ['.github/workflows/gfxl.yml', 'scripts/gfxl/**']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: gfxl
+  cancel-in-progress: true
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/gfxl/linux.sh
+  team:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/gfxl/team.sh

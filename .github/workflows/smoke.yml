@@ -1,0 +1,24 @@
+name: smoke
+on:
+  push:
+    paths: ['.github/workflows/smoke.yml', 'scripts/common.sh']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: smoke
+        run: |
+          source scripts/common.sh
+          install_freeze
+          git clone --depth 1 https://github.com/duckgii/Libft /tmp/Libft
+          shot out/smoke/make.png /tmp/Libft make
+          sudo apt-get update -qq && sudo apt-get install -y -qq xvfb x11-apps imagemagick >/dev/null
+          Xvfb :99 -screen 0 800x600x24 & sleep 2
+          DISPLAY=:99 xeyes & sleep 2
+          DISPLAY=:99 import -window root out/smoke/x11.png
+          ls -la out/smoke
+          commit_out

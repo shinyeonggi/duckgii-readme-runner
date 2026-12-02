@@ -1,0 +1,3 @@
+#title: Terminal: 보너스 4명, 310 200 100 (사망)
+#max: 40
+[1;32m$[0m ./philo_bonus 4 310 200 100

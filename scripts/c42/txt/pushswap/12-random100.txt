@@ -1,0 +1,8 @@
+#title: Terminal: 무작위 100개 (기준 700회 미만)
+#max: 40
+[1;32m$[0m for i in 1 2 3 4 5; do ARG=$(python3 -c "import random; print(*random.sample(range(-5000, 5000), 100))"); echo "100개 #$i: $(./push_swap $ARG | wc -l | tr -d " ")회, checker: $(./push_swap $ARG | ./checker $ARG)"; done
+100개 #1: 692회, checker: OK
+100개 #2: 692회, checker: OK
+100개 #3: 692회, checker: OK
+100개 #4: 692회, checker: OK
+100개 #5: 692회, checker: OK

@@ -1,0 +1,10 @@
+#title: Terminal: Apple Silicon macOS에서 make
+#max: 20
+[1;32m$[0m make 2>&1 | tail -n 6
+cc -Wall -Wextra -Werror  -c command.c -o command.o
+cc -Wall -Wextra -Werror  -c push_swap.c -o push_swap.o
+push_swap.c:89:20: error: cast to smaller integer type 'int' from 'void *' [-Werror,-Wvoid-pointer-to-int-cast]
+   89 |                 num_arr[idx++] = (int)temp->content;
+      |                                  ^~~~~~~~~~~~~~~~~~
+1 error generated.
+make: *** [push_swap.o] Error 1

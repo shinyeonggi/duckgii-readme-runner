@@ -1,0 +1,6 @@
+#title: Terminal: 도구 확인 (Ubuntu)
+#max: 20
+[1;32m$[0m uname -sm; cc --version | head -1; make --version | head -1
+Linux x86_64
+cc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+GNU Make 4.4.1

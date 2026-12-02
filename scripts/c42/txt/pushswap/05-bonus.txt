@@ -1,0 +1,4 @@
+#title: Terminal: checker 빌드
+#max: 20
+[1;32m$[0m make bonus CFLAGS='-Wall -Wextra' > /dev/null 2>&1; cc -o checker checker.o command_bonus.o push_bonus.o reverse_bonus.o rotate_bonus.o swap_bonus.o execute_bonus.o check_sort_bonus.o free_bonus.o command_array_bonus.o get_next_line/get_next_line.o get_next_line/get_next_line_utils.o printf/libftprintf.a libft/libft.a && ls -l checker
+-rwxr-xr-x 1 runner runner 27352 Dec  2 19:38 checker

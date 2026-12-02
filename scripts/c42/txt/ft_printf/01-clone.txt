@@ -1,0 +1,10 @@
+#title: Terminal: 코드 받기
+#max: 30
+[1;32m$[0m git clone https://github.com/duckgii/ft_printf.git && cd ft_printf && ls
+Cloning into 'ft_printf'...
+Makefile
+README.md
+ft_printf.c
+ft_printf.h
+print_format.c
+print_format2.c

@@ -1,0 +1,6 @@
+#title: Terminal: checker 예외
+#max: 40
+[1;32m$[0m printf 'xx\n' | ./checker 2 1 3; ./checker 1 1 2 < /dev/null; ./checker 1 2 3 < /dev/null
+Error
+Error
+OK

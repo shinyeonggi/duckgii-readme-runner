@@ -1,0 +1,5 @@
+#title: Terminal: 정리
+#max: 20
+[1;32m$[0m make fclean > /dev/null; ls push_swap checker 2>&1
+ls: cannot access 'push_swap': No such file or directory
+ls: cannot access 'checker': No such file or directory

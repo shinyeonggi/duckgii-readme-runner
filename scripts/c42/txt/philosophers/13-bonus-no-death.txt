@@ -1,0 +1,4 @@
+#title: Terminal: 보너스 5명 (5초 뒤 중단)
+#max: 30
+[1;32m$[0m timeout 5 ./philo_bonus 5 800 200 200 > log.txt; echo "5초 동안 $(wc -l < log.txt | tr -d ' ')줄 출력, died: $(grep -c died log.txt)"; head -n 10 log.txt
+5초 동안 0줄 출력, died: 0

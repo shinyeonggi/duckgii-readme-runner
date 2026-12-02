@@ -1,0 +1,9 @@
+#title: Terminal: make (기본 플래그)
+#max: 20
+[1;32m$[0m make 2>&1 | tail -n 6
+   26 |                 return ((char *)malloc(0));
+      |                         ^
+cc1: all warnings being treated as errors
+make[1]: *** [Makefile:20: ft_substr.o] Error 1
+make[1]: Leaving directory '~/demo/pushswap/libft'
+make: *** [Makefile:78: libft/libft.a] Error 2

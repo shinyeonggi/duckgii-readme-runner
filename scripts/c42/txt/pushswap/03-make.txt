@@ -1,0 +1,7 @@
+#title: Terminal: make (-Werror 빼고)
+#max: 20
+[1;32m$[0m make CFLAGS='-Wall -Wextra' 2>&1 | tail -n 4
+/usr/bin/x86_64-linux-gnu-ld.bfd: radix_utile.c:(.text+0x465): undefined reference to `ft_printf'
+/usr/bin/x86_64-linux-gnu-ld.bfd: radix_utile.o:radix_utile.c:(.text+0x47b): more undefined references to `ft_printf' follow
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:72: push_swap] Error 1

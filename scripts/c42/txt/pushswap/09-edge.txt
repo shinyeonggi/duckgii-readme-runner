@@ -1,0 +1,7 @@
+#title: Terminal: 경계 입력
+#max: 40
+[1;32m$[0m ./push_swap; echo "인자 없음: 출력 없음, exit $?"; echo "정렬된 입력 1 2 3 4 5: $(./push_swap 1 2 3 4 5 | wc -l | tr -d ' ')회"; echo "하나 42: $(./push_swap 42 | wc -l | tr -d ' ')회"; ./push_swap "3 2 1" | tr '\n' ' '; echo '(따옴표로 묶은 입력)'
+인자 없음: 출력 없음, exit 1
+정렬된 입력 1 2 3 4 5: 0회
+하나 42: 0회
+sa rra (따옴표로 묶은 입력)

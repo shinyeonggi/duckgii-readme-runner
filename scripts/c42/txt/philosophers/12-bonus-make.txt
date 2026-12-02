@@ -1,0 +1,6 @@
+#title: Terminal: make (보너스, Linux)
+#max: 20
+[1;32m$[0m make CFLAGS='-Wall -Wextra -pthread -include fcntl.h' 2>&1 | tail -n 2; ls -l philo_bonus
+cc -Wall -Wextra -pthread -include fcntl.h  -c child_print_bonus.c -o child_print_bonus.o
+cc -Wall -Wextra -pthread -include fcntl.h -o philo_bonus main_bonus.o parse_bonus.o utile_bonus.o child_main_bonus.o child_status_bonus.o child_utile_bonus.o ft_strncmp_bonus.o child_print_bonus.o
+-rwxr-xr-x 1 runner runner 22000 Dec  2 19:39 philo_bonus

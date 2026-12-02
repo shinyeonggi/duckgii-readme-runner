@@ -1,0 +1,7 @@
+#title: Terminal: make (보너스, 기본 플래그)
+#max: 20
+[1;32m$[0m make 2>&1 | tail -n 4
+   55 |         if (pid > 0)
+      |                 ^
+cc1: all warnings being treated as errors
+make: *** [Makefile:34: main_bonus.o] Error 1

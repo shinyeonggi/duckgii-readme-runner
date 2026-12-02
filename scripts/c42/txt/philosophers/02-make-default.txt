@@ -1,0 +1,7 @@
+#title: Terminal: make (기본 플래그)
+#max: 20
+[1;32m$[0m make 2>&1 | tail -n 4
+   36 |         int             idx;
+      |                         ^~~
+cc1: all warnings being treated as errors
+make: *** [Makefile:39: free2.o] Error 1

@@ -1,0 +1,5 @@
+#title: Terminal: 철학자 1명 (사망)
+#max: 20
+[1;32m$[0m ./philo 1 800 200 200
+0 1 has taken a fork
+800 1 died

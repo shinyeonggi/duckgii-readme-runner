@@ -1,0 +1,11 @@
+#title: Terminal: Apple Silicon macOS에서 make
+#max: 20
+[1;32m$[0m make
+cc -Wall -Wextra -Werror  -c main.c -o main.o
+cc -Wall -Wextra -Werror  -c free.c -o free.o
+cc -Wall -Wextra -Werror  -c free2.c -o free2.o
+free2.c:36:7: error: variable 'idx' set but not used [-Werror,-Wunused-but-set-variable]
+   36 |         int             idx;
+      |                         ^
+1 error generated.
+make: *** [free2.o] Error 1

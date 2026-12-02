@@ -1,0 +1,18 @@
+#title: Terminal: 테스트 실행
+#max: 40
+[1;32m$[0m cc -Wall -Wextra -Werror main.c printf.a -o printf_test && ./printf_test
+ft_printf | A hello -42 -2147483648 4294967295
+   printf | A hello -42 -2147483648 4294967295
+return: 47 / 47
+
+ft_printf | ff FF 0x7ffc141dcb14 %
+   printf | ff FF 0x7ffc141dcb14 %
+return: 35 / 35
+
+ft_printf | 0 2147483647 0 0
+   printf | 0 2147483647 0 0
+return: 29 / 29
+
+ft_printf | (null)
+   printf | (null)
+return: 19 / 19

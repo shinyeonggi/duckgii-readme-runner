@@ -1,0 +1,4 @@
+#title: Terminal: push_swap 직접 링크
+#max: 20
+[1;32m$[0m cc -o push_swap command.o push_swap.o push.o reverse.o rotate.o swap.o free.o indexing.o radix_sort.o small_case.o start_magic.o radix_utile.o printf/libftprintf.a libft/libft.a && ls -l push_swap
+-rwxr-xr-x 1 runner runner 27360 Dec  2 19:38 push_swap

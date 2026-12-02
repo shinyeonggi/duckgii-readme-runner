@@ -1,0 +1,13 @@
+#title: Terminal: 정리
+#max: 20
+[1;32m$[0m make fclean; ls
+rm -f ft_printf.o print_format.o print_format2.o
+rm -f printf.a
+Makefile
+README.md
+ft_printf.c
+ft_printf.h
+main.c
+print_format.c
+print_format2.c
+printf_test

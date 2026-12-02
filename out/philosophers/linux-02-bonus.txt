@@ -1,0 +1,8 @@
+[1;32m$[0m make && ./philo_bonus 4 310 200 100
+cc -Wall -Wextra -Werror  -c main_bonus.c -o main_bonus.o
+main_bonus.c: In function ‘start_process’:
+main_bonus.c:55:17: error: ordered comparison of pointer with integer zero [-Werror=extra]
+   55 |         if (pid > 0)
+      |                 ^
+cc1: all warnings being treated as errors
+make: *** [Makefile:34: main_bonus.o] Error 1

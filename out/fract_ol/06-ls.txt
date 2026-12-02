@@ -1,2 +1,2 @@
 [1;32m$[0m ls -l fractol
-ls: fractol: No such file or directory
+-rwxr-xr-x  1 runner  staff  179944 Dec  2 19:04 fractol

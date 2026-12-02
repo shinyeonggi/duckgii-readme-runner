@@ -1,3 +1,4 @@
 [1;32m$[0m ./fractol Julia 0.3
-bash: ./fractol: No such file or directory
+it is not valid paramiter!!
+valid paramiter is "Julia num1 num2"or "Mandelbrot.
 

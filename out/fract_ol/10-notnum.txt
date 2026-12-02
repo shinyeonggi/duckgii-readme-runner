@@ -1,1 +1,2 @@
 [1;32m$[0m ./fractol Julia abc 0.3
+it is not valid number!!

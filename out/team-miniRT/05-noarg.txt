@@ -1,1 +1,2 @@
 [1;32m$[0m ./miniRT
+miniRT: Operation not permitted

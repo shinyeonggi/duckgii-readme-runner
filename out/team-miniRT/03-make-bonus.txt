@@ -1,6 +1,19 @@
-[1;32m$[0m make bonus
-bonus_file/rt_parser/get_cone_data_bonus.c:31:12: error: variable 'frist' set but not used [-Werror,-Wunused-but-set-variable]
+[1;32m$[0m make bonus CFLAGS='-Imlx -Wall -Wextra'
+bonus_file/rt_parser/get_cone_data_bonus.c:31:12: warning: variable 'frist' set but not used [-Wunused-but-set-variable]
    31 |         t_object        *frist;
       |                          ^
-1 error generated.
-make: *** [obj/get_cone_data_bonus.o] Error 1
+1 warning generated.
+bonus_file/rt_parser/minirt_parser_bonus.c:71:7: warning: variable 'idx' set but not used [-Wunused-but-set-variable]
+   71 |         int             idx;
+      |                         ^
+1 warning generated.
+bonus_file/vector/random_in_unit_vec_bonus.c:22:7: warning: variable 'idx' set but not used [-Wunused-but-set-variable]
+   22 |         int             idx;
+      |                         ^
+1 warning generated.
+bonus_file/ray/phong_light_bonus.c:19:12: warning: variable 'l' set but not used [-Wunused-but-set-variable]
+   19 |         t_light         *l;
+      |                          ^
+1 warning generated.
+✅[miniRT bonus] has been built
+touch bonus

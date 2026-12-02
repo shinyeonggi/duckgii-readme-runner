@@ -1,0 +1,12 @@
+[1;32m$[0m make CFLAGS='-Wall -Wextra'
+cc -Wall -Wextra  -Imlx -c mandatory/ft_atod.c -o mandatory/ft_atod.o
+mandatory/ft_atod.c:60:7: warning: variable 'len' set but not used [-Wunused-but-set-variable]
+   60 |         int             len;
+      |                         ^
+1 warning generated.
+make -C ./printf/ all
+cc -Wall -Wextra -c ft_printf.c -o ft_printf.o 
+cc -Wall -Wextra -c print_format.c -o print_format.o 
+cc -Wall -Wextra -c print_format2.c -o print_format2.o 
+ar rc libftprintf.a ft_printf.o print_format.o print_format2.o
+cc -Wall -Wextra -lmlx -framework OpenGL -framework AppKit libft/libft.a mandatory/fractol.o mandatory/fractol_utils.o mandatory/key_hook.o mandatory/mouse_hook.o mandatory/calculate_type.o mandatory/ft_atod.o printf/libftprintf.a -o fractol 

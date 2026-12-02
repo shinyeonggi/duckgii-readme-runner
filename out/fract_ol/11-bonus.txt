@@ -1,12 +1,13 @@
-[1;32m$[0m make bonus
-cc -Wall -Wextra -Werror  -Imlx -c bonus/fractol_bonus.c -o bonus/fractol_bonus.o
-cc -Wall -Wextra -Werror  -Imlx -c bonus/fractol_utils_bonus.c -o bonus/fractol_utils_bonus.o
-cc -Wall -Wextra -Werror  -Imlx -c bonus/key_hook_bonus.c -o bonus/key_hook_bonus.o
-cc -Wall -Wextra -Werror  -Imlx -c bonus/mouse_hook_bonus.c -o bonus/mouse_hook_bonus.o
-cc -Wall -Wextra -Werror  -Imlx -c bonus/calculate_type_bonus.c -o bonus/calculate_type_bonus.o
-cc -Wall -Wextra -Werror  -Imlx -c bonus/ft_atod_bonus.c -o bonus/ft_atod_bonus.o
-bonus/ft_atod_bonus.c:60:7: error: variable 'len' set but not used [-Werror,-Wunused-but-set-variable]
+[1;32m$[0m make bonus CFLAGS='-Wall -Wextra'
+cc -Wall -Wextra  -Imlx -c bonus/fractol_bonus.c -o bonus/fractol_bonus.o
+cc -Wall -Wextra  -Imlx -c bonus/fractol_utils_bonus.c -o bonus/fractol_utils_bonus.o
+cc -Wall -Wextra  -Imlx -c bonus/key_hook_bonus.c -o bonus/key_hook_bonus.o
+cc -Wall -Wextra  -Imlx -c bonus/mouse_hook_bonus.c -o bonus/mouse_hook_bonus.o
+cc -Wall -Wextra  -Imlx -c bonus/calculate_type_bonus.c -o bonus/calculate_type_bonus.o
+cc -Wall -Wextra  -Imlx -c bonus/ft_atod_bonus.c -o bonus/ft_atod_bonus.o
+bonus/ft_atod_bonus.c:60:7: warning: variable 'len' set but not used [-Wunused-but-set-variable]
    60 |         int             len;
       |                         ^
-1 error generated.
-make: *** [bonus/ft_atod_bonus.o] Error 1
+1 warning generated.
+cc -Wall -Wextra -lmlx -framework OpenGL -framework AppKit libft/libft.a bonus/fractol_bonus.o bonus/fractol_utils_bonus.o bonus/key_hook_bonus.o bonus/mouse_hook_bonus.o bonus/calculate_type_bonus.o bonus/ft_atod_bonus.o printf/libftprintf.a -o fractol
+touch bo

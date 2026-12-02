@@ -4,5 +4,5 @@ Configuration file: /home/runner/duckgii.github.io/_config.yml
        Destination: /home/runner/duckgii.github.io/_site
  Incremental build: disabled. Enable with --incremental
       Generating... 
-                    done in 0.802 seconds.
+                    done in 0.605 seconds.
  Auto-regeneration: disabled. Use --watch to enable.

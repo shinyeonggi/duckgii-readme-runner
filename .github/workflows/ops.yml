@@ -95,3 +95,22 @@ jobs:
           shot $O/10-stop.txt ~/duckgii.github.io 'pkill -f "jekyll serve" && echo "서버 종료"'
       - run: source scripts/common.sh && commit_out
         if: always()
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: news
+        run: |
+          source scripts/common.sh
+          O=$GITHUB_WORKSPACE/out/news; mkdir -p $O
+          cd ~
+          shot $O/01-clone.txt ~ 'git clone https://github.com/duckgii/news-scraper-bot.git && ls -a news-scraper-bot'
+          shot $O/02-python.txt ~/news-scraper-bot 'python3 --version && python3 -m venv .venv && echo "가상환경 생성 완료"'
+          shot $O/03-pip.txt ~/news-scraper-bot 'source .venv/bin/activate && pip install -r requirements.txt'
+          shot $O/04-nokey.txt ~/news-scraper-bot 'source .venv/bin/activate && python run.py'
+          shot $O/05-envfile.txt ~/news-scraper-bot 'printf "NAVER_CLIENT_ID=발급받은_ID\nNAVER_CLIENT_SECRET=발급받은_SECRET\nOPENAI_API_KEY=sk-...\nNOTION_TOKEN=ntn_...\nNOTION_PARENT_PAGE_ID=노션_페이지_ID\n" > .env && cat .env'
+      - run: source scripts/common.sh && commit_out
+        if: always()

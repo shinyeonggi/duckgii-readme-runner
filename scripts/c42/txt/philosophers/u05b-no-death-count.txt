@@ -1,0 +1,4 @@
+#title: Terminal: 5명 20번씩 먹고 종료
+#max: 20
+[1;32m$[0m ./philo 5 800 200 200 20 > log.txt; echo "출력 $(wc -l < log.txt | tr -d ' ')줄, 마지막 시각 $(tail -n 1 log.txt | cut -d' ' -f1)ms, died: $(grep -c died log.txt)"
+출력 511줄, 마지막 시각 10208ms, died: 0

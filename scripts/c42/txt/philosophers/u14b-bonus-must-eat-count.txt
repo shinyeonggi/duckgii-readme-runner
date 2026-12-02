@@ -1,0 +1,9 @@
+#title: Terminal: 보너스 7번씩 먹고 종료 (집계)
+#max: 20
+[1;32m$[0m script -qefc './philo_bonus 5 800 200 200 7' eat.txt > /dev/null; tr -d '\r' < eat.txt > eat2.txt; grep 'is eating' eat2.txt | awk '{print "철학자 " $2}' | sort | uniq -c; echo "died: $(grep -c died eat2.txt)"
+      7 철학자 1
+      7 철학자 2
+      8 철학자 3
+      7 철학자 4
+      7 철학자 5
+died: 0

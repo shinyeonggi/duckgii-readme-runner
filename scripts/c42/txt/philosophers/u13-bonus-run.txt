@@ -1,0 +1,148 @@
+#title: Terminal: ./philo_bonus 5 800 200 200 (Ctrl+C 전까지 계속)
+#max: 30
+[1;32m$[0m ./philo_bonus 5 800 200 200
+0 3 has taken a fork
+0 1 has taken a fork
+0 5 has taken a fork
+0 3 has taken a fork
+0 1 has taken a fork
+0 3 is eating
+0 1 is eating
+200 3 is sleeping
+200 4 has taken a fork
+200 5 has taken a fork
+200 2 has taken a fork
+200 1 is sleeping
+200 5 is eating
+200 4 has taken a fork
+200 4 is eating
+400 3 is thinking
+400 1 is thinking
+400 2 has taken a fork
+400 5 is sleeping
+400 3 has taken a fork
+400 2 is eating
+400 1 has taken a fork
+400 4 is sleeping
+401 3 has taken a fork
+401 3 is eating
+600 5 is thinking
+601 4 is thinking
+601 2 is sleeping
+601 5 has taken a fork
+601 1 has taken a fork
+601 1 is eating
+601 3 is sleeping
+601 4 has taken a fork
+601 5 has taken a fork
+601 5 is eating
+801 2 is thinking
+801 2 has taken a fork
+801 4 has taken a fork
+801 1 is sleeping
+801 3 is thinking
+801 4 is eating
+801 5 is sleeping
+801 2 has taken a fork
+801 3 has taken a fork
+801 2 is eating
+1001 1 is thinking
+1001 4 is sleeping
+1001 1 has taken a fork
+1001 3 has taken a fork
+1001 5 is thinking
+1001 3 is eating
+1001 2 is sleeping
+1001 1 has taken a fork
+1001 5 has taken a fork
+1001 1 is eating
+1201 4 is thinking
+1201 2 is thinking
+1201 4 has taken a fork
+1201 3 is sleeping
+1201 5 has taken a fork
+1202 5 is eating
+1202 1 is sleeping
+1202 4 has taken a fork
+1202 2 has taken a fork
+1202 4 is eating
+1401 3 is thinking
+1402 5 is sleeping
+1402 2 has taken a fork
+1402 3 has taken a fork
+1402 1 is thinking
+1402 2 is eating
+1402 3 has taken a fork
+1402 4 is sleeping
+1402 1 has taken a fork
+1402 3 is eating
+1602 5 is thinking
+1602 4 is thinking
+1602 2 is sleeping
+1602 1 has taken a fork
+1602 5 has taken a fork
+1602 3 is sleeping
+1602 4 has taken a fork
+1602 5 has taken a fork
+1602 1 is eating
+1602 5 is eating
+1802 2 is thinking
+1802 3 is thinking
+1802 1 is sleeping
+1802 4 has taken a fork
+1802 2 has taken a fork
+1802 4 is eating
+1802 2 has taken a fork
+1802 5 is sleeping
+1803 3 has taken a fork
+1803 2 is eating
+2002 1 is thinking
+2003 5 is thinking
+2003 1 has taken a fork
+2003 4 is sleeping
+2003 3 has taken a fork
+2003 2 is sleeping
+2003 5 has taken a fork
+2003 1 has taken a fork
+2003 3 is eating
+2003 1 is eating
+2203 4 is thinking
+2203 2 is thinking
+2203 3 is sleeping
+2203 5 has taken a fork
+2203 1 is sleeping
+2203 2 has taken a fork
+2203 4 has taken a fork
+2203 5 is eating
+2203 2 has taken a fork
+2203 2 is eating
+2403 3 is thinking
+2403 1 is thinking
+2403 1 has taken a fork
+2403 3 has taken a fork
+2403 5 is sleeping
+2403 2 is sleeping
+2403 4 has taken a fork
+2403 3 has taken a fork
+2404 3 is eating
+2404 4 is eating
+2603 5 is thinking
+2604 2 is thinking
+2604 2 has taken a fork
+2604 1 has taken a fork
+2604 3 is sleeping
+2604 5 has taken a fork
+2604 4 is sleeping
+2604 2 has taken a fork
+2604 1 is eating
+2604 2 is eating
+2804 4 is thinking
+2804 3 is thinking
+2804 1 is sleeping
+2804 4 has taken a fork
+2804 5 has taken a fork
+2804 4 has taken a fork
+2804 2 is sleeping
+2804 5 is eating
+2804 3 has taken a fork
+2804 4 is eating

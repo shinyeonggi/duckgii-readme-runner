@@ -1,0 +1,6 @@
+#title: Terminal: 4명, 410 200 200 (세 번 실행)
+#max: 20
+[1;32m$[0m for i in 1 2 3; do ./philo 4 410 200 200 10 > log.txt; echo "#$i 출력 $(wc -l < log.txt | tr -d ' ')줄, died: $(grep -c died log.txt) $(grep died log.txt)"; done
+#1 출력 195줄, died: 0 
+#2 출력 198줄, died: 0 
+#3 출력 197줄, died: 0 

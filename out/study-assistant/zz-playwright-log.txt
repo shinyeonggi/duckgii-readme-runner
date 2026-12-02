@@ -1,58 +1,46 @@
 SHOT 08-login.png http://localhost:3000/login
-LOGIN EN
-한국어
-
-STUDY ASSISTANT
-
-Sign in to continue
-
-Your uploaded PDFs, folders, and study progress are saved to your account.
-
-Sign in with Google
-Questions or feedback?
-
-Reach me anytime — or send a message from the inquiry form.
-
-shinyonggi@naver.com
-GitHub
-LinkedIn
-Write an inquiry
+TEXT 08-login.png EN | 한국어 | STUDY ASSISTANT | Sign in to continue | Your uploaded PDFs, folders, and study progress are saved to your account. | Sign in with Google | Questions or feedback? | Reach me anytime — or send a message from the inquiry form. | shinyonggi@naver.com | GitHub | LinkedIn | Write an inquiry
+SHOT 08b-login-ko.png http://localhost:3000/login
+TEXT 08b-login-ko.png EN | 한국어 | 학습 도우미 | 로그인하고 계속하기 | 업로드한 PDF, 폴더, 학습 진행 상황이 계정에 저장됩니다. | Google로 로그인 | 문의나 피드백이 있으신가요? | 아래 연락처로 바로 연락하시거나, 문의 양식으로 메시지를 보내 주세요. | shinyonggi@naver.com | GitHub | LinkedIn | 문의 작성하기
 SHOT 09-library-empty.png http://localhost:3000/
-LIBRARY Home
-Contact
-
-STUDY ASSISTANT
-
-Your library
-EN
-한국어
-Demo Student
-Sign out
-Home
-Upload materials
-New Folder
-This folder is empty. Upload a PDF or PPT file, or create a subfolder to get started.
-Questions or feedback?
-
-Reach me anytime — or send a message from the inquiry form.
-
-shinyonggi@naver.com
-GitHub
-LinkedIn
-Write an inquiry
-SHOT 10-uploaded.png http://localhost:3000/study/8f9c1839-b927-48e5-b087-4b55e00032a6
-UPLOADED Loading document...
-
-Questions or feedback?
-
-Reach me anytime — or send a message from the inquiry form.
-
-shinyonggi@naver.com
-GitHub
-LinkedIn
-Write an inquiry
-FLOW_FAIL locator.click: Timeout 30000ms exceeded.
-Call log:
-  - waiting for locator('a[href^="/study/"]').first()
-
-SHOT 99-fail.png http://localhost:3000/study/8f9c1839-b927-48e5-b087-4b55e00032a6
+TEXT 09-library-empty.png Home | Contact | STUDY ASSISTANT | Your library | EN | 한국어 | Demo Student | Sign out | Home | Upload materials | New Folder | This folder is empty. Upload a PDF or PPT file, or create a subfolder to get started. | Questions or feedback? | Reach me anytime — or send a message from the inquiry form. | shinyonggi@naver.com | GitHub | LinkedIn | Write an inquiry
+SHOT 10-new-folder.png http://localhost:3000/
+TEXT 10-new-folder.png Home | Contact | STUDY ASSISTANT | Your library | EN | 한국어 | Demo Student | Sign out | Home | Upload materials | Create | Cancel | This folder is empty. Upload a PDF or PPT file, or create a subfolder to get started. | Questions or feedback? | Reach me anytime — or send a message from the inquiry form. | shinyonggi@naver.com | GitHub | LinkedIn | Write an inquiry
+SHOT 11-folder-created.png http://localhost:3000/
+TEXT 11-folder-created.png Home | Contact | STUDY ASSISTANT | Your library | EN | 한국어 | Demo Student | Sign out | Home | Upload materials | New Folder | 🗑 | 📁 | Data Structures | Questions or feedback? | Reach me anytime — or send a message from the inquiry form. | shinyonggi@naver.com | GitHub | LinkedIn | Write an inquiry
+SHOT 12-in-folder.png http://localhost:3000/
+TEXT 12-in-folder.png Home | Contact | STUDY ASSISTANT | Your library | EN | 한국어 | Demo Student | Sign out | Home | / | Data Structures | Upload materials | New Folder | This folder is empty. Upload a PDF or PPT file, or create a subfolder to get started. | Questions or feedback? | Reach me anytime — or send a message from the inquiry form. | shinyonggi@naver.com | GitHub | LinkedIn | Write an inquiry
+SHOT 13-range-select.png http://localhost:3000/study/429cc1ae-a81d-43c0-b25c-53e956df3935
+TEXT 13-range-select.png Home | Contact | ACTIVE DOCUMENT | Sorting_Algorithms_Lecture | EN | 한국어 | Demo Student | Sign out | PREVIEW | Sorting_Algorithms_Lecture | 1 | 2 | 3 | 4 | 5 | 6 | STEP 2 | Select what you want to study | Pick one or more sections. They'll be studied in order, with a quiz after each one. Click and drag across rows to select a range at once. | Introduction | 5 pages | Summary | 1 page | Start studying | Ask AI | Questions or feedback? | Reach me anytime — or send a message from the inquiry form. | shinyonggi@naver.com | GitHub | LinkedIn | Write an inquiry
+SHOT 14-prelearning.png http://localhost:3000/study/429cc1ae-a81d-43c0-b25c-53e956df3935
+TEXT 14-prelearning.png Home | Contact | ACTIVE DOCUMENT | Sorting_Algorithms_Lecture | EN | 한국어 | Demo Student | Sign out | Pre-learning | Study | Final Review | STEP 3 | Before you start... | This session covers "Introduction". Key concepts: | Introduction — Lecture 3. Sorting Algorithms - Data Structures, Week 3 - Goals: compare simple and efficient sorting methods ... | Begin studying | Ask AI | Questions or feedback? | Reach me anytime — or send a message from the inquiry form. | shinyonggi@naver.com | GitHub | LinkedIn | Write an inquiry
+SHOT 15-viewer.png http://localhost:3000/study/429cc1ae-a81d-43c0-b25c-53e956df3935
+TEXT 15-viewer.png Home | Contact | ACTIVE DOCUMENT | Sorting_Algorithms_Lecture | Page feedback | EN | 한국어 | Demo Student | Sign out | Pre-learning | Study | Final Review | Page 1 | Introduction | Page 2 | Introduction | Page 3 | Introduction | Page 4 | Introduction | Page 5 | Introduction | Final Review | PAGE 1 OF 5 | ‹ | › | Quiz for this page | Make a quiz for this page | Ask AI | Questions or feedback? | Reach me anytime — or send a message from the inquiry form. | shinyonggi@naver.com | GitHub | LinkedIn | Write an inquiry
+SHOT 16-viewer-page2.png http://localhost:3000/study/429cc1ae-a81d-43c0-b25c-53e956df3935
+TEXT 16-viewer-page2.png Home | Contact | ACTIVE DOCUMENT | Sorting_Algorithms_Lecture | Page feedback | EN | 한국어 | Demo Student | Sign out | Pre-learning | Study | Final Review | Page 1 | Introduction | Page 2 | Introduction | Page 3 | Introduction | Page 4 | Introduction | Page 5 | Introduction | Final Review | PAGE 2 OF 5 | ‹ | › | Quiz for this page | Make a quiz for this page | Ask AI | Questions or feedback? | Reach me anytime — or send a message from the inquiry form. | shinyonggi@naver.com | GitHub | LinkedIn | Write an inquiry
+SHOT 17-chat-open.png http://localhost:3000/study/429cc1ae-a81d-43c0-b25c-53e956df3935
+TEXT 17-chat-open.png Home | Contact | ACTIVE DOCUMENT | Sorting_Algorithms_Lecture | Page feedback | EN | 한국어 | Demo Student | Sign out | Pre-learning | Study | Final Review | Page 1 | Introduction | Page 2 | Introduction | Page 3 | Introduction | Page 4 | Introduction | Page 5 | Introduction | Final Review | PAGE 2 OF 5 | ‹ | › | Quiz for this page | Make a quiz for this page | Ask AI | Study chat | Close | Ask anything about Introduction. | Send | Questions or feedback? | Reach me anytime — or send a message from the inquiry form. | shinyonggi@naver.com | GitHub | LinkedIn | Write an inquiry
+SHOT 18-chat-answer.png http://localhost:3000/study/429cc1ae-a81d-43c0-b25c-53e956df3935
+TEXT 18-chat-answer.png Home | Contact | ACTIVE DOCUMENT | Sorting_Algorithms_Lecture | Page feedback | EN | 한국어 | Demo Student | Sign out | Pre-learning | Study | Final Review | Page 1 | Introduction | Page 2 | Introduction | Page 3 | Introduction | Page 4 | Introduction | Page 5 | Introduction | Final Review | PAGE 2 OF 5 | ‹ | › | Quiz for this page | Make a quiz for this page | Ask AI | Study chat | Close | What is the time complexity of bubble sort? | For Introduction, the key idea is to connect the concept to the section content. What is the time complexity of bubble sort? can be answered by focusing on the main takeaway and the example from the PDF. If you want, I can also help turn this into a memory cue. | Send | Questions or feedback? | Reach me anytime — or send a message from the inquiry form. | shinyonggi@naver.com | GitHub | LinkedIn | Write an inquiry
+SHOT 19-feedback-modal.png http://localhost:3000/study/429cc1ae-a81d-43c0-b25c-53e956df3935
+TEXT 19-feedback-modal.png Home | Contact | ACTIVE DOCUMENT | Sorting_Algorithms_Lecture | Page feedback | Send feedback on this page | Page 2 · Introduction | Cancel | Send feedback | EN | 한국어 | Demo Student | Sign out | Pre-learning | Study | Final Review | Page 1 | Introduction | Page 2 | Introduction | Page 3 | Introduction | Page 4 | Introduction | Page 5 | Introduction | Final Review | PAGE 2 OF 5 | ‹ | › | Quiz for this page | Make a quiz for this page | Ask AI | Questions or feedback? | Reach me anytime — or send a message from the inquiry form. | shinyonggi@naver.com | GitHub | LinkedIn | Write an inquiry
+SHOT 20-review.png http://localhost:3000/study/429cc1ae-a81d-43c0-b25c-53e956df3935
+TEXT 20-review.png Home | Contact | ACTIVE DOCUMENT | Sorting_Algorithms_Lecture | EN | 한국어 | Demo Student | Sign out | Pre-learning | Study | Final Review | Page 1 | Introduction | Page 2 | Introduction | Page 3 | Introduction | Page 4 | Introduction | Page 5 | Introduction | Final Review | FINAL REVIEW | Test what you've learned | 10 questions covering the full study range, mixing easy, medium, and hard difficulty. | 1. In your own words, what is the central idea behind "Introduction"? | easy | 2. Fill in the blank: "Insertion _____ - Build the sorted prefix one element at a time." | medium | Sort | Goals | Needs | 3. Fill in the blank: "- Needs O(n) extra memory. _____." | medium | Sort | Stable | After | 4. Describe a real situation where you would apply "Introduction". | hard | 5. Describe a real situation where you would apply "Introduction". | hard | 6. Summarize one important idea from "Introduction" in your own words. | medium | 7. Summarize one important idea from "Introduction" in your own words. | medium | 8. Summarize one important idea from "Introduction" in your own words. | medium | 9. Summarize one important idea from "Introduction" in your own words. | medium | 10. Summarize one imp
+SHOT 20b-review-full.png http://localhost:3000/study/429cc1ae-a81d-43c0-b25c-53e956df3935
+TEXT 20b-review-full.png Home | Contact | ACTIVE DOCUMENT | Sorting_Algorithms_Lecture | EN | 한국어 | Demo Student | Sign out | Pre-learning | Study | Final Review | Page 1 | Introduction | Page 2 | Introduction | Page 3 | Introduction | Page 4 | Introduction | Page 5 | Introduction | Final Review | FINAL REVIEW | Test what you've learned | 10 questions covering the full study range, mixing easy, medium, and hard difficulty. | 1. In your own words, what is the central idea behind "Introduction"? | easy | 2. Fill in the blank: "Insertion _____ - Build the sorted prefix one element at a time." | medium | Sort | Goals | Needs | 3. Fill in the blank: "- Needs O(n) extra memory. _____." | medium | Sort | Stable | After | 4. Describe a real situation where you would apply "Introduction". | hard | 5. Describe a real situation where you would apply "Introduction". | hard | 6. Summarize one important idea from "Introduction" in your own words. | medium | 7. Summarize one important idea from "Introduction" in your own words. | medium | 8. Summarize one important idea from "Introduction" in your own words. | medium | 9. Summarize one important idea from "Introduction" in your own words. | medium | 10. Summarize one imp
+SHOT 21-library-with-doc.png http://localhost:3000/
+TEXT 21-library-with-doc.png Home | Contact | STUDY ASSISTANT | Your library | EN | 한국어 | Demo Student | Sign out | Home | / | Data Structures | Upload materials | New Folder | ✏️ | 🗑 | In progress | Sorting_Algorithms_Lecture | Page 2 of 6 · 12/2/2026 | Questions or feedback? | Reach me anytime — or send a message from the inquiry form. | shinyonggi@naver.com | GitHub | LinkedIn | Write an inquiry
+SHOT 22-library-ko.png http://localhost:3000/
+TEXT 22-library-ko.png 홈 | 문의 | 학습 도우미 | 내 라이브러리 | EN | 한국어 | Demo Student | 로그아웃 | Home | / | Data Structures | 자료 업로드 | 새 폴더 | ✏️ | 🗑 | 학습 중 | Sorting_Algorithms_Lecture | 6쪽 중 2쪽 · 12/2/2026 | 문의나 피드백이 있으신가요? | 아래 연락처로 바로 연락하시거나, 문의 양식으로 메시지를 보내 주세요. | shinyonggi@naver.com | GitHub | LinkedIn | 문의 작성하기
+SHOT 23-contact.png http://localhost:3000/contact
+TEXT 23-contact.png Home | Contact | GET IN TOUCH | Contact | EN | 한국어 | Demo Student | Sign out | Contact info | Prefer email or social? Use any of these channels. | Email: shinyonggi@naver.com | GitHub: github.com/duckgii | LinkedIn: LinkedIn | Send an inquiry | Your message will be emailed to me. I’ll get back to you as soon as I can. | Name | Your email | Message | Send message | Questions or feedback? | Reach me anytime — or send a message from the inquiry form. | shinyonggi@naver.com | GitHub | LinkedIn | Write an inquiry
+SHOT 23b-contact-full.png http://localhost:3000/contact
+TEXT 23b-contact-full.png Home | Contact | GET IN TOUCH | Contact | EN | 한국어 | Demo Student | Sign out | Contact info | Prefer email or social? Use any of these channels. | Email: shinyonggi@naver.com | GitHub: github.com/duckgii | LinkedIn: LinkedIn | Send an inquiry | Your message will be emailed to me. I’ll get back to you as soon as I can. | Name | Your email | Message | Send message | Questions or feedback? | Reach me anytime — or send a message from the inquiry form. | shinyonggi@naver.com | GitHub | LinkedIn | Write an inquiry
+SHOT 24-admin.png http://localhost:3000/admin
+TEXT 24-admin.png Home | Contact | USAGE OVERVIEW | Admin | EN | 한국어 | Demo Student | Sign out | TOTAL USERS | 1 | UPLOADED MATERIAL | 1 (100%) | DOCUMENTS UPLOADED | 1 | FEEDBACK RECEIVED | 0 | Users | USER	DOCUMENTS	LAST ACTIVE | Demo Student | demo@example.com | 	1	12/2/2026, 6:21:00 PM | Recent feedback | View all feedback → | No feedback yet. | Questions or feedback? | Reach me anytime — or send a message from the inquiry form. | shinyonggi@naver.com | GitHub | LinkedIn | Write an inquiry
+SHOT 24b-admin-full.png http://localhost:3000/admin
+TEXT 24b-admin-full.png Home | Contact | USAGE OVERVIEW | Admin | EN | 한국어 | Demo Student | Sign out | TOTAL USERS | 1 | UPLOADED MATERIAL | 1 (100%) | DOCUMENTS UPLOADED | 1 | FEEDBACK RECEIVED | 0 | Users | USER	DOCUMENTS	LAST ACTIVE | Demo Student | demo@example.com | 	1	12/2/2026, 6:21:00 PM | Recent feedback | View all feedback → | No feedback yet. | Questions or feedback? | Reach me anytime — or send a message from the inquiry form. | shinyonggi@naver.com | GitHub | LinkedIn | Write an inquiry
+SHOT 25-feedback-list.png http://localhost:3000/feedback
+TEXT 25-feedback-list.png Home | Contact | SUBMITTED BY STUDENTS | Feedback | EN | 한국어 | Demo Student | Sign out | No feedback yet. | Questions or feedback? | Reach me anytime — or send a message from the inquiry form. | shinyonggi@naver.com | GitHub | LinkedIn | Write an inquiry
+SHOT 26-signed-out.png http://localhost:3000/login
+TEXT 26-signed-out.png EN | 한국어 | STUDY ASSISTANT | Sign in to continue | Your uploaded PDFs, folders, and study progress are saved to your account. | Sign in with Google | Questions or feedback? | Reach me anytime — or send a message from the inquiry form. | shinyonggi@naver.com | GitHub | LinkedIn | Write an inquiry

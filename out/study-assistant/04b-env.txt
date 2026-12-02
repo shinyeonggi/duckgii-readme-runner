@@ -5,4 +5,4 @@ AUTH_GOOGLE_ID=
 GEMINI_API_KEY=
 DATABASE_URL=file:./dev.db
 UPLOADS_DIR=./uploads
-ADMIN_EMAIL=
+ADMIN_EMAIL=demo@example.com

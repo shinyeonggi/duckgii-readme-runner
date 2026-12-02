@@ -1,0 +1,65 @@
+[1;34m~/CPP/cpp03/ex01[0m [1;32m$[0m c++ -std=c++11 -Wall -Wextra -Werror *.cpp -o a.out
+[1;34m~/CPP/cpp03/ex01[0m [1;32m$[0m ./a.out
+ClapTrap Default constructor called
+ClapTrap Default constructor called
+ClapTrap Copy constructor called
+ClapTrap Default constructor called
+ClapTrap Default constructor called
+ClapTrap Copy constructor called
+ScavTrap Copy constructor called
+ClapTrap Copy assignment operator called
+ScavTrap Copy assignment operator called
+ClapTrap sungyoon1 attacks yeoshin1, causing 0 points of damage!
+ClapTrap yeoshin1 takes 0 points of damage.
+ClapTrap yeoshin1 repairs 5 points of hit points.
+So ClapTrap yeoshin1 has  15 points of hit points.
+ClapTrap sungyoon1 attacks yeoshin1, causing 0 points of damage!
+ClapTrap yeoshin1 takes 0 points of damage.
+ClapTrap sungyoon1 attacks yeoshin1, causing 0 points of damage!
+ClapTrap yeoshin1 takes 0 points of damage.
+ClapTrap sungyoon1 attacks yeoshin1, causing 0 points of damage!
+ClapTrap yeoshin1 takes 0 points of damage.
+ClapTrap sungyoon1 attacks yeoshin1, causing 0 points of damage!
+ClapTrap yeoshin1 takes 0 points of damage.
+ClapTrap sungyoon1 attacks yeoshin1, causing 0 points of damage!
+ClapTrap yeoshin1 takes 0 points of damage.
+ClapTrap sungyoon1 attacks yeoshin1, causing 0 points of damage!
+ClapTrap yeoshin1 takes 0 points of damage.
+ClapTrap sungyoon1 attacks yeoshin1, causing 0 points of damage!
+ClapTrap yeoshin1 takes 0 points of damage.
+ClapTrap sungyoon1 attacks yeoshin1, causing 0 points of damage!
+ClapTrap yeoshin1 takes 0 points of damage.
+ClapTrap sungyoon1 attacks yeoshin1, causing 0 points of damage!
+ClapTrap yeoshin1 takes 0 points of damage.
+sungyoon1 has no EnergyPoint
+
+
+
+ScavTrap
+ScavTrap sungyoon2 attacks yeoshin2, causing 20 points of damage!
+ClapTrap yeoshin2 takes 20 points of damage.
+ClapTrap yeoshin2 repairs 5 points of hit points.
+So ClapTrap yeoshin2 has  85 points of hit points.
+ScavTrap sungyoon2 attacks yeoshin2, causing 20 points of damage!
+ClapTrap yeoshin2 takes 20 points of damage.
+ScavTrap sungyoon2 attacks yeoshin2, causing 20 points of damage!
+ClapTrap yeoshin2 takes 20 points of damage.
+ScavTrap sungyoon2 attacks yeoshin2, causing 20 points of damage!
+ClapTrap yeoshin2 takes 20 points of damage.
+ScavTrap sungyoon2 attacks yeoshin2, causing 20 points of damage!
+ClapTrap yeoshin2 takes 20 points of damage.
+ScavTrap sungyoon2 attacks yeoshin2, causing 20 points of damage!
+yeoshin2 hitpoint is less then amount.
+ClapTrap yeoshin2 takes 5 points of damage.
+ScavTrap sungyoon2 attacks yeoshin2, causing 20 points of damage!
+yeoshin2 has no hitpoint
+ClapTrap sungyoon2 is now in Gate keeper mode.
+ScavTrap Destructor called
+ClapTrap Destructor called
+ScavTrap Destructor called
+ClapTrap Destructor called
+ScavTrap Destructor called
+ClapTrap Destructor called
+ClapTrap Destructor called
+ClapTrap Destructor called
+ClapTrap Destructor called

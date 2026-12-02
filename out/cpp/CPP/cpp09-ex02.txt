@@ -5,12 +5,12 @@ c++ -std=c++98 -fsanitize=address -Wall -Wextra -Werror main.o PmergeMe.o -o Pme
 [1;34m~/CPP/cpp09/ex02[0m [1;32m$[0m ./PmergeMe 3 5 9 7 4
 Before: 3 5 9 7 4 
 After:  3 4 5 7 9 
-Time to process a range of 5 elements with std::vector : 0.64 ms
-Time to process a range of 5 elements with std::deque : 1.58 ms
+Time to process a range of 5 elements with std::vector : 0.92 ms
+Time to process a range of 5 elements with std::deque : 1.89 ms
 [1;34m~/CPP/cpp09/ex02[0m [1;32m$[0m ./PmergeMe 21 3 17 8 1 14 9 20 2 11 5 19 6 13 4 18 7 15 10 16 12
 Before: 21 3 17 8 1 14 9 20 2 11 5 19 6 13 4 18 7 15 10 16 12 
 After:  1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 
-Time to process a range of 21 elements with std::vector : 3.05 ms
-Time to process a range of 21 elements with std::deque : 3.58 ms
+Time to process a range of 21 elements with std::vector : 2.18 ms
+Time to process a range of 21 elements with std::deque : 2.77 ms
 [1;34m~/CPP/cpp09/ex02[0m [1;32m$[0m ./PmergeMe 3 -1 5
 Error

@@ -32,7 +32,3 @@ PresidentialPardonForm default destructor is called
 AForm default descructor is called
 Bureaucrat default destructor is called
 Bureaucrat default destructor is called
-[1;34m~/CPP/cpp05/ex02[0m [1;32m$[0m ls *_shrubbery
-ls: *_shrubbery: No such file or directory
-[1;34m~/CPP/cpp05/ex02[0m [1;32m$[0m cat *_shrubbery | head -20
-cat: *_shrubbery: No such file or directory

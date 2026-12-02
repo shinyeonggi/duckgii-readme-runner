@@ -1,0 +1,10 @@
+[1;34m~/advent-of-code-2024/day1[0m [1;32m$[0m wc -l input.txt
+    1000 input.txt
+[1;34m~/advent-of-code-2024/day1[0m [1;32m$[0m head -3 input.txt
+52445   35656
+29772   24287
+61750   74980
+[1;34m~/advent-of-code-2024/day1[0m [1;32m$[0m ./day1 < input.txt
+19375806
+[1;34m~/advent-of-code-2024/day1[0m [1;32m$[0m python3 check.py input.txt
+19375806

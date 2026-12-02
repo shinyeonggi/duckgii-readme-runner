@@ -4,7 +4,7 @@ c++ -std=c++98 -Wall -Wextra -Werror -c Span.cpp -o Span.o
 c++ -std=c++98 -Wall -Wextra -Werror main.o Span.o -o a.out
 [1;34m~/CPP/cpp08/ex01[0m [1;32m$[0m ./a.out
 0
-99994972
+99993098
 Invalid Index!!
 2
 14

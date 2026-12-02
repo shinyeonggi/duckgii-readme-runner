@@ -1,0 +1,46 @@
+name: c42m
+on:
+  push:
+    paths: ['.github/workflows/c42m.yml', 'scripts/c42m/**']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  mac:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: 실행 캡처 (macOS)
+        run: bash scripts/c42m/run3.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mac-txt
+          path: mac-txt
+  render:
+    needs: mac
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: mac-txt
+          path: scripts/c42/txt
+      - name: 글꼴, Playwright 설치
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk fonts-dejavu-core > /dev/null
+          npm init -y > /dev/null
+          npm i playwright@1.49.1 > /dev/null
+          npx playwright install --with-deps chromium > /dev/null
+      - name: 렌더링
+        run: NODE_PATH=$PWD/node_modules node scripts/c42/render.js
+      - name: 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/c42/txt/philosophers assets/philosophers
+          git commit -q -m "c42m: philosophers macOS 실행 화면" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((RANDOM % 10 + 3)); done
+          exit 1

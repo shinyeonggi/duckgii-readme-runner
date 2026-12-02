@@ -1,0 +1,10 @@
+[1;32m$[0m ls
+PRESENTATION_EN.md
+PRESENTATION_KR.md
+PROJECT_OVERVIEW.md
+README.md
+agent.py
+backend
+documents
+frontend
+indexer.py

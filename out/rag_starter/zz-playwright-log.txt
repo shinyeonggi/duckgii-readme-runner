@@ -1,0 +1,18 @@
+BODY_AFTER_ASK RAG Chat
+14 CFR · agentic retrieval
+🧑
+What aeronautical experience is required for a private pilot certificate with an airplane single-engine rating?
+🤖
+🧭 Routing the question…
+Send
+EXAMPLE QUESTIONS
+1
+What aeronautical experience is required for a private pilot certificate with an airplane single-engine rating?
+2
+Which medical conditions disqualify an applicant for a first-class airman medical certificate?
+3
+What are the fuel-reserve requirements for VFR flight, day versus night?
+4
+How do operating requirements differ between Class B and Class C airspace?
+5
+What must a pilot do before operating in an active restricted area?

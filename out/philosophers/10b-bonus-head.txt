@@ -1,0 +1,2 @@
+[1;32m$[0m ./philo_bonus 5 800 200 200 3 | head -n 12
+bash: line 1: ./philo_bonus: No such file or directory

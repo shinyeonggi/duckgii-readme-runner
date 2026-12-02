@@ -1,59 +1,6 @@
-[1;32m$[0m make
-make -C ./libft/ bonus
-cc -Wall -Wextra -Werror -c ft_atoi.c -o ft_atoi.o 
-cc -Wall -Wextra -Werror -c ft_bzero.c -o ft_bzero.o 
-cc -Wall -Wextra -Werror -c ft_isalpha.c -o ft_isalpha.o 
-cc -Wall -Wextra -Werror -c ft_memcmp.c -o ft_memcmp.o 
-cc -Wall -Wextra -Werror -c ft_strdup.c -o ft_strdup.o 
-cc -Wall -Wextra -Werror -c ft_strnstr.c -o ft_strnstr.o 
-cc -Wall -Wextra -Werror -c ft_isascii.c -o ft_isascii.o 
-cc -Wall -Wextra -Werror -c ft_memcpy.c -o ft_memcpy.o 
-cc -Wall -Wextra -Werror -c ft_strlcat.c -o ft_strlcat.o 
-cc -Wall -Wextra -Werror -c ft_strrchr.c -o ft_strrchr.o 
-cc -Wall -Wextra -Werror -c ft_isdigit.c -o ft_isdigit.o 
-cc -Wall -Wextra -Werror -c ft_memmove.c -o ft_memmove.o 
-cc -Wall -Wextra -Werror -c ft_strlcpy.c -o ft_strlcpy.o 
-cc -Wall -Wextra -Werror -c ft_calloc.c -o ft_calloc.o 
-cc -Wall -Wextra -Werror -c ft_isprint.c -o ft_isprint.o 
-cc -Wall -Wextra -Werror -c ft_memset.c -o ft_memset.o 
-cc -Wall -Wextra -Werror -c ft_strlen.c -o ft_strlen.o 
-cc -Wall -Wextra -Werror -c ft_tolower.c -o ft_tolower.o 
-cc -Wall -Wextra -Werror -c ft_isalnum.c -o ft_isalnum.o 
-cc -Wall -Wextra -Werror -c ft_memchr.c -o ft_memchr.o 
-cc -Wall -Wextra -Werror -c ft_strchr.c -o ft_strchr.o 
-cc -Wall -Wextra -Werror -c ft_strncmp.c -o ft_strncmp.o 
-cc -Wall -Wextra -Werror -c ft_toupper.c -o ft_toupper.o 
-cc -Wall -Wextra -Werror -c ft_substr.c -o ft_substr.o 
-cc -Wall -Wextra -Werror -c ft_strjoin.c -o ft_strjoin.o 
-cc -Wall -Wextra -Werror -c ft_strtrim.c -o ft_strtrim.o 
-cc -Wall -Wextra -Werror -c ft_split.c -o ft_split.o 
-cc -Wall -Wextra -Werror -c ft_itoa.c -o ft_itoa.o 
-cc -Wall -Wextra -Werror -c ft_strmapi.c -o ft_strmapi.o 
-cc -Wall -Wextra -Werror -c ft_striteri.c -o ft_striteri.o 
-cc -Wall -Wextra -Werror -c ft_putchar_fd.c -o ft_putchar_fd.o 
-cc -Wall -Wextra -Werror -c ft_putstr_fd.c -o ft_putstr_fd.o 
-cc -Wall -Wextra -Werror -c ft_putendl_fd.c -o ft_putendl_fd.o 
-cc -Wall -Wextra -Werror -c ft_putnbr_fd.c -o ft_putnbr_fd.o 
-cc -Wall -Wextra -Werror -c ft_lstnew_bonus.c -o ft_lstnew_bonus.o 
-cc -Wall -Wextra -Werror -c ft_lstadd_front_bonus.c -o ft_lstadd_front_bonus.o 
-cc -Wall -Wextra -Werror -c ft_lstsize_bonus.c -o ft_lstsize_bonus.o 
-cc -Wall -Wextra -Werror -c ft_lstlast_bonus.c -o ft_lstlast_bonus.o 
-cc -Wall -Wextra -Werror -c ft_lstadd_back_bonus.c -o ft_lstadd_back_bonus.o 
-cc -Wall -Wextra -Werror -c ft_lstdelone_bonus.c -o ft_lstdelone_bonus.o 
-cc -Wall -Wextra -Werror -c ft_lstclear_bonus.c -o ft_lstclear_bonus.o 
-cc -Wall -Wextra -Werror -c ft_lstiter_bonus.c -o ft_lstiter_bonus.o 
-cc -Wall -Wextra -Werror -c ft_lstmap_bonus.c -o ft_lstmap_bonus.o 
-ar rc libft.a ft_atoi.o ft_bzero.o ft_isalpha.o ft_memcmp.o ft_strdup.o ft_strnstr.o ft_atoi.o ft_isascii.o ft_memcpy.o ft_strlcat.o ft_strrchr.o ft_bzero.o ft_isdigit.o ft_memmove.o ft_strlcpy.o ft_calloc.o ft_isprint.o ft_memset.o ft_strlen.o ft_tolower.o ft_isalnum.o ft_memchr.o ft_strchr.o ft_strncmp.o ft_toupper.o ft_substr.o ft_strjoin.o ft_strtrim.o ft_split.o ft_itoa.o ft_strmapi.o ft_striteri.o ft_putchar_fd.o ft_putstr_fd.o ft_putendl_fd.o ft_putnbr_fd.o ft_lstnew_bonus.o ft_lstadd_front_bonus.o ft_lstsize_bonus.o ft_lstlast_bonus.o ft_lstadd_back_bonus.o ft_lstdelone_bonus.o ft_lstclear_bonus.o ft_lstiter_bonus.o ft_lstmap_bonus.o
-touch bonus
-make -C ./printf/ all
-cc -Wall -Wextra -Werror -c ft_printf.c -o ft_printf.o 
-cc -Wall -Wextra -Werror -c print_format.c -o print_format.o 
-cc -Wall -Wextra -Werror -c print_format2.c -o print_format2.o 
-ar rc libftprintf.a ft_printf.o print_format.o print_format2.o
-cc -Wall -Wextra -Werror  -c command.c -o command.o
-cc -Wall -Wextra -Werror  -c push_swap.c -o push_swap.o
-push_swap.c:89:20: error: cast to smaller integer type 'int' from 'void *' [-Werror,-Wvoid-pointer-to-int-cast]
-   89 |                 num_arr[idx++] = (int)temp->content;
-      |                                  ^~~~~~~~~~~~~~~~~~
-1 error generated.
-make: *** [push_swap.o] Error 1
+[1;32m$[0m make CFLAGS='-Wall -Wextra' 2>&1 | tail -n 4; ls -l push_swap
+/usr/bin/x86_64-linux-gnu-ld.bfd: radix_utile.c:(.text+0x465): undefined reference to `ft_printf'
+/usr/bin/x86_64-linux-gnu-ld.bfd: radix_utile.o:radix_utile.c:(.text+0x47b): more undefined references to `ft_printf' follow
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:72: push_swap] Error 1
+ls: cannot access 'push_swap': No such file or directory

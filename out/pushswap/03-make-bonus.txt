@@ -1,7 +1,4 @@
-[1;32m$[0m make bonus
-cc -Wall -Wextra -Werror  -c checker.c -o checker.o
-checker.c:99:20: error: cast to smaller integer type 'int' from 'void *' [-Werror,-Wvoid-pointer-to-int-cast]
-   99 |                 num_arr[idx++] = (int)temp->content;
-      |                                  ^~~~~~~~~~~~~~~~~~
-1 error generated.
-make: *** [checker.o] Error 1
+[1;32m$[0m make bonus CFLAGS='-Wall -Wextra' 2>&1 | tail -n 2; ls -l checker
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:75: checker] Error 1
+ls: cannot access 'checker': No such file or directory

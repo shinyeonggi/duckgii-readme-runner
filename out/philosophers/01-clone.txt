@@ -1,12 +1,12 @@
 [1;32m$[0m git clone https://github.com/duckgii/philosophers.git && ls philosophers philosophers/mk3
 Cloning into 'philosophers'...
 philosophers:
+README.md
 libft
 mk3
 philo
 philo_2
 philo_bonus
-README.md
 
 philosophers/mk3:
 bonus

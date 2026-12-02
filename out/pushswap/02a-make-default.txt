@@ -1,0 +1,6 @@
+[1;32m$[0m make 2>&1 | grep -E 'error|Error' | head -n 5
+cc -Wall -Wextra -Werror -c ft_atoi.c -o ft_atoi.o 
+cc -Wall -Wextra -Werror -c ft_bzero.c -o ft_bzero.o 
+cc -Wall -Wextra -Werror -c ft_isalpha.c -o ft_isalpha.o 
+cc -Wall -Wextra -Werror -c ft_memcmp.c -o ft_memcmp.o 
+cc -Wall -Wextra -Werror -c ft_strdup.c -o ft_strdup.o 

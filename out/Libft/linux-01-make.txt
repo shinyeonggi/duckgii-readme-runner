@@ -1,5 +1,4 @@
-[1;32m$[0m gcc --version | head -1; make
-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+[1;32m$[0m make
 cc -Wall -Wextra -Werror -c ft_atoi.c -o ft_atoi.o 
 cc -Wall -Wextra -Werror -c ft_bzero.c -o ft_bzero.o 
 cc -Wall -Wextra -Werror -c ft_isalpha.c -o ft_isalpha.o 

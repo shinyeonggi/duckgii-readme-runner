@@ -1,0 +1,7 @@
+[1;32m$[0m make 2>&1 | grep -E 'error|Error'
+cc -Wall -Wextra -Werror  -c main.c -o main.o
+cc -Wall -Wextra -Werror  -c free.c -o free.o
+cc -Wall -Wextra -Werror  -c free2.c -o free2.o
+free2.c:36:25: error: variable ‘idx’ set but not used [-Werror=unused-but-set-variable]
+cc1: all warnings being treated as errors
+make: *** [Makefile:39: free2.o] Error 1

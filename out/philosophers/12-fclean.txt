@@ -1,7 +1,3 @@
-[1;32m$[0m make fclean && make -C ../bonus fclean
-make clean
-rm -f main.o free.o free2.o ft_atoi.o ft_strncmp.o init_info.o init_one_philo.o init_philo_array.o thread_main.o thread_status.o thread_utile.o thread_utile2.o thread_mutex_print.o
-rm -f philo
-make clean
-rm -f main_bonus.o parse_bonus.o utile_bonus.o child_main_bonus.o child_status_bonus.o child_utile_bonus.o ft_strncmp_bonus.o child_print_bonus.o
-rm -f philo_bonus
+[1;32m$[0m make fclean > /dev/null && make -C ../bonus fclean > /dev/null && ls ../mandatory/philo ../bonus/philo_bonus 2>&1
+ls: cannot access '../mandatory/philo': No such file or directory
+ls: cannot access '../bonus/philo_bonus': No such file or directory

@@ -1,4 +1,10 @@
-[1;32m$[0m ./philo 5 800 200 200 7 | grep 'is eating' | awk '{print "철학자 " $2}' | sort | uniq -c; ./philo 5 800 200 200 7 | grep -c died
-bash: ./philo: No such file or directory
-bash: ./philo: No such file or directory
-0
+[1;32m$[0m ./philo 5 800 200 200 7 > eat.txt; grep 'is eating' eat.txt | awk '{print "철학자 " $2}' | sort | uniq -c; echo "died: $(grep -c died eat.txt)"; tail -n 3 eat.txt
+      7 철학자 1
+      7 철학자 2
+      7 철학자 3
+      6 철학자 4
+      7 철학자 5
+died: 1
+3203 1 has taken a fork
+3203 1 is eating
+3402 4 died

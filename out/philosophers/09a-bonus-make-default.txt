@@ -1,0 +1,5 @@
+[1;32m$[0m make 2>&1 | grep -E 'error|Error'
+cc -Wall -Wextra -Werror  -c main_bonus.c -o main_bonus.o
+main_bonus.c:55:17: error: ordered comparison of pointer with integer zero [-Werror=extra]
+cc1: all warnings being treated as errors
+make: *** [Makefile:34: main_bonus.o] Error 1

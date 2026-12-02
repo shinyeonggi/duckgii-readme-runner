@@ -1,0 +1,4 @@
+[1;32m$[0m uname -sm; gcc --version | head -1; make --version | head -1
+Linux x86_64
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+GNU Make 4.4.1

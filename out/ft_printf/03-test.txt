@@ -1,2 +1,16 @@
 [1;32m$[0m cc -Wall -Wextra -Werror main.c printf.a -o printf_test && ./printf_test
-ft_printf | A bash: line 1:  2202 Segmentation fault: 11  ./printf_test
+ft_printf | A hello -42 -2147483648 4294967295
+   printf | A hello -42 -2147483648 4294967295
+return: 47 / 47
+
+ft_printf | ff FF 0x7ffc4362ae24 %
+   printf | ff FF 0x7ffc4362ae24 %
+return: 35 / 35
+
+ft_printf | 0 2147483647 0 0
+   printf | 0 2147483647 0 0
+return: 29 / 29
+
+ft_printf | (null)
+   printf | (null)
+return: 19 / 19

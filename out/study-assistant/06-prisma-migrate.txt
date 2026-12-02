@@ -1,0 +1,41 @@
+[1;32m$[0m npx prisma migrate deploy
+Loaded Prisma config from prisma.config.ts.
+
+Prisma schema loaded from prisma/schema.prisma.
+Datasource "db": SQLite database "dev.db" at "file:./dev.db"
+
+SQLite database dev.db created at file:./dev.db
+
+5 migrations found in prisma/migrations
+
+Applying migration `20260716210731_init`
+Applying migration `20260721175606_add_auth_and_directory_structure`
+Applying migration `20260721184051_add_document_content_hash`
+Applying migration `20260721202009_add_document_completion_status`
+Applying migration `20260803204807_add_feedback`
+
+┌─────────────────────────────────────────────────────────┐
+│  Update available 7.8.0 -> 8.0.0-rc.36                  │
+│                                                         │
+│  This is a major update - please follow the guide at    │
+│  https://pris.ly/d/major-version-upgrade                │
+│                                                         │
+│  Run the following to update                            │
+│    npm i --save-dev prisma@latest                       │
+│    npm i @prisma/client@latest                          │
+└─────────────────────────────────────────────────────────┘
+The following migration(s) have been applied:
+
+migrations/
+  └─ 20260716210731_init/
+    └─ migration.sql
+  └─ 20260721175606_add_auth_and_directory_structure/
+    └─ migration.sql
+  └─ 20260721184051_add_document_content_hash/
+    └─ migration.sql
+  └─ 20260721202009_add_document_completion_status/
+    └─ migration.sql
+  └─ 20260803204807_add_feedback/
+    └─ migration.sql
+
+All migrations have been successfully applied.

@@ -1,0 +1,58 @@
+SHOT 08-login.png http://localhost:3000/login
+LOGIN EN
+한국어
+
+STUDY ASSISTANT
+
+Sign in to continue
+
+Your uploaded PDFs, folders, and study progress are saved to your account.
+
+Sign in with Google
+Questions or feedback?
+
+Reach me anytime — or send a message from the inquiry form.
+
+shinyonggi@naver.com
+GitHub
+LinkedIn
+Write an inquiry
+SHOT 09-library-empty.png http://localhost:3000/
+LIBRARY Home
+Contact
+
+STUDY ASSISTANT
+
+Your library
+EN
+한국어
+Demo Student
+Sign out
+Home
+Upload materials
+New Folder
+This folder is empty. Upload a PDF or PPT file, or create a subfolder to get started.
+Questions or feedback?
+
+Reach me anytime — or send a message from the inquiry form.
+
+shinyonggi@naver.com
+GitHub
+LinkedIn
+Write an inquiry
+SHOT 10-uploaded.png http://localhost:3000/study/8f9c1839-b927-48e5-b087-4b55e00032a6
+UPLOADED Loading document...
+
+Questions or feedback?
+
+Reach me anytime — or send a message from the inquiry form.
+
+shinyonggi@naver.com
+GitHub
+LinkedIn
+Write an inquiry
+FLOW_FAIL locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('a[href^="/study/"]').first()
+
+SHOT 99-fail.png http://localhost:3000/study/8f9c1839-b927-48e5-b087-4b55e00032a6

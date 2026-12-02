@@ -1,0 +1,1 @@
+[1;32m$[0m cp .env.example .env

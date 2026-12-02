@@ -1,0 +1,25 @@
+[1;32m$[0m npm run dev
+
+> project@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.10 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.1.0.9:3000
+- Environments: .env
+✓ Ready in 283ms
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+
+ GET /login 200 in 2.2s (next.js: 1977ms, proxy.ts: 5ms, application-code: 200ms)
+ GET / 200 in 533ms (next.js: 371ms, proxy.ts: 93ms, application-code: 69ms)
+ GET /api/folders 200 in 446ms (next.js: 422ms, application-code: 24ms)
+ POST /api/upload 200 in 947ms (next.js: 758ms, application-code: 189ms)
+ GET /api/folders 200 in 11ms (next.js: 2ms, application-code: 9ms)
+ GET /study/8f9c1839-b927-48e5-b087-4b55e00032a6 200 in 1433ms (next.js: 1386ms, proxy.ts: 10ms, application-code: 36ms)
+ GET /api/documents/8f9c1839-b927-48e5-b087-4b55e00032a6 200 in 727ms (next.js: 710ms, application-code: 17ms)
+ GET /api/documents/8f9c1839-b927-48e5-b087-4b55e00032a6 200 in 52ms (next.js: 43ms, application-code: 10ms)
+ POST /api/learn 200 in 203ms (next.js: 198ms, application-code: 5ms)

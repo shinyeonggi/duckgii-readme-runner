@@ -1,0 +1,8 @@
+[1;32m$[0m grep -v SECRET .env
+AUTH_URL=http://localhost:3000
+AUTH_TRUST_HOST=true
+AUTH_GOOGLE_ID=
+GEMINI_API_KEY=
+DATABASE_URL=file:./dev.db
+UPLOADS_DIR=./uploads
+ADMIN_EMAIL=

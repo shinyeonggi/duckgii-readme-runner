@@ -3,9 +3,9 @@ c++ -std=c++98 -Wall -Wextra -Werror -c main.cpp -o main.o
 c++ -std=c++98 -Wall -Wextra -Werror -c func.cpp -o func.o
 c++ -std=c++98 -Wall -Wextra -Werror main.o func.o -o a.out
 [1;34m~/CPP/cpp06/ex02[0m [1;32m$[0m ./a.out
-this class is B
 this class is C
-this class is B
-this class is B
 this class is C
-this class is B
+this class is A
+this class is C
+this class is C
+this class is A

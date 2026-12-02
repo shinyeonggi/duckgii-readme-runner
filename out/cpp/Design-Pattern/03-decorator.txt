@@ -3,28 +3,28 @@
 Espresso $1.99
 HouseBlend, 두유, 모카, 휘핑크림 $1.89
 Target process is an ancestor and permitting live process for ancestors so not generating a corpse to save resources by default.
-Process:         a.out [5038]
+Process:         a.out [4921]
 Path:            /Users/USER/*/a.out
-Load Address:    0x10475c000
+Load Address:    0x1024c0000
 Identifier:      a.out
 Version:         0
 Code Type:       ARM64
 Platform:        macOS
-Parent Process:  bash [5037]
+Parent Process:  bash [4920]
 Target Type:     live task
 
-Date/Time:       2026-12-02 18:28:15.163 +0000
-Launch Time:     2026-12-02 18:28:15.104 +0000
+Date/Time:       2026-12-02 19:06:00.449 +0000
+Launch Time:     2026-12-02 19:06:00.333 +0000
 OS Version:      macOS 26.7.2 (25G332)
 Report Version:  7
 Analysis Tool:   /usr/bin/leaks
 
-Physical footprint:         849K
-Physical footprint (peak):  881K
+Physical footprint:         865K
+Physical footprint (peak):  897K
 Idle exit:                  untracked
 ----
 
 leaks Report Version: 4.0
-Process 5038: 188 nodes malloced for 15 KB
-Process 5038: 0 leaks for 0 total leaked bytes.
+Process 4921: 187 nodes malloced for 15 KB
+Process 4921: 0 leaks for 0 total leaked bytes.
 

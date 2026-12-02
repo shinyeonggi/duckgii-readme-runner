@@ -2,9 +2,9 @@
 c++ -std=c++98 -Wall -Wextra -Werror -c main.cpp -o main.o
 c++ -std=c++98 -Wall -Wextra -Werror main.o -o zombie
 [1;34m~/CPP/cpp01/ex02[0m [1;32m$[0m ./zombie
-0x16f321ea0
-0x16f321e98
-0x16f321ea0
+0x16ef45ea0
+0x16ef45e98
+0x16ef45ea0
 HI THIS IS BRAIN.
-0x16f321ea0
+0x16ef45ea0
 HI THIS IS BRAIN.

@@ -1,0 +1,21 @@
+name: ops-gist
+on:
+  push:
+    paths: ['.github/workflows/ops-gist.yml']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p assets/news-scraper-bot
+          curl -fsSL "https://gist.githubusercontent.com/duckgii/8e55c69d1cd657d95dd078a6fe873c8d/raw/ops.json" -o /tmp/g.json
+          python3 -c "
+          import json,base64
+          d=json.load(open('/tmp/g.json'))
+          for k,v in d.items(): open('assets/news-scraper-bot/'+k,'wb').write(base64.b64decode(v)); print(k)
+          "
+          git add assets && source scripts/common.sh && commit_out

@@ -8,10 +8,27 @@ permissions:
 jobs:
   run:
     runs-on: macos-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - name: inventory
+      - name: CPP
+        continue-on-error: true
+        run: bash scripts/cpp/run_cpp.sh
+      - name: Design-Pattern
+        continue-on-error: true
+        run: bash scripts/cpp/run_dp.sh
+      - name: Word_test
+        continue-on-error: true
+        run: bash scripts/cpp/run_wt.sh
+      - name: advent-of-code-2024
+        continue-on-error: true
+        run: bash scripts/cpp/run_aoc.sh
+      - name: boj
+        continue-on-error: true
+        run: bash scripts/cpp/run_boj.sh
+      - name: commit
+        if: always()
         run: |
           source scripts/common.sh
-          bash scripts/cpp/inventory.sh
+          rm -rf out/cpp/_inv
           commit_out

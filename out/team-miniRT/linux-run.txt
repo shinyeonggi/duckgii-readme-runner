@@ -1,0 +1,16 @@
+repo-a bin=miniRT_bonus scene=a.rt wid= ok=0 sec=0 mean=0 log=scripts/gfx/team.sh: line 35: ./miniRT_bonus: No such file or directory 
+repo-b bin=miniRT_bonus scene=b.rt wid= ok=0 sec=0 mean=0 log=scripts/gfx/team.sh: line 35: ./miniRT_bonus: No such file or directory 
+repo-cam_test bin=miniRT_bonus scene=cam_test.rt wid= ok=0 sec=0 mean=0 log=scripts/gfx/team.sh: line 35: ./miniRT_bonus: No such file or directory 
+repo-cones bin=miniRT_bonus scene=cones.rt wid= ok=0 sec=0 mean=0 log=scripts/gfx/team.sh: line 35: ./miniRT_bonus: No such file or directory 
+repo-two_lights bin=miniRT_bonus scene=two_lights.rt wid= ok=0 sec=0 mean=0 log=scripts/gfx/team.sh: line 35: ./miniRT_bonus: No such file or directory 
+demo-01_sphere bin=miniRT_bonus scene=scenes/01_sphere.rt wid= ok=0 sec=0 mean=0 log=scripts/gfx/team.sh: line 35: ./miniRT_bonus: No such file or directory 
+demo-02_cylinder bin=miniRT_bonus scene=scenes/02_cylinder.rt wid= ok=0 sec=0 mean=0 log=scripts/gfx/team.sh: line 35: ./miniRT_bonus: No such file or directory 
+demo-03_cone bin=miniRT_bonus scene=scenes/03_cone.rt wid= ok=0 sec=0 mean=0 log=scripts/gfx/team.sh: line 35: ./miniRT_bonus: No such file or directory 
+demo-04_multi_light bin=miniRT_bonus scene=scenes/04_multi_light.rt wid= ok=0 sec=0 mean=0 log=scripts/gfx/team.sh: line 35: ./miniRT_bonus: No such file or directory 
+demo-05_checker bin=miniRT_bonus scene=scenes/05_checker.rt wid= ok=0 sec=0 mean=0 log=scripts/gfx/team.sh: line 35: ./miniRT_bonus: No such file or directory 
+demo-06_earth_bump bin=miniRT_bonus scene=scenes/06_earth_bump.rt wid= ok=0 sec=0 mean=0 log=scripts/gfx/team.sh: line 35: ./miniRT_bonus: No such file or directory 
+demo-07_all bin=miniRT_bonus scene=scenes/07_all.rt wid= ok=0 sec=0 mean=0 log=scripts/gfx/team.sh: line 35: ./miniRT_bonus: No such file or directory 
+mandatory-b bin=miniRT scene=b.rt wid= ok=0 sec=0 mean=0 log=scripts/gfx/team.sh: line 35: ./miniRT: No such file or directory 
+total 8
+drwxr-xr-x 2 runner runner 4096 Dec  2 18:29 .
+drwxr-xr-x 4 runner runner 4096 Dec  2 18:30 ..

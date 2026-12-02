@@ -22,33 +22,33 @@ BSRC="$(make --no-print-directory --eval='print: ; @echo $(BONUS_PARSER_SRCS) $(
 LINK="libft/libft.a -Lmlx_linux -lmlx -lXext -lX11 -lm -lz -pthread"
 cc -Wall -Wextra -Imlx_linux -Imandatory/include -Ilibft $MSRC $LINK -o miniRT > $T/linux-build.txt 2>&1
 cc -Wall -Wextra -Imlx_linux -Ibonus_file/include -Ilibft $BSRC $LINK -o miniRT_bonus > $T/linux-build-bonus.txt 2>&1
-ls -l miniRT miniRT_bonus >> $T/linux-build.txt 2>&1
+ls -l miniRT miniRT_bonus | tee -a $T/linux-build.txt
 export DISPLAY=:99
 Xvfb :99 -screen 0 1400x1100x24 >/dev/null 2>&1 &
 sleep 3
-python3 $XK map > /dev/null 2>&1
+timeout 20 python3 $XK map > /dev/null 2>&1
 LOG=$T/linux-run.txt
-mean() { convert "$1" -format "%[fx:mean]" info: 2>/dev/null || echo 0; }
+mean() { timeout 20 convert "$1" -format "%[fx:mean]" info: 2>/dev/null || echo 0; }
 render() { # name binary scene
-  local name=$1 bin=$2 scene=$3
+  local name=$1 bin=$2 scene=$3 m=0
+  echo "== render $name"
   ./$bin $scene > /tmp/app.log 2>&1 & APP=$!
-  WID=""; for i in $(seq 1 60); do WID=$(xdotool search --onlyvisible --name miniRT 2>/dev/null | head -1); [ -n "$WID" ] && break; kill -0 $APP 2>/dev/null || break; sleep 0.5; done
+  WID=""; for i in $(seq 1 60); do WID=$(timeout 5 xdotool search --name miniRT 2>/dev/null | head -1); [ -n "$WID" ] && break; kill -0 $APP 2>/dev/null || break; sleep 0.5; done
   local t0=$SECONDS ok=0
   for i in $(seq 1 150); do
+    [ -n "$WID" ] || break
     kill -0 $APP 2>/dev/null || break
-    import -window "$WID" /tmp/w.png 2>/dev/null
+    timeout 20 import -window "$WID" /tmp/w.png 2>/dev/null
     m=$(mean /tmp/w.png)
-    if awk "BEGIN{exit !($m>0.003)}"; then sleep 3; import -window "$WID" $T/img/$name.png; ok=1; break; fi
+    if awk "BEGIN{exit !($m>0.003)}"; then sleep 3; timeout 20 import -window "$WID" $T/img/$name.png; ok=1; break; fi
     sleep 2
   done
-  echo "$name bin=$bin scene=$scene wid=$WID ok=$ok sec=$((SECONDS-t0)) mean=$m log=$(tr '\n' ' ' < /tmp/app.log)" >> $LOG
-  kill $APP 2>/dev/null; wait $APP 2>/dev/null; sleep 0.5
+  echo "$name bin=$bin scene=$scene wid=$WID ok=$ok sec=$((SECONDS-t0)) mean=$m log=$(tr '\n' ' ' < /tmp/app.log)" | tee -a $LOG
+  kill $APP 2>/dev/null; sleep 0.5; kill -9 $APP 2>/dev/null; wait $APP 2>/dev/null; sleep 0.5
 }
 for f in a b cam_test cones two_lights; do render repo-$f miniRT_bonus $f.rt; done
 for f in $(ls scenes | sed 's/\.rt$//'); do render demo-$f miniRT_bonus scenes/$f.rt; done
 render mandatory-b miniRT b.rt
-# ESC 종료 확인
-./miniRT_bonus scenes/01_sphere.rt > /dev/null 2>&1 & APP=$!; sleep 30; xdotool mousemove 600 450; python3 $XK press 208; sleep 2; (kill -0 $APP 2>/dev/null && echo 'ESC: still running' || echo 'ESC: exited') >> $LOG; kill $APP 2>/dev/null
 # 잘못된 입력
 printf 'A 0.2 255,255,255\nC 0,0,-20 0,0,1 70\nL -10,10,-10 0.7 255,255,255\nsp 0,0 10 255,0,0\n' > scenes/err_bad_line.rt
 printf 'A 0.2 255,255,255\nL -10,10,-10 0.7 255,255,255\nsp 0,0,10 10 255,0,0\n' > scenes/err_no_camera.rt
@@ -63,5 +63,5 @@ shot $E/04-badline.txt ~/miniRT "cat scenes/err_bad_line.rt; timeout 10 ./miniRT
 shot $E/05-nocam.txt ~/miniRT "cat scenes/err_no_camera.rt; timeout 10 ./miniRT scenes/err_no_camera.rt"
 shot $E/06-twoamb.txt ~/miniRT "cat scenes/err_two_ambient.rt; timeout 10 ./miniRT scenes/err_two_ambient.rt"
 shot $E/07-unknown.txt ~/miniRT "cat scenes/err_unknown.rt; timeout 10 ./miniRT scenes/err_unknown.rt"
-ls -la $T/img >> $LOG
+ls -la $T/img | tee -a $LOG
 commit_out

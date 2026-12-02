@@ -1,0 +1,8 @@
+saved 20-projects-empty http://localhost:5174/
+saved 21-project-form http://localhost:5174/
+saved 22-project-created http://localhost:5174/
+saved 23-tab-run http://localhost:5174/projects/1
+saved 24-tab-cost http://localhost:5174/projects/1
+saved 25-tab-utility http://localhost:5174/projects/1
+saved 26-tab-stream http://localhost:5174/projects/1
+tabs [ '실행', '장치비 설정', 'Utility 설정', '원료/제품 설정' ]

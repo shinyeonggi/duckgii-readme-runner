@@ -1,0 +1,78 @@
+Debug-iphonesimulator
+Debug-watchsimulator
+
+/Users/runner/Under-The-See/build/Build/Products/Debug-iphonesimulator:
+diving_v3.app
+diving_v3.swiftmodule
+
+/Users/runner/Under-The-See/build/Build/Products/Debug-iphonesimulator/diving_v3.app:
+__preview.dylib
+Base.lproj
+diving_v3
+diving_v3.debug.dylib
+Info.plist
+PkgInfo
+Watch
+
+/Users/runner/Under-The-See/build/Build/Products/Debug-iphonesimulator/diving_v3.app/Base.lproj:
+LaunchScreen.storyboardc
+Main.storyboardc
+
+/Users/runner/Under-The-See/build/Build/Products/Debug-iphonesimulator/diving_v3.app/Base.lproj/LaunchScreen.storyboardc:
+01J-lp-oVM-view-Ze5-6b-2t3.nib
+Info.plist
+UIViewController-01J-lp-oVM.nib
+
+/Users/runner/Under-The-See/build/Build/Products/Debug-iphonesimulator/diving_v3.app/Base.lproj/Main.storyboardc:
+BYZ-38-t0r-view-8bC-Xf-vdC.nib
+Info.plist
+UIViewController-BYZ-38-t0r.nib
+
+/Users/runner/Under-The-See/build/Build/Products/Debug-iphonesimulator/diving_v3.app/Watch:
+diving_v3 watch Watch App.app
+
+/Users/runner/Under-The-See/build/Build/Products/Debug-iphonesimulator/diving_v3.app/Watch/diving_v3 watch Watch App.app:
+__preview.dylib
+Assets.car
+diving_v3 watch Watch App
+diving_v3 watch Watch App.debug.dylib
+Info.plist
+PkgInfo
+
+/Users/runner/Under-The-See/build/Build/Products/Debug-iphonesimulator/diving_v3.swiftmodule:
+arm64-apple-ios-simulator.abi.json
+arm64-apple-ios-simulator.swiftdoc
+arm64-apple-ios-simulator.swiftmodule
+Project
+x86_64-apple-ios-simulator.abi.json
+x86_64-apple-ios-simulator.swiftdoc
+x86_64-apple-ios-simulator.swiftmodule
+
+/Users/runner/Under-The-See/build/Build/Products/Debug-iphonesimulator/diving_v3.swiftmodule/Project:
+arm64-apple-ios-simulator.swiftsourceinfo
+x86_64-apple-ios-simulator.swiftsourceinfo
+
+/Users/runner/Under-The-See/build/Build/Products/Debug-watchsimulator:
+diving_v3 watch Watch App.app
+diving_v3_watch_Watch_App.swiftmodule
+
+/Users/runner/Under-The-See/build/Build/Products/Debug-watchsimulator/diving_v3 watch Watch App.app:
+__preview.dylib
+Assets.car
+diving_v3 watch Watch App
+diving_v3 watch Watch App.debug.dylib
+Info.plist
+PkgInfo
+
+/Users/runner/Under-The-See/build/Build/Products/Debug-watchsimulator/diving_v3_watch_Watch_App.swiftmodule:
+arm64-apple-watchos-simulator.abi.json
+arm64-apple-watchos-simulator.swiftdoc
+arm64-apple-watchos-simulator.swiftmodule
+Project
+x86_64-apple-watchos-simulator.abi.json
+x86_64-apple-watchos-simulator.swiftdoc
+x86_64-apple-watchos-simulator.swiftmodule
+
+/Users/runner/Under-The-See/build/Build/Products/Debug-watchsimulator/diving_v3_watch_Watch_App.swiftmodule/Project:
+arm64-apple-watchos-simulator.swiftsourceinfo
+x86_64-apple-watchos-simulator.swiftsourceinfo

@@ -1,0 +1,23 @@
+[1;32m$[0m xcodebuild -list -project diving_v3.xcodeproj
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -list -project diving_v3.xcodeproj
+
+Information about project "diving_v3":
+    Targets:
+        diving_v3
+        diving_v3Tests
+        diving_v3UITests
+        diving_v3 watch Watch App
+        diving_v3 watch Watch AppTests
+        diving_v3 watch Watch AppUITests
+
+    Build Configurations:
+        Debug
+        Release
+
+    If no build configuration is specified and -scheme is not passed then "Release" is used.
+
+    Schemes:
+        diving_v3
+        diving_v3 watch Watch App
+

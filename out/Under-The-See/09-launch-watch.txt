@@ -1,0 +1,2 @@
+[1;32m$[0m xcrun simctl launch booted duckgii.diving-v3.watchkitapp
+duckgii.diving-v3.watchkitapp: 5005

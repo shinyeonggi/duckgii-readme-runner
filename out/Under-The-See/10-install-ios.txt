@@ -1,0 +1,1 @@
+[1;32m$[0m xcrun simctl install A1C61B4A-0D98-4E21-8FBE-ECDD8E8AB220 build/Build/Products/Debug-iphonesimulator/diving_v3.app

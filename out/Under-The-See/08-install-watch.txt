@@ -1,0 +1,1 @@
+[1;32m$[0m xcrun simctl install booted 'build/Build/Products/Debug-watchsimulator/diving_v3 watch Watch App.app'

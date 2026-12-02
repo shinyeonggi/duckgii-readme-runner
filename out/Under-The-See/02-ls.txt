@@ -1,0 +1,9 @@
+[1;32m$[0m ls
+diving_v3
+diving_v3 watch Watch App
+diving_v3 watch Watch AppTests
+diving_v3 watch Watch AppUITests
+diving_v3.xcodeproj
+diving_v3Tests
+diving_v3UITests
+README.md

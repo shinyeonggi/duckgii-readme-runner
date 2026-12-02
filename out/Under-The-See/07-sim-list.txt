@@ -1,0 +1,22 @@
+[1;32m$[0m xcrun simctl list devices available | grep -A6 -- "-- watchOS"
+-- watchOS 11.5 --
+    Apple Watch Series 10 (46mm) (11233964-2E1F-49E7-B877-E353C1F39D04) (Shutdown) 
+    Apple Watch Series 10 (42mm) (574F04E9-4A6F-4754-9474-EDB171901727) (Shutdown) 
+    Apple Watch Ultra 2 (49mm) (BB1D5FA6-3D23-40D1-BFA8-EBC18E991007) (Shutdown) 
+    Apple Watch SE (44mm) (2nd generation) (5B5DE96B-9023-4CE2-A0CA-610BE439B5C5) (Shutdown) 
+    Apple Watch SE (40mm) (2nd generation) (4468D741-C579-4EC0-9622-37AF7D68314A) (Shutdown) 
+-- watchOS 26.1 --
+    Apple Watch Series 11 (46mm) (22D485D8-D20E-40C7-914F-6C265CC048A6) (Shutdown) 
+    Apple Watch Series 11 (42mm) (7A332A72-A993-4D8D-8303-CB8430647DED) (Shutdown) 
+    Apple Watch Series 10 (46mm) (1C88B3BE-26E0-443C-A696-5A07972CD8AF) (Shutdown) 
+    Apple Watch Series 10 (42mm) (5B0192D0-5770-4DFA-A84B-C0A0C20899AD) (Shutdown) 
+    Apple Watch Ultra 3 (49mm) (7FD0EDFC-B450-4D61-ACA2-0789D12FEC6F) (Shutdown) 
+    Apple Watch Ultra 2 (49mm) (520B3C2A-66B3-4AE5-BD85-1F6803560A1B) (Shutdown) 
+--
+-- watchOS 26.2 --
+    Apple Watch Series 11 (46mm) (F2A211E1-C2A3-4591-8AA2-734CBE39CF8C) (Shutdown) 
+    Apple Watch Series 11 (42mm) (11DF2568-0A3A-4B3D-AF80-D128679952D5) (Shutdown) 
+    Apple Watch Series 10 (46mm) (35DCF26C-CA56-4E07-BF2E-653CC46E29D3) (Shutdown) 
+    Apple Watch Series 10 (42mm) (C9D43AC4-3FFC-4FD2-9446-0BDA0902C286) (Shutdown) 
+    Apple Watch Ultra 3 (49mm) (CB5D779F-AF22-4A9B-816D-03A4A2E82501) (Shutdown) 
+    Apple Watch Ultra 2 (49mm) (1F9DCC75-F135-499B-8500-D4A24EB41B43) (Shutdown) 

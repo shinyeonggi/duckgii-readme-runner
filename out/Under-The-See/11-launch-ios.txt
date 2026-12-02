@@ -1,0 +1,2 @@
+[1;32m$[0m xcrun simctl launch A1C61B4A-0D98-4E21-8FBE-ECDD8E8AB220 duckgii.diving-v3
+duckgii.diving-v3: 8420

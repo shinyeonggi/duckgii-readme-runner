@@ -5,10 +5,13 @@ on:
   workflow_dispatch: {}
 permissions:
   contents: write
+concurrency:
+  group: gfx
+  cancel-in-progress: true
 jobs:
   mac:
     runs-on: macos-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - run: bash scripts/gfx/mac.sh
@@ -18,3 +21,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: bash scripts/gfx/linux.sh
+  team:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/gfx/team.sh

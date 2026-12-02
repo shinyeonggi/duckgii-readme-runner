@@ -9,7 +9,7 @@ concurrency: { group: ops, cancel-in-progress: true }
 jobs:
   inception:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: playwright
@@ -25,7 +25,6 @@ jobs:
           echo '127.0.0.1 yeoshin.42.fr' | sudo tee -a /etc/hosts >/dev/null
           cd ~
           shot $O/01-clone.txt ~ 'git clone https://github.com/duckgii/inception.git && ls -a inception inception/srcs'
-          # 저장소의 .env 대신 예시 값으로 새로 만든다 (가이드와 같은 방법)
           cat > ~/inception/srcs/.env <<'EOF'
           # wordpress
           DBNAME=wordpress_db
@@ -50,8 +49,12 @@ jobs:
           EOF
           sed -i 's/^ *//' ~/inception/srcs/.env
           shot $O/02-env.txt ~/inception 'cat srcs/.env'
+          # Debian 11(bullseye) 보안 업데이트 패키지가 archive.debian.org로 옮겨져 apt-get이 404로 실패한다.
+          # 각 Dockerfile의 FROM 바로 아래에 저장소 주소를 바꾸는 한 줄을 넣는다.
+          shot $O/02b-patch.txt ~/inception 'for f in srcs/requirements/*/Dockerfile; do sed -i "/^FROM debian:bullseye/a RUN sed -i \"s|deb.debian.org/debian-security|archive.debian.org/debian-security|\" /etc/apt/sources.list" $f; done && git diff --stat && git diff srcs/requirements/nginx/Dockerfile'
           shot $O/03-make.txt ~/inception 'make'
-          for i in $(seq 1 60); do curl -ks -o /dev/null -w '%{http_code}' https://yeoshin.42.fr/ | grep -q 200 && break; sleep 5; done
+          for i in $(seq 1 72); do curl -ks -o /dev/null -w '%{http_code}' https://yeoshin.42.fr/ | grep -q 200 && break; sleep 5; done
+          sleep 5
           shot $O/04-ps.txt ~/inception 'docker ps --format "table {{.Names}}\t{{.Image}}\t{{.Status}}\t{{.Ports}}"'
           shot $O/05-logs.txt ~/inception 'docker logs wordpress 2>&1 | tail -n 15'
           shot $O/06-volume.txt ~/inception 'docker volume ls && ls /home/yeoshin/data/wordpress | head -n 12'
@@ -61,56 +64,7 @@ jobs:
           node $PW https://yeoshin.42.fr/ $O/10-home.png || true
           node $PW login https://yeoshin.42.fr/wp-login.php wpcli change-me-admin $O/11-login.png $O/12-dashboard.png || true
           bash $GITHUB_WORKSPACE/scripts/ops/extra.sh $O
-          shot $O/16-restart.txt ~/inception 'make clean && make && sleep 20 && docker ps --format "{{.Names}}: {{.Status}}" && curl -ks https://yeoshin.42.fr/ | grep -o "<title>[^<]*</title>"'
+          shot $O/16-restart.txt ~/inception 'make clean && make && sleep 25 && docker ps --format "{{.Names}}: {{.Status}}" && curl -ks https://yeoshin.42.fr/ | grep -o "<title>[^<]*</title>"'
           shot $O/17-fclean.txt ~/inception 'make fclean'
-      - run: source scripts/common.sh && commit_out
-        if: always()
-  blog:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@v4
-      - uses: ruby/setup-ruby@v1
-        with: { ruby-version: '3.3' }
-      - name: playwright
-        run: |
-          cd scripts/ops && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium >/dev/null 2>&1
-      - name: blog
-        run: |
-          source scripts/common.sh
-          O=$GITHUB_WORKSPACE/out/blog; mkdir -p $O
-          PW=$GITHUB_WORKSPACE/scripts/ops/pw.mjs
-          cd ~
-          shot $O/01-clone.txt ~ 'git clone https://github.com/duckgii/duckgii.github.io.git && ls duckgii.github.io'
-          shot $O/02-ruby.txt ~ 'ruby -v && bundle -v'
-          shot $O/03-bundle.txt ~/duckgii.github.io 'bundle install'
-          shot $O/04-build.txt ~/duckgii.github.io 'bundle exec jekyll build'
-          shot $O/05-serve.txt ~/duckgii.github.io 'bundle exec jekyll serve --detach'
-          sleep 5
-          node $PW http://127.0.0.1:4000/ $O/06-local-home.png || true
-          P=$(ls ~/duckgii.github.io/_posts | sort | tail -n 1 | sed -E 's/^[0-9]{4}-[0-9]{2}-[0-9]{2}-(.*)\.md$/\1/')
-          node $PW http://127.0.0.1:4000/posts/$P/ $O/07-local-post.png || true
-          node $PW http://127.0.0.1:4000/tags/ $O/08-local-tags.png || true
-          shot $O/09-newpost.txt ~/duckgii.github.io 'ls _posts | tail -n 3 && head -n 8 _posts/$(ls _posts | tail -n 1)'
-          shot $O/10-stop.txt ~/duckgii.github.io 'pkill -f "jekyll serve" && echo "서버 종료"'
-      - run: source scripts/common.sh && commit_out
-        if: always()
-  news:
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: '3.11' }
-      - name: news
-        run: |
-          source scripts/common.sh
-          O=$GITHUB_WORKSPACE/out/news; mkdir -p $O
-          cd ~
-          shot $O/01-clone.txt ~ 'git clone https://github.com/duckgii/news-scraper-bot.git && ls -a news-scraper-bot'
-          shot $O/02-python.txt ~/news-scraper-bot 'python3 --version && python3 -m venv .venv && echo "가상환경 생성 완료"'
-          shot $O/03-pip.txt ~/news-scraper-bot 'source .venv/bin/activate && pip install -r requirements.txt'
-          shot $O/04-nokey.txt ~/news-scraper-bot 'source .venv/bin/activate && python run.py'
-          shot $O/05-envfile.txt ~/news-scraper-bot 'printf "NAVER_CLIENT_ID=발급받은_ID\nNAVER_CLIENT_SECRET=발급받은_SECRET\nOPENAI_API_KEY=sk-...\nNOTION_TOKEN=ntn_...\nNOTION_PARENT_PAGE_ID=노션_페이지_ID\n" > .env && cat .env'
       - run: source scripts/common.sh && commit_out
         if: always()

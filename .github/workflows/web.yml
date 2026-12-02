@@ -23,15 +23,22 @@ jobs:
           O=$GITHUB_WORKSPACE/out/autotea; mkdir -p $O
           shot $O/01-clone.txt ~ "git clone https://github.com/AutoTEAProject/V2.git autotea-v2"
           shot $O/02-env-copy.txt ~/autotea-v2 "cp infra/.env.example infra/.env && cat infra/.env"
-          sed -i "s|^JWT_SECRET=.*|JWT_SECRET=$(openssl rand -base64 48 | tr -d '\n')|" ~/autotea-v2/infra/.env
+          export JWT_SECRET=$(openssl rand -base64 48 | tr -d '\n')
+          sed -i "s|^JWT_SECRET=.*|JWT_SECRET=$JWT_SECRET|" ~/autotea-v2/infra/.env
           sed -i "s|^GOOGLE_CLIENT_ID=.*|GOOGLE_CLIENT_ID=1234567890-example.apps.googleusercontent.com|" ~/autotea-v2/infra/.env
-          shot $O/03-env-check.txt ~/autotea-v2 "grep -E '^(JWT_SECRET|GOOGLE_CLIENT_ID)=' infra/.env | sed -E 's/^(JWT_SECRET=.{6}).*/\1...(생략)/'"
+          sed -i "s|^CORS_ALLOWED_ORIGINS=.*|CORS_ALLOWED_ORIGINS=http://localhost:5174|" ~/autotea-v2/infra/.env
+          shot $O/03-env-check.txt ~/autotea-v2 "grep -E '^(JWT_SECRET|GOOGLE_CLIENT_ID|CORS_ALLOWED_ORIGINS|FRONTEND_PORT)=' infra/.env | sed -E 's/^(JWT_SECRET=.{6}).*/\1...(생략)/'"
           shot $O/04-make.txt ~/autotea-v2 "make"
           for i in $(seq 1 60); do curl -sf http://localhost:8081/actuator/health >/dev/null && break; sleep 5; done
           shot $O/05-ps.txt ~/autotea-v2 "docker compose -f infra/docker-compose.yml ps --format 'table {{.Service}}\t{{.Status}}\t{{.Ports}}'"
           shot $O/06-health.txt ~ "curl -s http://localhost:8081/actuator/health; echo"
           shot $O/07-front.txt ~ "curl -sI http://localhost:5174 | head -3"
-          (cd /tmp/pw && node snap.mjs http://localhost:5174 $O/08-login.png 1280 800)
+          (cd /tmp/pw && node snap.mjs http://localhost:5174/login $O/08-login.png 1280 800)
+          cd ~/autotea-v2
+          UID_=$(docker compose -f infra/docker-compose.yml exec -T db psql -U autotea -d autotea -tAc "insert into app_user(email, google_sub, display_name) values ('demo@example.com','readme-demo','README 데모') returning id" | head -1 | tr -d '[:space:]')
+          echo "demo user id=$UID_"
+          (cd /tmp/pw && node autotea.mjs $O ${UID_:-1}) > $O/19-shots-log.txt 2>&1 || true
+          cd $GITHUB_WORKSPACE
           shot $O/09-logs.txt ~/autotea-v2 "docker compose -f infra/docker-compose.yml logs backend --tail 15 --no-log-prefix"
           shot $O/10-clean.txt ~/autotea-v2 "make clean"
           commit_out
@@ -41,7 +48,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 22 }
+        with: { node-version: 24 }
       - name: playwright
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk >/dev/null

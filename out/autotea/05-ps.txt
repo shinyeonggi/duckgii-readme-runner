@@ -1,0 +1,6 @@
+[1;32m$[0m docker compose -f infra/docker-compose.yml ps --format 'table {{.Service}}\t{{.Status}}\t{{.Ports}}'
+SERVICE         STATUS                    PORTS
+backend         Up 10 seconds             0.0.0.0:8081->8080/tcp, [::]:8081->8080/tcp
+db              Up 16 seconds (healthy)   0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp
+frontend        Up 10 seconds             80/tcp, 0.0.0.0:5174->8080/tcp, [::]:5174->8080/tcp
+python-engine   Up 16 seconds (healthy)   8000/tcp

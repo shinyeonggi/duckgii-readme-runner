@@ -1,0 +1,16 @@
+[1;32m$[0m docker compose -f infra/docker-compose.yml logs backend --tail 15 --no-log-prefix
+2026-12-02T18:10:43.922Z  INFO 1 --- [backend] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-02T18:10:44.254Z  INFO 1 --- [backend] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-02T18:10:44.591Z  WARN 1 --- [backend] [           main] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 2185178d-cddd-48a1-ae65-4ad2f349323d
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-02T18:10:44.598Z  INFO 1 --- [backend] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-12-02T18:10:45.027Z  INFO 1 --- [backend] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-12-02T18:10:45.078Z  INFO 1 --- [backend] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-02T18:10:45.087Z  INFO 1 --- [backend] [           main] com.autotea.backend.BackendApplication   : Started BackendApplication in 5.531 seconds (process running for 6.078)
+2026-12-02T18:10:49.240Z  INFO 1 --- [backend] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-02T18:10:49.241Z  INFO 1 --- [backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-02T18:10:49.242Z  INFO 1 --- [backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms

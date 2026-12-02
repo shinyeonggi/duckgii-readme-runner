@@ -1,0 +1,2 @@
+[1;32m$[0m curl -s http://localhost:8081/actuator/health; echo
+{"groups":["liveness","readiness"],"status":"UP"}

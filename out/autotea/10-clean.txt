@@ -1,0 +1,20 @@
+[1;32m$[0m make clean
+docker compose -f infra/docker-compose.yml down
+ Container autotea-v2-frontend-1 Stopping 
+ Container autotea-v2-frontend-1 Stopped 
+ Container autotea-v2-frontend-1 Removing 
+ Container autotea-v2-frontend-1 Removed 
+ Container autotea-v2-backend-1 Stopping 
+ Container autotea-v2-backend-1 Stopped 
+ Container autotea-v2-backend-1 Removing 
+ Container autotea-v2-backend-1 Removed 
+ Container autotea-v2-db-1 Stopping 
+ Container autotea-v2-python-engine-1 Stopping 
+ Container autotea-v2-db-1 Stopped 
+ Container autotea-v2-db-1 Removing 
+ Container autotea-v2-db-1 Removed 
+ Container autotea-v2-python-engine-1 Stopped 
+ Container autotea-v2-python-engine-1 Removing 
+ Container autotea-v2-python-engine-1 Removed 
+ Network autotea-v2_default Removing 
+ Network autotea-v2_default Removed 

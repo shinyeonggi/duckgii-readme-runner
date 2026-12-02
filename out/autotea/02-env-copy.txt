@@ -1,0 +1,14 @@
+[1;32m$[0m cp infra/.env.example infra/.env && cat infra/.env
+DB_NAME=autotea
+DB_USERNAME=autotea
+DB_PASSWORD=autotea
+CALC_TIMEOUT_SECONDS=300
+
+# openssl rand -base64 48 등으로 생성한 무작위 문자열(32바이트 이상) 사용
+JWT_SECRET=
+# Google Cloud Console > OAuth 클라이언트 ID (웹 애플리케이션)
+GOOGLE_CLIENT_ID=
+CORS_ALLOWED_ORIGINS=http://localhost:5173
+# docker-compose로 frontend까지 띄울 때만 필요(직접 npm run dev로 띄운다면 무시해도 됨)
+VITE_API_BASE_URL=http://localhost:8081
+FRONTEND_PORT=5174

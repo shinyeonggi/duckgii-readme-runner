@@ -1,0 +1,8 @@
+[1;32m$[0m source .venv/bin/activate && python run.py
+Traceback (most recent call last):
+  File "/home/runner/news-scraper-bot/naver_econ_news.py", line 21, in <module>
+    assert NAVER_CLIENT_ID and NAVER_CLIENT_SECRET, "환경변수 NAVER_CLIENT_ID/SECRET 필요(.env)"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 환경변수 NAVER_CLIENT_ID/SECRET 필요(.env)
+
+▶ python naver_econ_news.py

@@ -1,0 +1,2 @@
+[1;32m$[0m docker logs wordpress 2>&1 | tail -n 15
+Error response from daemon: No such container: wordpress

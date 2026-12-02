@@ -23,14 +23,11 @@ docker compose -f srcs/docker-compose.yaml up -d --build
 #4 transferring dockerfile: 977B done
 #4 DONE 0.0s
 
-#5 [nginx internal] load metadata for docker.io/library/debian:bullseye
-#5 ...
+#5 [auth] library/debian:pull token for registry-1.docker.io
+#5 DONE 0.0s
 
-#6 [auth] library/debian:pull token for registry-1.docker.io
-#6 DONE 0.0s
-
-#5 [nginx internal] load metadata for docker.io/library/debian:bullseye
-#5 DONE 0.6s
+#6 [wordpress internal] load metadata for docker.io/library/debian:bullseye
+#6 DONE 0.3s
 
 #7 [wordpress internal] load .dockerignore
 #7 transferring context: 2B done
@@ -57,567 +54,563 @@ docker compose -f srcs/docker-compose.yaml up -d --build
 #12 DONE 0.0s
 
 #13 [wordpress 1/6] FROM docker.io/library/debian:bullseye@sha256:6f519a81440354a85eb592c5f32109ab80605f6b892455983a6f618bf87fabe9
-#13 resolve docker.io/library/debian:bullseye@sha256:6f519a81440354a85eb592c5f32109ab80605f6b892455983a6f618bf87fabe9 done
-#13 sha256:94b0efe6d4f788b1b894c04a6c6885d53a41bcd0b85757fffacd2bc4de142847 29.36MB / 53.78MB 0.2s
-#13 sha256:94b0efe6d4f788b1b894c04a6c6885d53a41bcd0b85757fffacd2bc4de142847 53.78MB / 53.78MB 0.3s
-#13 sha256:94b0efe6d4f788b1b894c04a6c6885d53a41bcd0b85757fffacd2bc4de142847 53.78MB / 53.78MB 0.8s done
-#13 DONE 1.3s
-
-#13 [mariadb 1/6] FROM docker.io/library/debian:bullseye@sha256:6f519a81440354a85eb592c5f32109ab80605f6b892455983a6f618bf87fabe9
+#13 resolve docker.io/library/debian:bullseye@sha256:6f519a81440354a85eb592c5f32109ab80605f6b892455983a6f618bf87fabe9 0.0s done
+#13 sha256:94b0efe6d4f788b1b894c04a6c6885d53a41bcd0b85757fffacd2bc4de142847 32.51MB / 53.78MB 0.2s
+#13 sha256:94b0efe6d4f788b1b894c04a6c6885d53a41bcd0b85757fffacd2bc4de142847 53.78MB / 53.78MB 0.2s done
 #13 extracting sha256:94b0efe6d4f788b1b894c04a6c6885d53a41bcd0b85757fffacd2bc4de142847
-#13 extracting sha256:94b0efe6d4f788b1b894c04a6c6885d53a41bcd0b85757fffacd2bc4de142847 1.4s done
-#13 extracting sha256:94b0efe6d4f788b1b894c04a6c6885d53a41bcd0b85757fffacd2bc4de142847 1.4s done
-#13 DONE 2.7s
+#13 extracting sha256:94b0efe6d4f788b1b894c04a6c6885d53a41bcd0b85757fffacd2bc4de142847 1.2s done
+#13 extracting sha256:94b0efe6d4f788b1b894c04a6c6885d53a41bcd0b85757fffacd2bc4de142847 1.2s done
+#13 DONE 1.5s
 
 #14 [mariadb 2/8] RUN apt-get update && 	apt-get upgrade -y && 	apt-get install -y mariadb-server &&     apt-get clean && rm -rf /var/lib/apt/lists/*
-#14 0.342 Get:1 http://deb.debian.org/debian bullseye InRelease [75.1 kB]
-#14 0.361 Get:2 http://deb.debian.org/debian-security bullseye-security InRelease [27.1 kB]
-#14 0.370 Get:3 http://deb.debian.org/debian bullseye-updates InRelease [44.0 kB]
-#14 0.473 Get:4 http://deb.debian.org/debian bullseye/main amd64 Packages [8066 kB]
-#14 0.649 Get:5 http://deb.debian.org/debian-security bullseye-security/main amd64 Packages [475 kB]
-#14 0.716 Get:6 http://deb.debian.org/debian bullseye-updates/main amd64 Packages [18.8 kB]
-#14 1.580 Fetched 8706 kB in 1s (6958 kB/s)
-#14 1.580 Reading package lists...
-#14 1.954 Reading package lists...
-#14 2.377 Building dependency tree...
-#14 2.503 Reading state information...
-#14 2.524 Calculating upgrade...
-#14 2.642 0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
-#14 2.649 Reading package lists...
-#14 3.070 Building dependency tree...
-#14 3.182 Reading state information...
-#14 3.261 The following additional packages will be installed:
-#14 3.261   galera-4 gawk iproute2 libaio1 libatm1 libbpf0 libbsd0 libcap2 libcap2-bin
-#14 3.261   libcgi-fast-perl libcgi-pm-perl libclone-perl libconfig-inifiles-perl
-#14 3.261   libdbd-mariadb-perl libdbi-perl libedit2 libelf1 libencode-locale-perl
-#14 3.261   libfcgi-bin libfcgi-perl libfcgi0ldbl libgdbm-compat4 libgdbm6 libgpm2
-#14 3.261   libhtml-parser-perl libhtml-tagset-perl libhtml-template-perl
-#14 3.261   libhttp-date-perl libhttp-message-perl libio-html-perl
-#14 3.261   liblwp-mediatypes-perl libmariadb3 libmd0 libmnl0 libmpfr6 libncurses6
-#14 3.261   libncursesw6 libpam-cap libperl5.32 libpopt0 libprocps8 libreadline8
-#14 3.261   libsigsegv2 libsnappy1v5 libterm-readkey-perl libtimedate-perl liburi-perl
-#14 3.261   libwrap0 libxtables12 lsof mariadb-client-10.5 mariadb-client-core-10.5
-#14 3.261   mariadb-common mariadb-server-10.5 mariadb-server-core-10.5 mysql-common
-#14 3.261   netbase perl perl-modules-5.32 procps psmisc readline-common rsync socat
-#14 3.261 Suggested packages:
-#14 3.261   gawk-doc iproute2-doc libmldbm-perl libnet-daemon-perl libsql-statement-perl
-#14 3.261   gdbm-l10n gpm libdata-dump-perl libipc-sharedcache-perl sensible-utils
-#14 3.261   libwww-perl mailx mariadb-test netcat-openbsd perl-doc
-#14 3.261   libterm-readline-gnu-perl | libterm-readline-perl-perl make
-#14 3.261   libtap-harness-archive-perl readline-doc openssh-client openssh-server
-#14 3.261   python3
-#14 3.463 The following NEW packages will be installed:
-#14 3.463   galera-4 gawk iproute2 libaio1 libatm1 libbpf0 libbsd0 libcap2 libcap2-bin
-#14 3.463   libcgi-fast-perl libcgi-pm-perl libclone-perl libconfig-inifiles-perl
-#14 3.463   libdbd-mariadb-perl libdbi-perl libedit2 libelf1 libencode-locale-perl
-#14 3.463   libfcgi-bin libfcgi-perl libfcgi0ldbl libgdbm-compat4 libgdbm6 libgpm2
-#14 3.463   libhtml-parser-perl libhtml-tagset-perl libhtml-template-perl
-#14 3.463   libhttp-date-perl libhttp-message-perl libio-html-perl
-#14 3.463   liblwp-mediatypes-perl libmariadb3 libmd0 libmnl0 libmpfr6 libncurses6
-#14 3.464   libncursesw6 libpam-cap libperl5.32 libpopt0 libprocps8 libreadline8
-#14 3.464   libsigsegv2 libsnappy1v5 libterm-readkey-perl libtimedate-perl liburi-perl
-#14 3.464   libwrap0 libxtables12 lsof mariadb-client-10.5 mariadb-client-core-10.5
-#14 3.464   mariadb-common mariadb-server mariadb-server-10.5 mariadb-server-core-10.5
-#14 3.464   mysql-common netbase perl perl-modules-5.32 procps psmisc readline-common
-#14 3.464   rsync socat
-#14 3.494 0 upgraded, 65 newly installed, 0 to remove and 0 not upgraded.
-#14 3.494 Need to get 30.5 MB of archives.
-#14 3.494 After this operation, 221 MB of additional disk space will be used.
-#14 3.494 Err:1 http://deb.debian.org/debian-security bullseye-security/main amd64 perl-modules-5.32 all 5.32.1-4+deb11u5
-#14 3.494   404  Not Found [IP: 146.75.38.132 80]
-#14 3.507 Get:2 http://deb.debian.org/debian bullseye/main amd64 libgdbm6 amd64 1.19-2 [64.9 kB]
-#14 3.513 Get:3 http://deb.debian.org/debian bullseye/main amd64 libgdbm-compat4 amd64 1.19-2 [44.7 kB]
-#14 3.517 Err:4 http://deb.debian.org/debian-security bullseye-security/main amd64 libperl5.32 amd64 5.32.1-4+deb11u5
-#14 3.517   404  Not Found [IP: 146.75.38.132 80]
-#14 3.517 Err:5 http://deb.debian.org/debian-security bullseye-security/main amd64 perl amd64 5.32.1-4+deb11u5
-#14 3.517   404  Not Found [IP: 146.75.38.132 80]
-#14 3.527 Get:6 http://deb.debian.org/debian bullseye/main amd64 libmpfr6 amd64 4.1.0-3 [2012 kB]
-#14 3.551 Get:7 http://deb.debian.org/debian bullseye/main amd64 readline-common all 8.1-1 [73.7 kB]
-#14 3.557 Get:8 http://deb.debian.org/debian bullseye/main amd64 libreadline8 amd64 8.1-1 [169 kB]
-#14 3.559 Get:9 http://deb.debian.org/debian bullseye/main amd64 libsigsegv2 amd64 2.13-1 [34.8 kB]
-#14 3.560 Get:10 http://deb.debian.org/debian bullseye/main amd64 gawk amd64 1:5.1.0-1 [605 kB]
-#14 3.563 Get:11 http://deb.debian.org/debian bullseye/main amd64 mysql-common all 5.8+1.0.7 [7464 B]
-#14 3.564 Err:12 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-common all 1:10.5.29-0+deb11u1
-#14 3.564   404  Not Found [IP: 146.75.38.132 80]
-#14 3.650 Err:13 http://deb.debian.org/debian-security bullseye-security/main amd64 galera-4 amd64 26.4.20-0+deb11u1
-#14 3.650   404  Not Found [IP: 146.75.38.132 80]
-#14 3.651 Get:14 http://deb.debian.org/debian bullseye/main amd64 libelf1 amd64 0.183-1 [165 kB]
-#14 3.652 Err:15 http://deb.debian.org/debian-security bullseye-security/main amd64 libbpf0 amd64 1:0.3-2+deb11u1
-#14 3.652   404  Not Found [IP: 146.75.38.132 80]
-#14 3.653 Get:16 http://deb.debian.org/debian bullseye/main amd64 libmd0 amd64 1.0.3-3 [28.0 kB]
-#14 3.653 Get:17 http://deb.debian.org/debian bullseye/main amd64 libbsd0 amd64 0.11.3-1+deb11u1 [108 kB]
-#14 3.655 Err:18 http://deb.debian.org/debian-security bullseye-security/main amd64 libcap2 amd64 1:2.44-1+deb11u1
-#14 3.655   404  Not Found [IP: 146.75.38.132 80]
-#14 3.655 Get:19 http://deb.debian.org/debian bullseye/main amd64 libmnl0 amd64 1.0.4-3 [12.5 kB]
-#14 3.663 Get:20 http://deb.debian.org/debian bullseye/main amd64 libxtables12 amd64 1.8.7-1 [45.1 kB]
-#14 3.669 Err:21 http://deb.debian.org/debian-security bullseye-security/main amd64 libcap2-bin amd64 1:2.44-1+deb11u1
-#14 3.669   404  Not Found [IP: 146.75.38.132 80]
-#14 3.670 Get:22 http://deb.debian.org/debian bullseye/main amd64 iproute2 amd64 5.10.0-4 [930 kB]
-#14 3.675 Err:23 http://deb.debian.org/debian-security bullseye-security/main amd64 libdbi-perl amd64 1.643-3+deb11u2
-#14 3.675   404  Not Found [IP: 146.75.38.132 80]
-#14 3.677 Get:24 http://deb.debian.org/debian bullseye/main amd64 lsof amd64 4.93.2+dfsg-1.1 [319 kB]
-#14 3.679 Err:25 http://deb.debian.org/debian-security bullseye-security/main amd64 libconfig-inifiles-perl all 3.000003-1+deb11u1
-#14 3.679   404  Not Found [IP: 146.75.38.132 80]
-#14 3.680 Err:26 http://deb.debian.org/debian-security bullseye-security/main amd64 libmariadb3 amd64 1:10.5.29-0+deb11u1
-#14 3.680   404  Not Found [IP: 146.75.38.132 80]
-#14 3.681 Get:27 http://deb.debian.org/debian bullseye/main amd64 libedit2 amd64 3.1-20191231-2+b1 [96.7 kB]
-#14 3.682 Get:28 http://deb.debian.org/debian bullseye/main amd64 libncurses6 amd64 6.2+20201114-2+deb11u2 [102 kB]
-#14 3.749 Err:29 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-client-core-10.5 amd64 1:10.5.29-0+deb11u1
-#14 3.749   404  Not Found [IP: 146.75.38.132 80]
-#14 3.861 Err:30 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-client-10.5 amd64 1:10.5.29-0+deb11u1
-#14 3.861   404  Not Found [IP: 146.75.38.132 80]
-#14 3.862 Get:31 http://deb.debian.org/debian bullseye/main amd64 libaio1 amd64 0.3.112-9 [12.5 kB]
-#14 3.865 Get:32 http://deb.debian.org/debian bullseye/main amd64 libsnappy1v5 amd64 1.1.8-1 [17.9 kB]
-#14 3.950 Err:33 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-server-core-10.5 amd64 1:10.5.29-0+deb11u1
-#14 3.950   404  Not Found [IP: 146.75.38.132 80]
-#14 3.956 Get:34 http://deb.debian.org/debian bullseye/main amd64 libncursesw6 amd64 6.2+20201114-2+deb11u2 [132 kB]
-#14 3.957 Get:35 http://deb.debian.org/debian bullseye/main amd64 libprocps8 amd64 2:3.3.17-5 [63.9 kB]
-#14 3.958 Get:36 http://deb.debian.org/debian bullseye/main amd64 procps amd64 2:3.3.17-5 [502 kB]
-#14 3.960 Get:37 http://deb.debian.org/debian bullseye/main amd64 psmisc amd64 23.4-2 [198 kB]
-#14 3.962 Get:38 http://deb.debian.org/debian bullseye/main amd64 libpopt0 amd64 1.18-2 [49.6 kB]
-#14 3.964 Err:39 http://deb.debian.org/debian-security bullseye-security/main amd64 rsync amd64 3.2.3-4+deb11u4
-#14 3.964   404  Not Found [IP: 146.75.38.132 80]
-#14 3.965 Get:40 http://deb.debian.org/debian bullseye/main amd64 libwrap0 amd64 7.6.q-31 [59.0 kB]
-#14 3.967 Get:41 http://deb.debian.org/debian bullseye/main amd64 socat amd64 1.7.4.1-3 [370 kB]
-#14 4.055 Err:42 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-server-10.5 amd64 1:10.5.29-0+deb11u1
-#14 4.055   404  Not Found [IP: 146.75.38.132 80]
-#14 4.056 Get:43 http://deb.debian.org/debian bullseye/main amd64 netbase all 6.3 [19.9 kB]
-#14 4.057 Get:44 http://deb.debian.org/debian bullseye/main amd64 libatm1 amd64 1:2.5.1-4 [71.3 kB]
-#14 4.058 Get:45 http://deb.debian.org/debian bullseye/main amd64 libhtml-tagset-perl all 3.20-4 [13.0 kB]
-#14 4.062 Get:46 http://deb.debian.org/debian bullseye/main amd64 liburi-perl all 5.08-1 [90.6 kB]
-#14 4.065 Err:47 http://deb.debian.org/debian-security bullseye-security/main amd64 libhtml-parser-perl amd64 3.75-1+deb11u1
-#14 4.065   404  Not Found [IP: 146.75.38.132 80]
-#14 4.071 Get:48 http://deb.debian.org/debian bullseye/main amd64 libcgi-pm-perl all 4.51-1 [224 kB]
-#14 4.165 Err:49 http://deb.debian.org/debian-security bullseye-security/main amd64 libfcgi0ldbl amd64 2.4.2-2+deb11u1
-#14 4.165   404  Not Found [IP: 146.75.38.132 80]
-#14 4.170 Get:50 http://deb.debian.org/debian bullseye/main amd64 libfcgi-perl amd64 0.79+ds-2 [27.6 kB]
-#14 4.210 Get:51 http://deb.debian.org/debian bullseye/main amd64 libcgi-fast-perl all 1:2.15-1 [12.1 kB]
-#14 4.220 Get:52 http://deb.debian.org/debian bullseye/main amd64 libclone-perl amd64 0.45-1+b1 [15.4 kB]
-#14 4.298 Get:53 http://deb.debian.org/debian bullseye/main amd64 libdbd-mariadb-perl amd64 1.21-3 [110 kB]
-#14 4.299 Get:54 http://deb.debian.org/debian bullseye/main amd64 libencode-locale-perl all 1.05-1.1 [13.2 kB]
-#14 4.299 Err:55 http://deb.debian.org/debian-security bullseye-security/main amd64 libfcgi-bin amd64 2.4.2-2+deb11u1
-#14 4.299   404  Not Found [IP: 146.75.38.132 80]
-#14 4.299 Get:56 http://deb.debian.org/debian bullseye/main amd64 libgpm2 amd64 1.20.7-8 [35.6 kB]
-#14 4.389 Get:57 http://deb.debian.org/debian bullseye/main amd64 libhtml-template-perl all 2.97-1.1 [66.2 kB]
-#14 4.489 Get:58 http://deb.debian.org/debian bullseye/main amd64 libtimedate-perl all 2.3300-2 [39.3 kB]
-#14 4.610 Get:59 http://deb.debian.org/debian bullseye/main amd64 libhttp-date-perl all 6.05-1 [10.4 kB]
-#14 4.610 Get:60 http://deb.debian.org/debian bullseye/main amd64 libio-html-perl all 1.004-2 [16.1 kB]
-#14 4.610 Get:61 http://deb.debian.org/debian bullseye/main amd64 liblwp-mediatypes-perl all 6.04-1 [19.9 kB]
-#14 4.710 Get:62 http://deb.debian.org/debian bullseye/main amd64 libhttp-message-perl all 6.28-1 [79.6 kB]
-#14 4.711 Err:63 http://deb.debian.org/debian-security bullseye-security/main amd64 libpam-cap amd64 1:2.44-1+deb11u1
-#14 4.711   404  Not Found [IP: 146.75.38.132 80]
-#14 4.711 Get:64 http://deb.debian.org/debian bullseye/main amd64 libterm-readkey-perl amd64 2.38-1+b2 [27.8 kB]
-#14 4.711 Err:65 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-server all 1:10.5.29-0+deb11u1
-#14 4.711   404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/perl/perl-modules-5.32_5.32.1-4%2bdeb11u5_all.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/perl/libperl5.32_5.32.1-4%2bdeb11u5_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/perl/perl_5.32.1-4%2bdeb11u5_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-common_10.5.29-0%2bdeb11u1_all.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/g/galera-4/galera-4_26.4.20-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libb/libbpf/libbpf0_0.3-2%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libcap2/libcap2_2.44-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libcap2/libcap2-bin_2.44-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libd/libdbi-perl/libdbi-perl_1.643-3%2bdeb11u2_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Fetched 7115 kB in 1s (5726 kB/s)
-#14 4.717 Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libconfig-inifiles-perl/libconfig-inifiles-perl_3.000003-1%2bdeb11u1_all.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/libmariadb3_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-client-core-10.5_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-client-10.5_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-server-core-10.5_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/r/rsync/rsync_3.2.3-4%2bdeb11u4_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-server-10.5_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libh/libhtml-parser-perl/libhtml-parser-perl_3.75-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libf/libfcgi/libfcgi0ldbl_2.4.2-2%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libf/libfcgi/libfcgi-bin_2.4.2-2%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libcap2/libpam-cap_2.44-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-server_10.5.29-0%2bdeb11u1_all.deb  404  Not Found [IP: 146.75.38.132 80]
-#14 4.717 E: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
+#14 0.423 Get:1 http://deb.debian.org/debian bullseye InRelease [75.1 kB]
+#14 0.467 Get:2 http://deb.debian.org/debian-security bullseye-security InRelease [27.1 kB]
+#14 0.477 Get:3 http://deb.debian.org/debian bullseye-updates InRelease [44.0 kB]
+#14 0.571 Get:4 http://deb.debian.org/debian bullseye/main amd64 Packages [8066 kB]
+#14 0.785 Get:5 http://deb.debian.org/debian-security bullseye-security/main amd64 Packages [475 kB]
+#14 0.990 Get:6 http://deb.debian.org/debian bullseye-updates/main amd64 Packages [18.8 kB]
+#14 1.903 Fetched 8706 kB in 1s (5854 kB/s)
+#14 1.903 Reading package lists...
+#14 2.539 Reading package lists...
+#14 2.967 Building dependency tree...
+#14 3.127 Reading state information...
+#14 3.142 Calculating upgrade...
+#14 3.255 0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+#14 3.264 Reading package lists...
+#14 3.696 Building dependency tree...
+#14 3.802 Reading state information...
+#14 3.894 The following additional packages will be installed:
+#14 3.894   galera-4 gawk iproute2 libaio1 libatm1 libbpf0 libbsd0 libcap2 libcap2-bin
+#14 3.894   libcgi-fast-perl libcgi-pm-perl libclone-perl libconfig-inifiles-perl
+#14 3.894   libdbd-mariadb-perl libdbi-perl libedit2 libelf1 libencode-locale-perl
+#14 3.894   libfcgi-bin libfcgi-perl libfcgi0ldbl libgdbm-compat4 libgdbm6 libgpm2
+#14 3.894   libhtml-parser-perl libhtml-tagset-perl libhtml-template-perl
+#14 3.894   libhttp-date-perl libhttp-message-perl libio-html-perl
+#14 3.894   liblwp-mediatypes-perl libmariadb3 libmd0 libmnl0 libmpfr6 libncurses6
+#14 3.894   libncursesw6 libpam-cap libperl5.32 libpopt0 libprocps8 libreadline8
+#14 3.894   libsigsegv2 libsnappy1v5 libterm-readkey-perl libtimedate-perl liburi-perl
+#14 3.894   libwrap0 libxtables12 lsof mariadb-client-10.5 mariadb-client-core-10.5
+#14 3.894   mariadb-common mariadb-server-10.5 mariadb-server-core-10.5 mysql-common
+#14 3.894   netbase perl perl-modules-5.32 procps psmisc readline-common rsync socat
+#14 3.895 Suggested packages:
+#14 3.895   gawk-doc iproute2-doc libmldbm-perl libnet-daemon-perl libsql-statement-perl
+#14 3.895   gdbm-l10n gpm libdata-dump-perl libipc-sharedcache-perl sensible-utils
+#14 3.895   libwww-perl mailx mariadb-test netcat-openbsd perl-doc
+#14 3.895   libterm-readline-gnu-perl | libterm-readline-perl-perl make
+#14 3.895   libtap-harness-archive-perl readline-doc openssh-client openssh-server
+#14 3.895   python3
+#14 4.150 The following NEW packages will be installed:
+#14 4.150   galera-4 gawk iproute2 libaio1 libatm1 libbpf0 libbsd0 libcap2 libcap2-bin
+#14 4.151   libcgi-fast-perl libcgi-pm-perl libclone-perl libconfig-inifiles-perl
+#14 4.151   libdbd-mariadb-perl libdbi-perl libedit2 libelf1 libencode-locale-perl
+#14 4.151   libfcgi-bin libfcgi-perl libfcgi0ldbl libgdbm-compat4 libgdbm6 libgpm2
+#14 4.151   libhtml-parser-perl libhtml-tagset-perl libhtml-template-perl
+#14 4.151   libhttp-date-perl libhttp-message-perl libio-html-perl
+#14 4.151   liblwp-mediatypes-perl libmariadb3 libmd0 libmnl0 libmpfr6 libncurses6
+#14 4.151   libncursesw6 libpam-cap libperl5.32 libpopt0 libprocps8 libreadline8
+#14 4.151   libsigsegv2 libsnappy1v5 libterm-readkey-perl libtimedate-perl liburi-perl
+#14 4.151   libwrap0 libxtables12 lsof mariadb-client-10.5 mariadb-client-core-10.5
+#14 4.151   mariadb-common mariadb-server mariadb-server-10.5 mariadb-server-core-10.5
+#14 4.151   mysql-common netbase perl perl-modules-5.32 procps psmisc readline-common
+#14 4.151   rsync socat
+#14 4.190 0 upgraded, 65 newly installed, 0 to remove and 0 not upgraded.
+#14 4.190 Need to get 30.5 MB of archives.
+#14 4.190 After this operation, 221 MB of additional disk space will be used.
+#14 4.190 Err:1 http://deb.debian.org/debian-security bullseye-security/main amd64 perl-modules-5.32 all 5.32.1-4+deb11u5
+#14 4.190   404  Not Found [IP: 140.248.150.132 80]
+#14 4.193 Get:2 http://deb.debian.org/debian bullseye/main amd64 libgdbm6 amd64 1.19-2 [64.9 kB]
+#14 4.206 Get:3 http://deb.debian.org/debian bullseye/main amd64 libgdbm-compat4 amd64 1.19-2 [44.7 kB]
+#14 4.250 Err:4 http://deb.debian.org/debian-security bullseye-security/main amd64 libperl5.32 amd64 5.32.1-4+deb11u5
+#14 4.250   404  Not Found [IP: 140.248.150.132 80]
+#14 4.250 Err:5 http://deb.debian.org/debian-security bullseye-security/main amd64 perl amd64 5.32.1-4+deb11u5
+#14 4.250   404  Not Found [IP: 140.248.150.132 80]
+#14 4.252 Get:6 http://deb.debian.org/debian bullseye/main amd64 libmpfr6 amd64 4.1.0-3 [2012 kB]
+#14 4.299 Get:7 http://deb.debian.org/debian bullseye/main amd64 readline-common all 8.1-1 [73.7 kB]
+#14 4.300 Get:8 http://deb.debian.org/debian bullseye/main amd64 libreadline8 amd64 8.1-1 [169 kB]
+#14 4.347 Get:9 http://deb.debian.org/debian bullseye/main amd64 libsigsegv2 amd64 2.13-1 [34.8 kB]
+#14 4.393 Get:10 http://deb.debian.org/debian bullseye/main amd64 gawk amd64 1:5.1.0-1 [605 kB]
+#14 4.456 Get:11 http://deb.debian.org/debian bullseye/main amd64 mysql-common all 5.8+1.0.7 [7464 B]
+#14 4.456 Err:12 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-common all 1:10.5.29-0+deb11u1
+#14 4.456   404  Not Found [IP: 140.248.150.132 80]
+#14 4.456 Err:13 http://deb.debian.org/debian-security bullseye-security/main amd64 galera-4 amd64 26.4.20-0+deb11u1
+#14 4.456   404  Not Found [IP: 140.248.150.132 80]
+#14 4.456 Get:14 http://deb.debian.org/debian bullseye/main amd64 libelf1 amd64 0.183-1 [165 kB]
+#14 4.458 Err:15 http://deb.debian.org/debian-security bullseye-security/main amd64 libbpf0 amd64 1:0.3-2+deb11u1
+#14 4.458   404  Not Found [IP: 140.248.150.132 80]
+#14 4.458 Get:16 http://deb.debian.org/debian bullseye/main amd64 libmd0 amd64 1.0.3-3 [28.0 kB]
+#14 4.461 Get:17 http://deb.debian.org/debian bullseye/main amd64 libbsd0 amd64 0.11.3-1+deb11u1 [108 kB]
+#14 4.462 Err:18 http://deb.debian.org/debian-security bullseye-security/main amd64 libcap2 amd64 1:2.44-1+deb11u1
+#14 4.463   404  Not Found [IP: 140.248.150.132 80]
+#14 4.463 Get:19 http://deb.debian.org/debian bullseye/main amd64 libmnl0 amd64 1.0.4-3 [12.5 kB]
+#14 4.463 Get:20 http://deb.debian.org/debian bullseye/main amd64 libxtables12 amd64 1.8.7-1 [45.1 kB]
+#14 4.501 Err:21 http://deb.debian.org/debian-security bullseye-security/main amd64 libcap2-bin amd64 1:2.44-1+deb11u1
+#14 4.501   404  Not Found [IP: 140.248.150.132 80]
+#14 4.501 Get:22 http://deb.debian.org/debian bullseye/main amd64 iproute2 amd64 5.10.0-4 [930 kB]
+#14 4.552 Err:23 http://deb.debian.org/debian-security bullseye-security/main amd64 libdbi-perl amd64 1.643-3+deb11u2
+#14 4.552   404  Not Found [IP: 140.248.150.132 80]
+#14 4.552 Get:24 http://deb.debian.org/debian bullseye/main amd64 lsof amd64 4.93.2+dfsg-1.1 [319 kB]
+#14 4.598 Err:25 http://deb.debian.org/debian-security bullseye-security/main amd64 libconfig-inifiles-perl all 3.000003-1+deb11u1
+#14 4.598   404  Not Found [IP: 140.248.150.132 80]
+#14 4.598 Err:26 http://deb.debian.org/debian-security bullseye-security/main amd64 libmariadb3 amd64 1:10.5.29-0+deb11u1
+#14 4.598   404  Not Found [IP: 140.248.150.132 80]
+#14 4.598 Get:27 http://deb.debian.org/debian bullseye/main amd64 libedit2 amd64 3.1-20191231-2+b1 [96.7 kB]
+#14 4.601 Get:28 http://deb.debian.org/debian bullseye/main amd64 libncurses6 amd64 6.2+20201114-2+deb11u2 [102 kB]
+#14 4.603 Err:29 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-client-core-10.5 amd64 1:10.5.29-0+deb11u1
+#14 4.603   404  Not Found [IP: 140.248.150.132 80]
+#14 4.603 Err:30 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-client-10.5 amd64 1:10.5.29-0+deb11u1
+#14 4.603   404  Not Found [IP: 140.248.150.132 80]
+#14 4.603 Get:31 http://deb.debian.org/debian bullseye/main amd64 libaio1 amd64 0.3.112-9 [12.5 kB]
+#14 4.604 Get:32 http://deb.debian.org/debian bullseye/main amd64 libsnappy1v5 amd64 1.1.8-1 [17.9 kB]
+#14 4.642 Err:33 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-server-core-10.5 amd64 1:10.5.29-0+deb11u1
+#14 4.642   404  Not Found [IP: 140.248.150.132 80]
+#14 4.643 Get:34 http://deb.debian.org/debian bullseye/main amd64 libncursesw6 amd64 6.2+20201114-2+deb11u2 [132 kB]
+#14 4.645 Get:35 http://deb.debian.org/debian bullseye/main amd64 libprocps8 amd64 2:3.3.17-5 [63.9 kB]
+#14 4.646 Get:36 http://deb.debian.org/debian bullseye/main amd64 procps amd64 2:3.3.17-5 [502 kB]
+#14 4.650 Get:37 http://deb.debian.org/debian bullseye/main amd64 psmisc amd64 23.4-2 [198 kB]
+#14 4.693 Get:38 http://deb.debian.org/debian bullseye/main amd64 libpopt0 amd64 1.18-2 [49.6 kB]
+#14 4.736 Err:39 http://deb.debian.org/debian-security bullseye-security/main amd64 rsync amd64 3.2.3-4+deb11u4
+#14 4.736   404  Not Found [IP: 140.248.150.132 80]
+#14 4.740 Get:40 http://deb.debian.org/debian bullseye/main amd64 libwrap0 amd64 7.6.q-31 [59.0 kB]
+#14 4.745 Get:41 http://deb.debian.org/debian bullseye/main amd64 socat amd64 1.7.4.1-3 [370 kB]
+#14 4.824 Err:42 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-server-10.5 amd64 1:10.5.29-0+deb11u1
+#14 4.824   404  Not Found [IP: 140.248.150.132 80]
+#14 4.825 Get:43 http://deb.debian.org/debian bullseye/main amd64 netbase all 6.3 [19.9 kB]
+#14 4.854 Get:44 http://deb.debian.org/debian bullseye/main amd64 libatm1 amd64 1:2.5.1-4 [71.3 kB]
+#14 4.855 Get:45 http://deb.debian.org/debian bullseye/main amd64 libhtml-tagset-perl all 3.20-4 [13.0 kB]
+#14 4.855 Get:46 http://deb.debian.org/debian bullseye/main amd64 liburi-perl all 5.08-1 [90.6 kB]
+#14 4.899 Err:47 http://deb.debian.org/debian-security bullseye-security/main amd64 libhtml-parser-perl amd64 3.75-1+deb11u1
+#14 4.899   404  Not Found [IP: 140.248.150.132 80]
+#14 4.901 Get:48 http://deb.debian.org/debian bullseye/main amd64 libcgi-pm-perl all 4.51-1 [224 kB]
+#14 4.934 Err:49 http://deb.debian.org/debian-security bullseye-security/main amd64 libfcgi0ldbl amd64 2.4.2-2+deb11u1
+#14 4.934   404  Not Found [IP: 140.248.150.132 80]
+#14 4.936 Get:50 http://deb.debian.org/debian bullseye/main amd64 libfcgi-perl amd64 0.79+ds-2 [27.6 kB]
+#14 4.949 Get:51 http://deb.debian.org/debian bullseye/main amd64 libcgi-fast-perl all 1:2.15-1 [12.1 kB]
+#14 4.950 Get:52 http://deb.debian.org/debian bullseye/main amd64 libclone-perl amd64 0.45-1+b1 [15.4 kB]
+#14 4.950 Get:53 http://deb.debian.org/debian bullseye/main amd64 libdbd-mariadb-perl amd64 1.21-3 [110 kB]
+#14 4.994 Get:54 http://deb.debian.org/debian bullseye/main amd64 libencode-locale-perl all 1.05-1.1 [13.2 kB]
+#14 5.042 Err:55 http://deb.debian.org/debian-security bullseye-security/main amd64 libfcgi-bin amd64 2.4.2-2+deb11u1
+#14 5.042   404  Not Found [IP: 140.248.150.132 80]
+#14 5.042 Get:56 http://deb.debian.org/debian bullseye/main amd64 libgpm2 amd64 1.20.7-8 [35.6 kB]
+#14 5.043 Get:57 http://deb.debian.org/debian bullseye/main amd64 libhtml-template-perl all 2.97-1.1 [66.2 kB]
+#14 5.044 Get:58 http://deb.debian.org/debian bullseye/main amd64 libtimedate-perl all 2.3300-2 [39.3 kB]
+#14 5.044 Get:59 http://deb.debian.org/debian bullseye/main amd64 libhttp-date-perl all 6.05-1 [10.4 kB]
+#14 5.045 Get:60 http://deb.debian.org/debian bullseye/main amd64 libio-html-perl all 1.004-2 [16.1 kB]
+#14 5.046 Get:61 http://deb.debian.org/debian bullseye/main amd64 liblwp-mediatypes-perl all 6.04-1 [19.9 kB]
+#14 5.046 Get:62 http://deb.debian.org/debian bullseye/main amd64 libhttp-message-perl all 6.28-1 [79.6 kB]
+#14 5.047 Err:63 http://deb.debian.org/debian-security bullseye-security/main amd64 libpam-cap amd64 1:2.44-1+deb11u1
+#14 5.047   404  Not Found [IP: 140.248.150.132 80]
+#14 5.050 Get:64 http://deb.debian.org/debian bullseye/main amd64 libterm-readkey-perl amd64 2.38-1+b2 [27.8 kB]
+#14 5.164 Err:65 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-server all 1:10.5.29-0+deb11u1
+#14 5.164   404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 Fetched 7115 kB in 1s (7082 kB/s)
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/perl/perl-modules-5.32_5.32.1-4%2bdeb11u5_all.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/perl/libperl5.32_5.32.1-4%2bdeb11u5_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/perl/perl_5.32.1-4%2bdeb11u5_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-common_10.5.29-0%2bdeb11u1_all.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/g/galera-4/galera-4_26.4.20-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libb/libbpf/libbpf0_0.3-2%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libcap2/libcap2_2.44-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libcap2/libcap2-bin_2.44-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libd/libdbi-perl/libdbi-perl_1.643-3%2bdeb11u2_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libconfig-inifiles-perl/libconfig-inifiles-perl_3.000003-1%2bdeb11u1_all.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/libmariadb3_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-client-core-10.5_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-client-10.5_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-server-core-10.5_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/r/rsync/rsync_3.2.3-4%2bdeb11u4_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-server-10.5_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libh/libhtml-parser-perl/libhtml-parser-perl_3.75-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libf/libfcgi/libfcgi0ldbl_2.4.2-2%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libf/libfcgi/libfcgi-bin_2.4.2-2%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libcap2/libpam-cap_2.44-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-server_10.5.29-0%2bdeb11u1_all.deb  404  Not Found [IP: 140.248.150.132 80]
+#14 5.174 E: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
 #14 ...
 
-#15 [wordpress 2/8] RUN apt-get update && apt-get install -y     php7.4     php7.4-mysql     php7.4-curl     php7.4-fpm     php7.4-xml     php7.4-mbstring     mariadb-client     curl     unzip     wget     && apt-get clean     && rm -rf /var/lib/apt/lists/*
-#15 0.268 Get:1 http://deb.debian.org/debian bullseye InRelease [75.1 kB]
-#15 0.282 Get:2 http://deb.debian.org/debian-security bullseye-security InRelease [27.1 kB]
-#15 0.291 Get:3 http://deb.debian.org/debian bullseye-updates InRelease [44.0 kB]
-#15 0.374 Get:4 http://deb.debian.org/debian bullseye/main amd64 Packages [8066 kB]
-#15 0.562 Get:5 http://deb.debian.org/debian-security bullseye-security/main amd64 Packages [475 kB]
-#15 0.634 Get:6 http://deb.debian.org/debian bullseye-updates/main amd64 Packages [18.8 kB]
-#15 1.502 Fetched 8706 kB in 1s (6976 kB/s)
-#15 1.502 Reading package lists...
-#15 2.008 Reading package lists...
-#15 2.530 Building dependency tree...
-#15 2.702 Reading state information...
-#15 2.829 The following additional packages will be installed:
-#15 2.829   bzip2 ca-certificates file libapparmor1 libargon2-1 libbrotli1 libbsd0
-#15 2.829   libconfig-inifiles-perl libcurl4 libdbd-mariadb-perl libdbi-perl libedit2
-#15 2.829   libgdbm-compat4 libgdbm6 libgpm2 libicu67 libldap-2.4-2 libldap-common
-#15 2.829   libmagic-mgc libmagic1 libmariadb3 libmd0 libncurses6 libncursesw6
-#15 2.829   libnghttp2-14 libonig5 libperl5.32 libprocps8 libpsl5 librtmp1 libsasl2-2
-#15 2.829   libsasl2-modules libsasl2-modules-db libsodium23 libssh2-1
-#15 2.829   libterm-readkey-perl libxml2 libxslt1.1 mailcap mariadb-client-10.5
-#15 2.829   mariadb-client-core-10.5 mariadb-common media-types mime-support
-#15 2.829   mysql-common netbase openssl perl perl-modules-5.32 php-common php7.4-cli
-#15 2.829   php7.4-common php7.4-json php7.4-opcache php7.4-readline procps psmisc
-#15 2.830   publicsuffix sensible-utils ucf xz-utils
-#15 2.830 Suggested packages:
-#15 2.831   bzip2-doc libclone-perl libmldbm-perl libnet-daemon-perl
-#15 2.831   libsql-statement-perl gdbm-l10n gpm libsasl2-modules-gssapi-mit
-#15 2.831   | libsasl2-modules-gssapi-heimdal libsasl2-modules-ldap libsasl2-modules-otp
-#15 2.831   libsasl2-modules-sql perl-doc libterm-readline-gnu-perl
-#15 2.831   | libterm-readline-perl-perl make libtap-harness-archive-perl php-pear zip
-#15 3.009 The following NEW packages will be installed:
-#15 3.009   bzip2 ca-certificates curl file libapparmor1 libargon2-1 libbrotli1 libbsd0
-#15 3.009   libconfig-inifiles-perl libcurl4 libdbd-mariadb-perl libdbi-perl libedit2
-#15 3.009   libgdbm-compat4 libgdbm6 libgpm2 libicu67 libldap-2.4-2 libldap-common
-#15 3.009   libmagic-mgc libmagic1 libmariadb3 libmd0 libncurses6 libncursesw6
-#15 3.010   libnghttp2-14 libonig5 libperl5.32 libprocps8 libpsl5 librtmp1 libsasl2-2
-#15 3.010   libsasl2-modules libsasl2-modules-db libsodium23 libssh2-1
-#15 3.010   libterm-readkey-perl libxml2 libxslt1.1 mailcap mariadb-client
-#15 3.010   mariadb-client-10.5 mariadb-client-core-10.5 mariadb-common media-types
-#15 3.010   mime-support mysql-common netbase openssl perl perl-modules-5.32 php-common
-#15 3.010   php7.4 php7.4-cli php7.4-common php7.4-curl php7.4-fpm php7.4-json
-#15 3.010   php7.4-mbstring php7.4-mysql php7.4-opcache php7.4-readline php7.4-xml
-#15 3.010   procps psmisc publicsuffix sensible-utils ucf unzip wget xz-utils
-#15 3.068 0 upgraded, 71 newly installed, 0 to remove and 0 not upgraded.
-#15 3.068 Need to get 32.1 MB of archives.
-#15 3.068 After this operation, 168 MB of additional disk space will be used.
-#15 3.068 Err:1 http://deb.debian.org/debian-security bullseye-security/main amd64 perl-modules-5.32 all 5.32.1-4+deb11u5
-#15 3.068   404  Not Found [IP: 146.75.38.132 80]
-#15 3.077 Get:2 http://deb.debian.org/debian bullseye/main amd64 libgdbm6 amd64 1.19-2 [64.9 kB]
-#15 3.082 Get:3 http://deb.debian.org/debian bullseye/main amd64 libgdbm-compat4 amd64 1.19-2 [44.7 kB]
-#15 3.084 Err:4 http://deb.debian.org/debian-security bullseye-security/main amd64 libperl5.32 amd64 5.32.1-4+deb11u5
-#15 3.084   404  Not Found [IP: 146.75.38.132 80]
-#15 3.084 Err:5 http://deb.debian.org/debian-security bullseye-security/main amd64 perl amd64 5.32.1-4+deb11u5
-#15 3.084   404  Not Found [IP: 146.75.38.132 80]
-#15 3.084 Get:6 http://deb.debian.org/debian bullseye/main amd64 netbase all 6.3 [19.9 kB]
-#15 3.087 Get:7 http://deb.debian.org/debian bullseye/main amd64 libncurses6 amd64 6.2+20201114-2+deb11u2 [102 kB]
-#15 3.095 Get:8 http://deb.debian.org/debian bullseye/main amd64 libncursesw6 amd64 6.2+20201114-2+deb11u2 [132 kB]
-#15 3.096 Get:9 http://deb.debian.org/debian bullseye/main amd64 libprocps8 amd64 2:3.3.17-5 [63.9 kB]
-#15 3.098 Get:10 http://deb.debian.org/debian bullseye/main amd64 procps amd64 2:3.3.17-5 [502 kB]
-#15 3.113 Get:11 http://deb.debian.org/debian bullseye/main amd64 sensible-utils all 0.0.14 [14.8 kB]
-#15 3.114 Get:12 http://deb.debian.org/debian bullseye/main amd64 bzip2 amd64 1.0.8-4 [49.3 kB]
-#15 3.114 Err:13 http://deb.debian.org/debian-security bullseye-security/main amd64 openssl amd64 1.1.1w-0+deb11u8
-#15 3.114   404  Not Found [IP: 146.75.38.132 80]
-#15 3.114 Err:14 http://deb.debian.org/debian-security bullseye-security/main amd64 ca-certificates all 20250419~deb12u1~deb11u1
-#15 3.114   404  Not Found [IP: 146.75.38.132 80]
-#15 3.114 Get:15 http://deb.debian.org/debian bullseye/main amd64 libmagic-mgc amd64 1:5.39-3+deb11u1 [273 kB]
-#15 3.121 Get:16 http://deb.debian.org/debian bullseye/main amd64 libmagic1 amd64 1:5.39-3+deb11u1 [128 kB]
-#15 3.122 Get:17 http://deb.debian.org/debian bullseye/main amd64 file amd64 1:5.39-3+deb11u1 [69.2 kB]
-#15 3.124 Get:18 http://deb.debian.org/debian bullseye/main amd64 media-types all 4.0.0 [30.3 kB]
-#15 3.126 Get:19 http://deb.debian.org/debian bullseye/main amd64 mailcap all 3.69 [31.7 kB]
-#15 3.128 Get:20 http://deb.debian.org/debian bullseye/main amd64 mime-support all 3.66 [10.9 kB]
-#15 3.132 Err:21 http://deb.debian.org/debian-security bullseye-security/main amd64 ucf all 3.0043+deb11u2
-#15 3.132   404  Not Found [IP: 146.75.38.132 80]
-#15 3.132 Get:22 http://deb.debian.org/debian bullseye/main amd64 libpsl5 amd64 0.21.0-1.2 [57.3 kB]
-#15 3.135 Err:23 http://deb.debian.org/debian-security bullseye-security/main amd64 wget amd64 1.21-1+deb11u2
-#15 3.135   404  Not Found [IP: 146.75.38.132 80]
-#15 3.138 Err:24 http://deb.debian.org/debian-security bullseye-security/main amd64 xz-utils amd64 5.2.5-2.1~deb11u2
-#15 3.138   404  Not Found [IP: 146.75.38.132 80]
-#15 3.139 Get:25 http://deb.debian.org/debian bullseye/main amd64 libbrotli1 amd64 1.0.9-2+b2 [279 kB]
-#15 3.143 Get:26 http://deb.debian.org/debian bullseye/main amd64 libsasl2-modules-db amd64 2.1.27+dfsg-2.1+deb11u1 [69.1 kB]
-#15 3.144 Get:27 http://deb.debian.org/debian bullseye/main amd64 libsasl2-2 amd64 2.1.27+dfsg-2.1+deb11u1 [106 kB]
-#15 3.145 Get:28 http://deb.debian.org/debian bullseye/main amd64 libldap-2.4-2 amd64 2.4.57+dfsg-3+deb11u1 [232 kB]
-#15 3.161 Err:29 http://deb.debian.org/debian-security bullseye-security/main amd64 libnghttp2-14 amd64 1.43.0-1+deb11u3
-#15 3.161   404  Not Found [IP: 146.75.38.132 80]
-#15 3.163 Get:30 http://deb.debian.org/debian bullseye/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b2 [60.8 kB]
-#15 3.164 Get:31 http://deb.debian.org/debian bullseye/main amd64 libssh2-1 amd64 1.9.0-2+deb11u1 [156 kB]
-#15 3.166 Err:32 http://deb.debian.org/debian-security bullseye-security/main amd64 libcurl4 amd64 7.74.0-1.3+deb11u16
-#15 3.166   404  Not Found [IP: 146.75.38.132 80]
-#15 3.168 Err:33 http://deb.debian.org/debian-security bullseye-security/main amd64 curl amd64 7.74.0-1.3+deb11u16
-#15 3.168   404  Not Found [IP: 146.75.38.132 80]
-#15 3.169 Get:34 http://deb.debian.org/debian bullseye/main amd64 libapparmor1 amd64 2.13.6-10 [99.3 kB]
-#15 3.170 Get:35 http://deb.debian.org/debian bullseye/main amd64 libargon2-1 amd64 0~20171227-0.2 [19.6 kB]
-#15 3.171 Get:36 http://deb.debian.org/debian bullseye/main amd64 libmd0 amd64 1.0.3-3 [28.0 kB]
-#15 3.173 Get:37 http://deb.debian.org/debian bullseye/main amd64 libbsd0 amd64 0.11.3-1+deb11u1 [108 kB]
-#15 3.325 Err:38 http://deb.debian.org/debian-security bullseye-security/main amd64 libconfig-inifiles-perl all 3.000003-1+deb11u1
-#15 3.325   404  Not Found [IP: 146.75.38.132 80]
-#15 3.413 Err:39 http://deb.debian.org/debian-security bullseye-security/main amd64 libdbi-perl amd64 1.643-3+deb11u2
-#15 3.413   404  Not Found [IP: 146.75.38.132 80]
-#15 3.414 Get:40 http://deb.debian.org/debian bullseye/main amd64 mysql-common all 5.8+1.0.7 [7464 B]
-#15 3.416 Err:41 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-common all 1:10.5.29-0+deb11u1
-#15 3.416   404  Not Found [IP: 146.75.38.132 80]
-#15 3.500 Err:42 http://deb.debian.org/debian-security bullseye-security/main amd64 libmariadb3 amd64 1:10.5.29-0+deb11u1
-#15 3.500   404  Not Found [IP: 146.75.38.132 80]
-#15 3.501 Get:43 http://deb.debian.org/debian bullseye/main amd64 libdbd-mariadb-perl amd64 1.21-3 [110 kB]
-#15 3.502 Get:44 http://deb.debian.org/debian bullseye/main amd64 libedit2 amd64 3.1-20191231-2+b1 [96.7 kB]
-#15 3.503 Get:45 http://deb.debian.org/debian bullseye/main amd64 libgpm2 amd64 1.20.7-8 [35.6 kB]
-#15 3.504 Err:46 http://deb.debian.org/debian-security bullseye-security/main amd64 libicu67 amd64 67.1-7+deb11u1
-#15 3.504   404  Not Found [IP: 146.75.38.132 80]
-#15 3.504 Get:47 http://deb.debian.org/debian bullseye/main amd64 libldap-common all 2.4.57+dfsg-3+deb11u1 [95.8 kB]
-#15 3.509 Get:48 http://deb.debian.org/debian bullseye/main amd64 libonig5 amd64 6.9.6-1.1 [185 kB]
-#15 3.511 Get:49 http://deb.debian.org/debian bullseye/main amd64 libsasl2-modules amd64 2.1.27+dfsg-2.1+deb11u1 [104 kB]
-#15 3.596 Err:50 http://deb.debian.org/debian-security bullseye-security/main amd64 libsodium23 amd64 1.0.18-1+deb11u1
-#15 3.596   404  Not Found [IP: 146.75.38.132 80]
-#15 3.597 Get:51 http://deb.debian.org/debian bullseye/main amd64 libterm-readkey-perl amd64 2.38-1+b2 [27.8 kB]
-#15 3.599 Err:52 http://deb.debian.org/debian-security bullseye-security/main amd64 libxml2 amd64 2.9.10+dfsg-6.7+deb11u10
-#15 3.599   404  Not Found [IP: 146.75.38.132 80]
-#15 3.601 Err:53 http://deb.debian.org/debian-security bullseye-security/main amd64 libxslt1.1 amd64 1.1.34-4+deb11u3
-#15 3.601   404  Not Found [IP: 146.75.38.132 80]
-#15 3.749 Err:54 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-client-core-10.5 amd64 1:10.5.29-0+deb11u1
-#15 3.749   404  Not Found [IP: 146.75.38.132 80]
-#15 3.862 Err:55 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-client-10.5 amd64 1:10.5.29-0+deb11u1
-#15 3.862   404  Not Found [IP: 146.75.38.132 80]
-#15 3.947 Err:56 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-client all 1:10.5.29-0+deb11u1
-#15 3.947   404  Not Found [IP: 146.75.38.132 80]
-#15 3.950 Get:57 http://deb.debian.org/debian bullseye/main amd64 psmisc amd64 23.4-2 [198 kB]
-#15 3.955 Get:58 http://deb.debian.org/debian bullseye/main amd64 php-common all 2:76 [15.6 kB]
-#15 4.114 Err:59 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-common amd64 7.4.33-1+deb11u12
-#15 4.114   404  Not Found [IP: 146.75.38.132 80]
-#15 4.256 Err:60 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-json amd64 7.4.33-1+deb11u12
-#15 4.256   404  Not Found [IP: 146.75.38.132 80]
-#15 4.375 Err:61 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-opcache amd64 7.4.33-1+deb11u12
-#15 4.375   404  Not Found [IP: 146.75.38.132 80]
-#15 4.504 Err:62 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-readline amd64 7.4.33-1+deb11u12
-#15 4.504   404  Not Found [IP: 146.75.38.132 80]
-#15 4.700 Err:63 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-cli amd64 7.4.33-1+deb11u12
-#15 4.700   404  Not Found [IP: 146.75.38.132 80]
-#15 4.806 Err:64 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-fpm amd64 7.4.33-1+deb11u12
-#15 4.806   404  Not Found [IP: 146.75.38.132 80]
-#15 4.889 Err:65 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4 all 7.4.33-1+deb11u12
-#15 4.889   404  Not Found [IP: 146.75.38.132 80]
-#15 5.140 Err:66 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-curl amd64 7.4.33-1+deb11u12
-#15 5.140   404  Not Found [IP: 146.75.38.132 80]
-#15 5.293 Err:67 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-mbstring amd64 7.4.33-1+deb11u12
-#15 5.293   404  Not Found [IP: 146.75.38.132 80]
-#15 5.409 Err:68 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-mysql amd64 7.4.33-1+deb11u12
-#15 5.409   404  Not Found [IP: 146.75.38.132 80]
-#15 5.516 Err:69 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-xml amd64 7.4.33-1+deb11u12
-#15 5.516   404  Not Found [IP: 146.75.38.132 80]
-#15 5.516 Get:70 http://deb.debian.org/debian bullseye/main amd64 publicsuffix all 20220811.1734-0+deb11u1 [127 kB]
-#15 5.555 Err:71 http://deb.debian.org/debian-security bullseye-security/main amd64 unzip amd64 6.0-26+deb11u2
-#15 5.555   404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 Fetched 3755 kB in 3s (1479 kB/s)
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/perl/perl-modules-5.32_5.32.1-4%2bdeb11u5_all.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/perl/libperl5.32_5.32.1-4%2bdeb11u5_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/perl/perl_5.32.1-4%2bdeb11u5_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/o/openssl/openssl_1.1.1w-0%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/c/ca-certificates/ca-certificates_20250419%7edeb12u1%7edeb11u1_all.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/u/ucf/ucf_3.0043%2bdeb11u2_all.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/w/wget/wget_1.21-1%2bdeb11u2_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/x/xz-utils/xz-utils_5.2.5-2.1%7edeb11u2_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nghttp2/libnghttp2-14_1.43.0-1%2bdeb11u3_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/c/curl/libcurl4_7.74.0-1.3%2bdeb11u16_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/c/curl/curl_7.74.0-1.3%2bdeb11u16_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libconfig-inifiles-perl/libconfig-inifiles-perl_3.000003-1%2bdeb11u1_all.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libd/libdbi-perl/libdbi-perl_1.643-3%2bdeb11u2_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-common_10.5.29-0%2bdeb11u1_all.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/libmariadb3_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/i/icu/libicu67_67.1-7%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libs/libsodium/libsodium23_1.0.18-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libx/libxml2/libxml2_2.9.10%2bdfsg-6.7%2bdeb11u10_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libx/libxslt/libxslt1.1_1.1.34-4%2bdeb11u3_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-client-core-10.5_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-client-10.5_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-client_10.5.29-0%2bdeb11u1_all.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-common_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-json_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-opcache_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-readline_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-cli_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-fpm_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4_7.4.33-1%2bdeb11u12_all.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-curl_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-mbstring_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-mysql_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-xml_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/u/unzip/unzip_6.0-26%2bdeb11u2_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-#15 5.561 E: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
-#15 ERROR: process "/bin/sh -c apt-get update && apt-get install -y     php7.4     php7.4-mysql     php7.4-curl     php7.4-fpm     php7.4-xml     php7.4-mbstring     mariadb-client     curl     unzip     wget     && apt-get clean     && rm -rf /var/lib/apt/lists/*" did not complete successfully: exit code: 100
+#15 [nginx 2/6] RUN apt-get update && apt-get install -y     nginx     openssl     && apt-get clean && rm -rf /var/lib/apt/lists/*
+#15 0.395 Get:1 http://deb.debian.org/debian bullseye InRelease [75.1 kB]
+#15 0.406 Get:2 http://deb.debian.org/debian-security bullseye-security InRelease [27.1 kB]
+#15 0.408 Get:3 http://deb.debian.org/debian bullseye-updates InRelease [44.0 kB]
+#15 0.521 Get:4 http://deb.debian.org/debian bullseye/main amd64 Packages [8066 kB]
+#15 0.692 Get:5 http://deb.debian.org/debian-security bullseye-security/main amd64 Packages [475 kB]
+#15 0.904 Get:6 http://deb.debian.org/debian bullseye-updates/main amd64 Packages [18.8 kB]
+#15 1.731 Fetched 8706 kB in 1s (6455 kB/s)
+#15 1.731 Reading package lists...
+#15 2.199 Reading package lists...
+#15 2.647 Building dependency tree...
+#15 2.789 Reading state information...
+#15 2.916 The following additional packages will be installed:
+#15 2.916   fontconfig-config fonts-dejavu-core geoip-database iproute2 libatm1 libbpf0
+#15 2.916   libbrotli1 libbsd0 libcap2 libcap2-bin libdeflate0 libelf1 libexpat1
+#15 2.916   libfontconfig1 libfreetype6 libgd3 libgeoip1 libicu67 libjbig0
+#15 2.917   libjpeg62-turbo libmd0 libmnl0 libnginx-mod-http-geoip
+#15 2.917   libnginx-mod-http-image-filter libnginx-mod-http-xslt-filter
+#15 2.917   libnginx-mod-mail libnginx-mod-stream libnginx-mod-stream-geoip libpam-cap
+#15 2.917   libpng16-16 libtiff5 libwebp6 libx11-6 libx11-data libxau6 libxcb1 libxdmcp6
+#15 2.918   libxml2 libxpm4 libxslt1.1 libxtables12 nginx-common nginx-core
+#15 2.918   sensible-utils ucf
+#15 2.918 Suggested packages:
+#15 2.919   iproute2-doc libgd-tools geoip-bin fcgiwrap nginx-doc ssl-cert
+#15 2.919   ca-certificates
+#15 3.086 The following NEW packages will be installed:
+#15 3.086   fontconfig-config fonts-dejavu-core geoip-database iproute2 libatm1 libbpf0
+#15 3.086   libbrotli1 libbsd0 libcap2 libcap2-bin libdeflate0 libelf1 libexpat1
+#15 3.086   libfontconfig1 libfreetype6 libgd3 libgeoip1 libicu67 libjbig0
+#15 3.086   libjpeg62-turbo libmd0 libmnl0 libnginx-mod-http-geoip
+#15 3.086   libnginx-mod-http-image-filter libnginx-mod-http-xslt-filter
+#15 3.086   libnginx-mod-mail libnginx-mod-stream libnginx-mod-stream-geoip libpam-cap
+#15 3.086   libpng16-16 libtiff5 libwebp6 libx11-6 libx11-data libxau6 libxcb1 libxdmcp6
+#15 3.086   libxml2 libxpm4 libxslt1.1 libxtables12 nginx nginx-common nginx-core
+#15 3.087   openssl sensible-utils ucf
+#15 3.121 0 upgraded, 47 newly installed, 0 to remove and 0 not upgraded.
+#15 3.121 Need to get 21.6 MB of archives.
+#15 3.121 After this operation, 69.5 MB of additional disk space will be used.
+#15 3.121 Get:1 http://deb.debian.org/debian bullseye/main amd64 libelf1 amd64 0.183-1 [165 kB]
+#15 3.131 Err:2 http://deb.debian.org/debian-security bullseye-security/main amd64 libbpf0 amd64 1:0.3-2+deb11u1
+#15 3.131   404  Not Found [IP: 146.75.30.132 80]
+#15 3.133 Get:3 http://deb.debian.org/debian bullseye/main amd64 libmd0 amd64 1.0.3-3 [28.0 kB]
+#15 3.133 Get:4 http://deb.debian.org/debian bullseye/main amd64 libbsd0 amd64 0.11.3-1+deb11u1 [108 kB]
+#15 3.134 Err:5 http://deb.debian.org/debian-security bullseye-security/main amd64 libcap2 amd64 1:2.44-1+deb11u1
+#15 3.134   404  Not Found [IP: 146.75.30.132 80]
+#15 3.135 Get:6 http://deb.debian.org/debian bullseye/main amd64 libmnl0 amd64 1.0.4-3 [12.5 kB]
+#15 3.135 Get:7 http://deb.debian.org/debian bullseye/main amd64 libxtables12 amd64 1.8.7-1 [45.1 kB]
+#15 3.137 Err:8 http://deb.debian.org/debian-security bullseye-security/main amd64 libcap2-bin amd64 1:2.44-1+deb11u1
+#15 3.137   404  Not Found [IP: 146.75.30.132 80]
+#15 3.141 Get:9 http://deb.debian.org/debian bullseye/main amd64 iproute2 amd64 5.10.0-4 [930 kB]
+#15 3.150 Get:10 http://deb.debian.org/debian bullseye/main amd64 sensible-utils all 0.0.14 [14.8 kB]
+#15 3.153 Err:11 http://deb.debian.org/debian-security bullseye-security/main amd64 ucf all 3.0043+deb11u2
+#15 3.153   404  Not Found [IP: 146.75.30.132 80]
+#15 3.153 Get:12 http://deb.debian.org/debian bullseye/main amd64 fonts-dejavu-core all 2.37-2 [1069 kB]
+#15 3.164 Get:13 http://deb.debian.org/debian bullseye/main amd64 fontconfig-config all 2.13.1-4.2 [281 kB]
+#15 3.167 Get:14 http://deb.debian.org/debian bullseye/main amd64 geoip-database all 20191224-3 [3032 kB]
+#15 3.192 Get:15 http://deb.debian.org/debian bullseye/main amd64 libatm1 amd64 1:2.5.1-4 [71.3 kB]
+#15 3.192 Get:16 http://deb.debian.org/debian bullseye/main amd64 libbrotli1 amd64 1.0.9-2+b2 [279 kB]
+#15 3.193 Get:17 http://deb.debian.org/debian bullseye/main amd64 libdeflate0 amd64 1.7-1 [53.1 kB]
+#15 3.194 Err:18 http://deb.debian.org/debian-security bullseye-security/main amd64 libexpat1 amd64 2.2.10-2+deb11u7
+#15 3.194   404  Not Found [IP: 146.75.30.132 80]
+#15 3.195 Err:19 http://deb.debian.org/debian-security bullseye-security/main amd64 libpng16-16 amd64 1.6.37-3+deb11u4
+#15 3.195   404  Not Found [IP: 146.75.30.132 80]
+#15 3.195 Err:20 http://deb.debian.org/debian-security bullseye-security/main amd64 libfreetype6 amd64 2.10.4+dfsg-1+deb11u2
+#15 3.195   404  Not Found [IP: 146.75.30.132 80]
+#15 3.195 Get:21 http://deb.debian.org/debian bullseye/main amd64 libfontconfig1 amd64 2.13.1-4.2 [347 kB]
+#15 3.200 Get:22 http://deb.debian.org/debian bullseye/main amd64 libjpeg62-turbo amd64 1:2.0.6-4 [151 kB]
+#15 3.201 Get:23 http://deb.debian.org/debian bullseye/main amd64 libjbig0 amd64 2.1-3.1+b2 [31.0 kB]
+#15 3.202 Get:24 http://deb.debian.org/debian bullseye/main amd64 libwebp6 amd64 0.6.1-2.1+deb11u2 [259 kB]
+#15 3.206 Err:25 http://deb.debian.org/debian-security bullseye-security/main amd64 libtiff5 amd64 4.2.0-1+deb11u8
+#15 3.206   404  Not Found [IP: 146.75.30.132 80]
+#15 3.206 Get:26 http://deb.debian.org/debian bullseye/main amd64 libxau6 amd64 1:1.0.9-1 [19.7 kB]
+#15 3.206 Get:27 http://deb.debian.org/debian bullseye/main amd64 libxdmcp6 amd64 1:1.1.2-3 [26.3 kB]
+#15 3.206 Get:28 http://deb.debian.org/debian bullseye/main amd64 libxcb1 amd64 1.14-3 [140 kB]
+#15 3.207 Get:29 http://deb.debian.org/debian bullseye/main amd64 libx11-data all 2:1.7.2-1+deb11u2 [311 kB]
+#15 3.210 Get:30 http://deb.debian.org/debian bullseye/main amd64 libx11-6 amd64 2:1.7.2-1+deb11u2 [772 kB]
+#15 3.215 Get:31 http://deb.debian.org/debian bullseye/main amd64 libxpm4 amd64 1:3.5.12-1.1+deb11u1 [50.0 kB]
+#15 3.216 Err:32 http://deb.debian.org/debian-security bullseye-security/main amd64 libgd3 amd64 2.3.0-2+deb11u2
+#15 3.216   404  Not Found [IP: 146.75.30.132 80]
+#15 3.216 Get:33 http://deb.debian.org/debian bullseye/main amd64 libgeoip1 amd64 1.6.12-7 [92.5 kB]
+#15 3.217 Err:34 http://deb.debian.org/debian-security bullseye-security/main amd64 libicu67 amd64 67.1-7+deb11u1
+#15 3.217   404  Not Found [IP: 146.75.30.132 80]
+#15 3.293 Err:35 http://deb.debian.org/debian-security bullseye-security/main amd64 nginx-common all 1.18.0-6.1+deb11u8
+#15 3.293   404  Not Found [IP: 146.75.30.132 80]
+#15 3.393 Err:36 http://deb.debian.org/debian-security bullseye-security/main amd64 libnginx-mod-http-geoip amd64 1.18.0-6.1+deb11u8
+#15 3.393   404  Not Found [IP: 146.75.30.132 80]
+#15 3.483 Err:37 http://deb.debian.org/debian-security bullseye-security/main amd64 libnginx-mod-http-image-filter amd64 1.18.0-6.1+deb11u8
+#15 3.483   404  Not Found [IP: 146.75.30.132 80]
+#15 3.483 Err:38 http://deb.debian.org/debian-security bullseye-security/main amd64 libxml2 amd64 2.9.10+dfsg-6.7+deb11u10
+#15 3.484   404  Not Found [IP: 146.75.30.132 80]
+#15 3.572 Err:39 http://deb.debian.org/debian-security bullseye-security/main amd64 libxslt1.1 amd64 1.1.34-4+deb11u3
+#15 3.572   404  Not Found [IP: 146.75.30.132 80]
+#15 3.664 Err:40 http://deb.debian.org/debian-security bullseye-security/main amd64 libnginx-mod-http-xslt-filter amd64 1.18.0-6.1+deb11u8
+#15 3.664   404  Not Found [IP: 146.75.30.132 80]
+#15 3.753 Err:41 http://deb.debian.org/debian-security bullseye-security/main amd64 libnginx-mod-mail amd64 1.18.0-6.1+deb11u8
+#15 3.753   404  Not Found [IP: 146.75.30.132 80]
+#15 3.846 Err:42 http://deb.debian.org/debian-security bullseye-security/main amd64 libnginx-mod-stream amd64 1.18.0-6.1+deb11u8
+#15 3.846   404  Not Found [IP: 146.75.30.132 80]
+#15 3.934 Err:43 http://deb.debian.org/debian-security bullseye-security/main amd64 libnginx-mod-stream-geoip amd64 1.18.0-6.1+deb11u8
+#15 3.934   404  Not Found [IP: 146.75.30.132 80]
+#15 3.937 Err:44 http://deb.debian.org/debian-security bullseye-security/main amd64 libpam-cap amd64 1:2.44-1+deb11u1
+#15 3.937   404  Not Found [IP: 146.75.30.132 80]
+#15 4.023 Err:45 http://deb.debian.org/debian-security bullseye-security/main amd64 nginx-core amd64 1.18.0-6.1+deb11u8
+#15 4.023   404  Not Found [IP: 146.75.30.132 80]
+#15 4.108 Err:46 http://deb.debian.org/debian-security bullseye-security/main amd64 nginx all 1.18.0-6.1+deb11u8
+#15 4.108   404  Not Found [IP: 146.75.30.132 80]
+#15 4.110 Err:47 http://deb.debian.org/debian-security bullseye-security/main amd64 openssl amd64 1.1.1w-0+deb11u8
+#15 4.110   404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libb/libbpf/libbpf0_0.3-2%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libcap2/libcap2_2.44-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libcap2/libcap2-bin_2.44-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/u/ucf/ucf_3.0043%2bdeb11u2_all.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/e/expat/libexpat1_2.2.10-2%2bdeb11u7_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libp/libpng1.6/libpng16-16_1.6.37-3%2bdeb11u4_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/f/freetype/libfreetype6_2.10.4%2bdfsg-1%2bdeb11u2_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/t/tiff/libtiff5_4.2.0-1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libg/libgd2/libgd3_2.3.0-2%2bdeb11u2_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/i/icu/libicu67_67.1-7%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/nginx-common_1.18.0-6.1%2bdeb11u8_all.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-http-geoip_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 Fetched 8287 kB in 1s (8144 kB/s)
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-http-image-filter_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libx/libxml2/libxml2_2.9.10%2bdfsg-6.7%2bdeb11u10_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libx/libxslt/libxslt1.1_1.1.34-4%2bdeb11u3_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-http-xslt-filter_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-mail_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-stream_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-stream-geoip_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libcap2/libpam-cap_2.44-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/nginx-core_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/nginx_1.18.0-6.1%2bdeb11u8_all.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/o/openssl/openssl_1.1.1w-0%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+#15 4.119 E: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
+#15 ERROR: process "/bin/sh -c apt-get update && apt-get install -y     nginx     openssl     && apt-get clean && rm -rf /var/lib/apt/lists/*" did not complete successfully: exit code: 100
 
-#16 [nginx 2/6] RUN apt-get update && apt-get install -y     nginx     openssl     && apt-get clean && rm -rf /var/lib/apt/lists/*
-#16 0.332 Get:1 http://deb.debian.org/debian bullseye InRelease [75.1 kB]
-#16 0.345 Get:2 http://deb.debian.org/debian-security bullseye-security InRelease [27.1 kB]
-#16 0.350 Get:3 http://deb.debian.org/debian bullseye-updates InRelease [44.0 kB]
-#16 0.456 Get:4 http://deb.debian.org/debian bullseye/main amd64 Packages [8066 kB]
-#16 0.647 Get:5 http://deb.debian.org/debian-security bullseye-security/main amd64 Packages [475 kB]
-#16 0.678 Get:6 http://deb.debian.org/debian bullseye-updates/main amd64 Packages [18.8 kB]
-#16 1.470 Fetched 8706 kB in 1s (7640 kB/s)
-#16 1.470 Reading package lists...
-#16 1.966 Reading package lists...
-#16 2.412 Building dependency tree...
-#16 2.581 Reading state information...
-#16 2.713 The following additional packages will be installed:
-#16 2.713   fontconfig-config fonts-dejavu-core geoip-database iproute2 libatm1 libbpf0
-#16 2.713   libbrotli1 libbsd0 libcap2 libcap2-bin libdeflate0 libelf1 libexpat1
-#16 2.713   libfontconfig1 libfreetype6 libgd3 libgeoip1 libicu67 libjbig0
-#16 2.713   libjpeg62-turbo libmd0 libmnl0 libnginx-mod-http-geoip
-#16 2.713   libnginx-mod-http-image-filter libnginx-mod-http-xslt-filter
-#16 2.713   libnginx-mod-mail libnginx-mod-stream libnginx-mod-stream-geoip libpam-cap
-#16 2.714   libpng16-16 libtiff5 libwebp6 libx11-6 libx11-data libxau6 libxcb1 libxdmcp6
-#16 2.714   libxml2 libxpm4 libxslt1.1 libxtables12 nginx-common nginx-core
-#16 2.714   sensible-utils ucf
-#16 2.714 Suggested packages:
-#16 2.714   iproute2-doc libgd-tools geoip-bin fcgiwrap nginx-doc ssl-cert
-#16 2.714   ca-certificates
-#16 2.859 The following NEW packages will be installed:
-#16 2.859   fontconfig-config fonts-dejavu-core geoip-database iproute2 libatm1 libbpf0
-#16 2.859   libbrotli1 libbsd0 libcap2 libcap2-bin libdeflate0 libelf1 libexpat1
-#16 2.859   libfontconfig1 libfreetype6 libgd3 libgeoip1 libicu67 libjbig0
-#16 2.860   libjpeg62-turbo libmd0 libmnl0 libnginx-mod-http-geoip
-#16 2.860   libnginx-mod-http-image-filter libnginx-mod-http-xslt-filter
-#16 2.860   libnginx-mod-mail libnginx-mod-stream libnginx-mod-stream-geoip libpam-cap
-#16 2.860   libpng16-16 libtiff5 libwebp6 libx11-6 libx11-data libxau6 libxcb1 libxdmcp6
-#16 2.860   libxml2 libxpm4 libxslt1.1 libxtables12 nginx nginx-common nginx-core
-#16 2.860   openssl sensible-utils ucf
-#16 2.898 0 upgraded, 47 newly installed, 0 to remove and 0 not upgraded.
-#16 2.898 Need to get 21.6 MB of archives.
-#16 2.898 After this operation, 69.5 MB of additional disk space will be used.
-#16 2.898 Get:1 http://deb.debian.org/debian bullseye/main amd64 libelf1 amd64 0.183-1 [165 kB]
-#16 2.922 Err:2 http://deb.debian.org/debian-security bullseye-security/main amd64 libbpf0 amd64 1:0.3-2+deb11u1
-#16 2.922   404  Not Found [IP: 146.75.30.132 80]
-#16 2.923 Get:3 http://deb.debian.org/debian bullseye/main amd64 libmd0 amd64 1.0.3-3 [28.0 kB]
-#16 2.924 Get:4 http://deb.debian.org/debian bullseye/main amd64 libbsd0 amd64 0.11.3-1+deb11u1 [108 kB]
-#16 2.926 Err:5 http://deb.debian.org/debian-security bullseye-security/main amd64 libcap2 amd64 1:2.44-1+deb11u1
-#16 2.926   404  Not Found [IP: 146.75.30.132 80]
-#16 2.926 Get:6 http://deb.debian.org/debian bullseye/main amd64 libmnl0 amd64 1.0.4-3 [12.5 kB]
-#16 2.928 Get:7 http://deb.debian.org/debian bullseye/main amd64 libxtables12 amd64 1.8.7-1 [45.1 kB]
-#16 2.930 Err:8 http://deb.debian.org/debian-security bullseye-security/main amd64 libcap2-bin amd64 1:2.44-1+deb11u1
-#16 2.930   404  Not Found [IP: 146.75.30.132 80]
-#16 2.940 Get:9 http://deb.debian.org/debian bullseye/main amd64 iproute2 amd64 5.10.0-4 [930 kB]
-#16 2.948 Get:10 http://deb.debian.org/debian bullseye/main amd64 sensible-utils all 0.0.14 [14.8 kB]
-#16 2.949 Err:11 http://deb.debian.org/debian-security bullseye-security/main amd64 ucf all 3.0043+deb11u2
-#16 2.949   404  Not Found [IP: 146.75.30.132 80]
-#16 2.949 Get:12 http://deb.debian.org/debian bullseye/main amd64 fonts-dejavu-core all 2.37-2 [1069 kB]
-#16 2.959 Get:13 http://deb.debian.org/debian bullseye/main amd64 fontconfig-config all 2.13.1-4.2 [281 kB]
-#16 2.961 Get:14 http://deb.debian.org/debian bullseye/main amd64 geoip-database all 20191224-3 [3032 kB]
-#16 2.979 Get:15 http://deb.debian.org/debian bullseye/main amd64 libatm1 amd64 1:2.5.1-4 [71.3 kB]
-#16 2.981 Get:16 http://deb.debian.org/debian bullseye/main amd64 libbrotli1 amd64 1.0.9-2+b2 [279 kB]
-#16 2.982 Get:17 http://deb.debian.org/debian bullseye/main amd64 libdeflate0 amd64 1.7-1 [53.1 kB]
-#16 2.982 Err:18 http://deb.debian.org/debian-security bullseye-security/main amd64 libexpat1 amd64 2.2.10-2+deb11u7
-#16 2.983   404  Not Found [IP: 146.75.30.132 80]
-#16 2.984 Err:19 http://deb.debian.org/debian-security bullseye-security/main amd64 libpng16-16 amd64 1.6.37-3+deb11u4
-#16 2.984   404  Not Found [IP: 146.75.30.132 80]
-#16 2.987 Err:20 http://deb.debian.org/debian-security bullseye-security/main amd64 libfreetype6 amd64 2.10.4+dfsg-1+deb11u2
-#16 2.987   404  Not Found [IP: 146.75.30.132 80]
-#16 2.987 Get:21 http://deb.debian.org/debian bullseye/main amd64 libfontconfig1 amd64 2.13.1-4.2 [347 kB]
-#16 2.990 Get:22 http://deb.debian.org/debian bullseye/main amd64 libjpeg62-turbo amd64 1:2.0.6-4 [151 kB]
-#16 2.991 Get:23 http://deb.debian.org/debian bullseye/main amd64 libjbig0 amd64 2.1-3.1+b2 [31.0 kB]
-#16 2.996 Get:24 http://deb.debian.org/debian bullseye/main amd64 libwebp6 amd64 0.6.1-2.1+deb11u2 [259 kB]
-#16 2.998 Err:25 http://deb.debian.org/debian-security bullseye-security/main amd64 libtiff5 amd64 4.2.0-1+deb11u8
-#16 2.998   404  Not Found [IP: 146.75.30.132 80]
-#16 2.998 Get:26 http://deb.debian.org/debian bullseye/main amd64 libxau6 amd64 1:1.0.9-1 [19.7 kB]
-#16 2.999 Get:27 http://deb.debian.org/debian bullseye/main amd64 libxdmcp6 amd64 1:1.1.2-3 [26.3 kB]
-#16 2.999 Get:28 http://deb.debian.org/debian bullseye/main amd64 libxcb1 amd64 1.14-3 [140 kB]
-#16 3.003 Get:29 http://deb.debian.org/debian bullseye/main amd64 libx11-data all 2:1.7.2-1+deb11u2 [311 kB]
-#16 3.005 Get:30 http://deb.debian.org/debian bullseye/main amd64 libx11-6 amd64 2:1.7.2-1+deb11u2 [772 kB]
-#16 3.010 Get:31 http://deb.debian.org/debian bullseye/main amd64 libxpm4 amd64 1:3.5.12-1.1+deb11u1 [50.0 kB]
-#16 3.011 Err:32 http://deb.debian.org/debian-security bullseye-security/main amd64 libgd3 amd64 2.3.0-2+deb11u2
-#16 3.011   404  Not Found [IP: 146.75.30.132 80]
-#16 3.011 Get:33 http://deb.debian.org/debian bullseye/main amd64 libgeoip1 amd64 1.6.12-7 [92.5 kB]
-#16 3.012 Err:34 http://deb.debian.org/debian-security bullseye-security/main amd64 libicu67 amd64 67.1-7+deb11u1
-#16 3.012   404  Not Found [IP: 146.75.30.132 80]
-#16 3.110 Err:35 http://deb.debian.org/debian-security bullseye-security/main amd64 nginx-common all 1.18.0-6.1+deb11u8
-#16 3.110   404  Not Found [IP: 146.75.30.132 80]
-#16 3.209 Err:36 http://deb.debian.org/debian-security bullseye-security/main amd64 libnginx-mod-http-geoip amd64 1.18.0-6.1+deb11u8
-#16 3.209   404  Not Found [IP: 146.75.30.132 80]
-#16 3.325 Err:37 http://deb.debian.org/debian-security bullseye-security/main amd64 libnginx-mod-http-image-filter amd64 1.18.0-6.1+deb11u8
-#16 3.325   404  Not Found [IP: 146.75.30.132 80]
-#16 3.326 Err:38 http://deb.debian.org/debian-security bullseye-security/main amd64 libxml2 amd64 2.9.10+dfsg-6.7+deb11u10
-#16 3.326   404  Not Found [IP: 146.75.30.132 80]
-#16 3.420 Err:39 http://deb.debian.org/debian-security bullseye-security/main amd64 libxslt1.1 amd64 1.1.34-4+deb11u3
-#16 3.420   404  Not Found [IP: 146.75.30.132 80]
-#16 3.530 Err:40 http://deb.debian.org/debian-security bullseye-security/main amd64 libnginx-mod-http-xslt-filter amd64 1.18.0-6.1+deb11u8
-#16 3.530   404  Not Found [IP: 146.75.30.132 80]
-#16 3.707 Err:41 http://deb.debian.org/debian-security bullseye-security/main amd64 libnginx-mod-mail amd64 1.18.0-6.1+deb11u8
-#16 3.707   404  Not Found [IP: 146.75.30.132 80]
-#16 3.806 Err:42 http://deb.debian.org/debian-security bullseye-security/main amd64 libnginx-mod-stream amd64 1.18.0-6.1+deb11u8
-#16 3.806   404  Not Found [IP: 146.75.30.132 80]
-#16 3.906 Err:43 http://deb.debian.org/debian-security bullseye-security/main amd64 libnginx-mod-stream-geoip amd64 1.18.0-6.1+deb11u8
-#16 3.906   404  Not Found [IP: 146.75.30.132 80]
-#16 3.908 Err:44 http://deb.debian.org/debian-security bullseye-security/main amd64 libpam-cap amd64 1:2.44-1+deb11u1
-#16 3.908   404  Not Found [IP: 146.75.30.132 80]
-#16 3.995 Err:45 http://deb.debian.org/debian-security bullseye-security/main amd64 nginx-core amd64 1.18.0-6.1+deb11u8
-#16 3.995   404  Not Found [IP: 146.75.30.132 80]
-#16 4.079 Err:46 http://deb.debian.org/debian-security bullseye-security/main amd64 nginx all 1.18.0-6.1+deb11u8
-#16 4.079   404  Not Found [IP: 146.75.30.132 80]
-#16 4.080 Err:47 http://deb.debian.org/debian-security bullseye-security/main amd64 openssl amd64 1.1.1w-0+deb11u8
-#16 4.080   404  Not Found [IP: 146.75.30.132 80]
-#16 4.086 Fetched 8287 kB in 1s (6834 kB/s)
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libb/libbpf/libbpf0_0.3-2%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libcap2/libcap2_2.44-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libcap2/libcap2-bin_2.44-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/u/ucf/ucf_3.0043%2bdeb11u2_all.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/e/expat/libexpat1_2.2.10-2%2bdeb11u7_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libp/libpng1.6/libpng16-16_1.6.37-3%2bdeb11u4_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/f/freetype/libfreetype6_2.10.4%2bdfsg-1%2bdeb11u2_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/t/tiff/libtiff5_4.2.0-1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libg/libgd2/libgd3_2.3.0-2%2bdeb11u2_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/i/icu/libicu67_67.1-7%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/nginx-common_1.18.0-6.1%2bdeb11u8_all.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-http-geoip_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-http-image-filter_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libx/libxml2/libxml2_2.9.10%2bdfsg-6.7%2bdeb11u10_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libx/libxslt/libxslt1.1_1.1.34-4%2bdeb11u3_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-http-xslt-filter_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-mail_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-stream_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-stream-geoip_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libcap2/libpam-cap_2.44-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/nginx-core_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/nginx_1.18.0-6.1%2bdeb11u8_all.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/o/openssl/openssl_1.1.1w-0%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-#16 4.087 E: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
-#16 ERROR: process "/bin/sh -c apt-get update && apt-get install -y     nginx     openssl     && apt-get clean && rm -rf /var/lib/apt/lists/*" did not complete successfully: exit code: 100
+#16 [wordpress 2/8] RUN apt-get update && apt-get install -y     php7.4     php7.4-mysql     php7.4-curl     php7.4-fpm     php7.4-xml     php7.4-mbstring     mariadb-client     curl     unzip     wget     && apt-get clean     && rm -rf /var/lib/apt/lists/*
+#16 0.417 Get:1 http://deb.debian.org/debian bullseye InRelease [75.1 kB]
+#16 0.426 Get:2 http://deb.debian.org/debian-security bullseye-security InRelease [27.1 kB]
+#16 0.426 Get:3 http://deb.debian.org/debian bullseye-updates InRelease [44.0 kB]
+#16 0.551 Get:4 http://deb.debian.org/debian bullseye/main amd64 Packages [8066 kB]
+#16 0.791 Get:5 http://deb.debian.org/debian-security bullseye-security/main amd64 Packages [475 kB]
+#16 0.974 Get:6 http://deb.debian.org/debian bullseye-updates/main amd64 Packages [18.8 kB]
+#16 1.952 Fetched 8706 kB in 2s (5645 kB/s)
+#16 1.952 Reading package lists...
+#16 2.560 Reading package lists...
+#16 3.203 Building dependency tree...
+#16 3.333 Reading state information...
+#16 3.433 The following additional packages will be installed:
+#16 3.433   bzip2 ca-certificates file libapparmor1 libargon2-1 libbrotli1 libbsd0
+#16 3.433   libconfig-inifiles-perl libcurl4 libdbd-mariadb-perl libdbi-perl libedit2
+#16 3.433   libgdbm-compat4 libgdbm6 libgpm2 libicu67 libldap-2.4-2 libldap-common
+#16 3.433   libmagic-mgc libmagic1 libmariadb3 libmd0 libncurses6 libncursesw6
+#16 3.433   libnghttp2-14 libonig5 libperl5.32 libprocps8 libpsl5 librtmp1 libsasl2-2
+#16 3.433   libsasl2-modules libsasl2-modules-db libsodium23 libssh2-1
+#16 3.433   libterm-readkey-perl libxml2 libxslt1.1 mailcap mariadb-client-10.5
+#16 3.433   mariadb-client-core-10.5 mariadb-common media-types mime-support
+#16 3.433   mysql-common netbase openssl perl perl-modules-5.32 php-common php7.4-cli
+#16 3.433   php7.4-common php7.4-json php7.4-opcache php7.4-readline procps psmisc
+#16 3.433   publicsuffix sensible-utils ucf xz-utils
+#16 3.434 Suggested packages:
+#16 3.434   bzip2-doc libclone-perl libmldbm-perl libnet-daemon-perl
+#16 3.434   libsql-statement-perl gdbm-l10n gpm libsasl2-modules-gssapi-mit
+#16 3.434   | libsasl2-modules-gssapi-heimdal libsasl2-modules-ldap libsasl2-modules-otp
+#16 3.434   libsasl2-modules-sql perl-doc libterm-readline-gnu-perl
+#16 3.434   | libterm-readline-perl-perl make libtap-harness-archive-perl php-pear zip
+#16 3.622 The following NEW packages will be installed:
+#16 3.622   bzip2 ca-certificates curl file libapparmor1 libargon2-1 libbrotli1 libbsd0
+#16 3.622   libconfig-inifiles-perl libcurl4 libdbd-mariadb-perl libdbi-perl libedit2
+#16 3.622   libgdbm-compat4 libgdbm6 libgpm2 libicu67 libldap-2.4-2 libldap-common
+#16 3.622   libmagic-mgc libmagic1 libmariadb3 libmd0 libncurses6 libncursesw6
+#16 3.622   libnghttp2-14 libonig5 libperl5.32 libprocps8 libpsl5 librtmp1 libsasl2-2
+#16 3.622   libsasl2-modules libsasl2-modules-db libsodium23 libssh2-1
+#16 3.622   libterm-readkey-perl libxml2 libxslt1.1 mailcap mariadb-client
+#16 3.622   mariadb-client-10.5 mariadb-client-core-10.5 mariadb-common media-types
+#16 3.622   mime-support mysql-common netbase openssl perl perl-modules-5.32 php-common
+#16 3.622   php7.4 php7.4-cli php7.4-common php7.4-curl php7.4-fpm php7.4-json
+#16 3.622   php7.4-mbstring php7.4-mysql php7.4-opcache php7.4-readline php7.4-xml
+#16 3.623   procps psmisc publicsuffix sensible-utils ucf unzip wget xz-utils
+#16 3.648 0 upgraded, 71 newly installed, 0 to remove and 0 not upgraded.
+#16 3.648 Need to get 32.1 MB of archives.
+#16 3.648 After this operation, 168 MB of additional disk space will be used.
+#16 3.648 Err:1 http://deb.debian.org/debian-security bullseye-security/main amd64 perl-modules-5.32 all 5.32.1-4+deb11u5
+#16 3.648   404  Not Found [IP: 140.248.150.132 80]
+#16 3.651 Get:2 http://deb.debian.org/debian bullseye/main amd64 libgdbm6 amd64 1.19-2 [64.9 kB]
+#16 3.653 Get:3 http://deb.debian.org/debian bullseye/main amd64 libgdbm-compat4 amd64 1.19-2 [44.7 kB]
+#16 3.654 Err:4 http://deb.debian.org/debian-security bullseye-security/main amd64 libperl5.32 amd64 5.32.1-4+deb11u5
+#16 3.654   404  Not Found [IP: 140.248.150.132 80]
+#16 3.655 Err:5 http://deb.debian.org/debian-security bullseye-security/main amd64 perl amd64 5.32.1-4+deb11u5
+#16 3.655   404  Not Found [IP: 140.248.150.132 80]
+#16 3.657 Get:6 http://deb.debian.org/debian bullseye/main amd64 netbase all 6.3 [19.9 kB]
+#16 3.659 Get:7 http://deb.debian.org/debian bullseye/main amd64 libncurses6 amd64 6.2+20201114-2+deb11u2 [102 kB]
+#16 3.664 Get:8 http://deb.debian.org/debian bullseye/main amd64 libncursesw6 amd64 6.2+20201114-2+deb11u2 [132 kB]
+#16 3.672 Get:9 http://deb.debian.org/debian bullseye/main amd64 libprocps8 amd64 2:3.3.17-5 [63.9 kB]
+#16 3.675 Get:10 http://deb.debian.org/debian bullseye/main amd64 procps amd64 2:3.3.17-5 [502 kB]
+#16 3.686 Get:11 http://deb.debian.org/debian bullseye/main amd64 sensible-utils all 0.0.14 [14.8 kB]
+#16 3.688 Get:12 http://deb.debian.org/debian bullseye/main amd64 bzip2 amd64 1.0.8-4 [49.3 kB]
+#16 3.689 Err:13 http://deb.debian.org/debian-security bullseye-security/main amd64 openssl amd64 1.1.1w-0+deb11u8
+#16 3.689   404  Not Found [IP: 140.248.150.132 80]
+#16 3.693 Err:14 http://deb.debian.org/debian-security bullseye-security/main amd64 ca-certificates all 20250419~deb12u1~deb11u1
+#16 3.693   404  Not Found [IP: 140.248.150.132 80]
+#16 3.694 Get:15 http://deb.debian.org/debian bullseye/main amd64 libmagic-mgc amd64 1:5.39-3+deb11u1 [273 kB]
+#16 3.707 Get:16 http://deb.debian.org/debian bullseye/main amd64 libmagic1 amd64 1:5.39-3+deb11u1 [128 kB]
+#16 3.709 Get:17 http://deb.debian.org/debian bullseye/main amd64 file amd64 1:5.39-3+deb11u1 [69.2 kB]
+#16 3.710 Get:18 http://deb.debian.org/debian bullseye/main amd64 media-types all 4.0.0 [30.3 kB]
+#16 3.712 Get:19 http://deb.debian.org/debian bullseye/main amd64 mailcap all 3.69 [31.7 kB]
+#16 3.713 Get:20 http://deb.debian.org/debian bullseye/main amd64 mime-support all 3.66 [10.9 kB]
+#16 3.714 Err:21 http://deb.debian.org/debian-security bullseye-security/main amd64 ucf all 3.0043+deb11u2
+#16 3.714   404  Not Found [IP: 140.248.150.132 80]
+#16 3.715 Get:22 http://deb.debian.org/debian bullseye/main amd64 libpsl5 amd64 0.21.0-1.2 [57.3 kB]
+#16 3.716 Err:23 http://deb.debian.org/debian-security bullseye-security/main amd64 wget amd64 1.21-1+deb11u2
+#16 3.716   404  Not Found [IP: 140.248.150.132 80]
+#16 3.718 Err:24 http://deb.debian.org/debian-security bullseye-security/main amd64 xz-utils amd64 5.2.5-2.1~deb11u2
+#16 3.718   404  Not Found [IP: 140.248.150.132 80]
+#16 3.718 Get:25 http://deb.debian.org/debian bullseye/main amd64 libbrotli1 amd64 1.0.9-2+b2 [279 kB]
+#16 3.720 Get:26 http://deb.debian.org/debian bullseye/main amd64 libsasl2-modules-db amd64 2.1.27+dfsg-2.1+deb11u1 [69.1 kB]
+#16 3.721 Get:27 http://deb.debian.org/debian bullseye/main amd64 libsasl2-2 amd64 2.1.27+dfsg-2.1+deb11u1 [106 kB]
+#16 3.722 Get:28 http://deb.debian.org/debian bullseye/main amd64 libldap-2.4-2 amd64 2.4.57+dfsg-3+deb11u1 [232 kB]
+#16 3.723 Err:29 http://deb.debian.org/debian-security bullseye-security/main amd64 libnghttp2-14 amd64 1.43.0-1+deb11u3
+#16 3.723   404  Not Found [IP: 140.248.150.132 80]
+#16 3.723 Get:30 http://deb.debian.org/debian bullseye/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b2 [60.8 kB]
+#16 3.724 Get:31 http://deb.debian.org/debian bullseye/main amd64 libssh2-1 amd64 1.9.0-2+deb11u1 [156 kB]
+#16 3.726 Err:32 http://deb.debian.org/debian-security bullseye-security/main amd64 libcurl4 amd64 7.74.0-1.3+deb11u16
+#16 3.726   404  Not Found [IP: 140.248.150.132 80]
+#16 3.728 Err:33 http://deb.debian.org/debian-security bullseye-security/main amd64 curl amd64 7.74.0-1.3+deb11u16
+#16 3.728   404  Not Found [IP: 140.248.150.132 80]
+#16 3.730 Get:34 http://deb.debian.org/debian bullseye/main amd64 libapparmor1 amd64 2.13.6-10 [99.3 kB]
+#16 3.733 Get:35 http://deb.debian.org/debian bullseye/main amd64 libargon2-1 amd64 0~20171227-0.2 [19.6 kB]
+#16 3.734 Get:36 http://deb.debian.org/debian bullseye/main amd64 libmd0 amd64 1.0.3-3 [28.0 kB]
+#16 3.735 Get:37 http://deb.debian.org/debian bullseye/main amd64 libbsd0 amd64 0.11.3-1+deb11u1 [108 kB]
+#16 3.820 Err:38 http://deb.debian.org/debian-security bullseye-security/main amd64 libconfig-inifiles-perl all 3.000003-1+deb11u1
+#16 3.820   404  Not Found [IP: 140.248.150.132 80]
+#16 3.906 Err:39 http://deb.debian.org/debian-security bullseye-security/main amd64 libdbi-perl amd64 1.643-3+deb11u2
+#16 3.906   404  Not Found [IP: 140.248.150.132 80]
+#16 3.908 Get:40 http://deb.debian.org/debian bullseye/main amd64 mysql-common all 5.8+1.0.7 [7464 B]
+#16 3.909 Err:41 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-common all 1:10.5.29-0+deb11u1
+#16 3.909   404  Not Found [IP: 140.248.150.132 80]
+#16 3.912 Err:42 http://deb.debian.org/debian-security bullseye-security/main amd64 libmariadb3 amd64 1:10.5.29-0+deb11u1
+#16 3.912   404  Not Found [IP: 140.248.150.132 80]
+#16 3.913 Get:43 http://deb.debian.org/debian bullseye/main amd64 libdbd-mariadb-perl amd64 1.21-3 [110 kB]
+#16 3.915 Get:44 http://deb.debian.org/debian bullseye/main amd64 libedit2 amd64 3.1-20191231-2+b1 [96.7 kB]
+#16 3.916 Get:45 http://deb.debian.org/debian bullseye/main amd64 libgpm2 amd64 1.20.7-8 [35.6 kB]
+#16 3.918 Err:46 http://deb.debian.org/debian-security bullseye-security/main amd64 libicu67 amd64 67.1-7+deb11u1
+#16 3.918   404  Not Found [IP: 140.248.150.132 80]
+#16 3.918 Get:47 http://deb.debian.org/debian bullseye/main amd64 libldap-common all 2.4.57+dfsg-3+deb11u1 [95.8 kB]
+#16 3.919 Get:48 http://deb.debian.org/debian bullseye/main amd64 libonig5 amd64 6.9.6-1.1 [185 kB]
+#16 3.922 Get:49 http://deb.debian.org/debian bullseye/main amd64 libsasl2-modules amd64 2.1.27+dfsg-2.1+deb11u1 [104 kB]
+#16 4.007 Err:50 http://deb.debian.org/debian-security bullseye-security/main amd64 libsodium23 amd64 1.0.18-1+deb11u1
+#16 4.007   404  Not Found [IP: 140.248.150.132 80]
+#16 4.008 Get:51 http://deb.debian.org/debian bullseye/main amd64 libterm-readkey-perl amd64 2.38-1+b2 [27.8 kB]
+#16 4.009 Err:52 http://deb.debian.org/debian-security bullseye-security/main amd64 libxml2 amd64 2.9.10+dfsg-6.7+deb11u10
+#16 4.009   404  Not Found [IP: 140.248.150.132 80]
+#16 4.011 Err:53 http://deb.debian.org/debian-security bullseye-security/main amd64 libxslt1.1 amd64 1.1.34-4+deb11u3
+#16 4.011   404  Not Found [IP: 140.248.150.132 80]
+#16 4.125 Err:54 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-client-core-10.5 amd64 1:10.5.29-0+deb11u1
+#16 4.125   404  Not Found [IP: 140.248.150.132 80]
+#16 4.214 Err:55 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-client-10.5 amd64 1:10.5.29-0+deb11u1
+#16 4.214   404  Not Found [IP: 140.248.150.132 80]
+#16 4.297 Err:56 http://deb.debian.org/debian-security bullseye-security/main amd64 mariadb-client all 1:10.5.29-0+deb11u1
+#16 4.297   404  Not Found [IP: 140.248.150.132 80]
+#16 4.298 Get:57 http://deb.debian.org/debian bullseye/main amd64 psmisc amd64 23.4-2 [198 kB]
+#16 4.346 Get:58 http://deb.debian.org/debian bullseye/main amd64 php-common all 2:76 [15.6 kB]
+#16 4.405 Err:59 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-common amd64 7.4.33-1+deb11u12
+#16 4.405   404  Not Found [IP: 140.248.150.132 80]
+#16 4.502 Err:60 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-json amd64 7.4.33-1+deb11u12
+#16 4.502   404  Not Found [IP: 140.248.150.132 80]
+#16 4.652 Err:61 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-opcache amd64 7.4.33-1+deb11u12
+#16 4.652   404  Not Found [IP: 140.248.150.132 80]
+#16 4.756 Err:62 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-readline amd64 7.4.33-1+deb11u12
+#16 4.756   404  Not Found [IP: 140.248.150.132 80]
+#16 4.862 Err:63 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-cli amd64 7.4.33-1+deb11u12
+#16 4.862   404  Not Found [IP: 140.248.150.132 80]
+#16 4.957 Err:64 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-fpm amd64 7.4.33-1+deb11u12
+#16 4.957   404  Not Found [IP: 140.248.150.132 80]
+#16 5.043 Err:65 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4 all 7.4.33-1+deb11u12
+#16 5.043   404  Not Found [IP: 140.248.150.132 80]
+#16 5.165 Err:66 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-curl amd64 7.4.33-1+deb11u12
+#16 5.165   404  Not Found [IP: 140.248.150.132 80]
+#16 5.248 Err:67 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-mbstring amd64 7.4.33-1+deb11u12
+#16 5.248   404  Not Found [IP: 140.248.150.132 80]
+#16 5.335 Err:68 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-mysql amd64 7.4.33-1+deb11u12
+#16 5.335   404  Not Found [IP: 140.248.150.132 80]
+#16 5.420 Err:69 http://deb.debian.org/debian-security bullseye-security/main amd64 php7.4-xml amd64 7.4.33-1+deb11u12
+#16 5.420   404  Not Found [IP: 140.248.150.132 80]
+#16 5.420 Get:70 http://deb.debian.org/debian bullseye/main amd64 publicsuffix all 20220811.1734-0+deb11u1 [127 kB]
+#16 5.453 Err:71 http://deb.debian.org/debian-security bullseye-security/main amd64 unzip amd64 6.0-26+deb11u2
+#16 5.453   404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 Fetched 3755 kB in 2s (2060 kB/s)
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/perl/perl-modules-5.32_5.32.1-4%2bdeb11u5_all.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/perl/libperl5.32_5.32.1-4%2bdeb11u5_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/perl/perl_5.32.1-4%2bdeb11u5_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/o/openssl/openssl_1.1.1w-0%2bdeb11u8_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/c/ca-certificates/ca-certificates_20250419%7edeb12u1%7edeb11u1_all.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/u/ucf/ucf_3.0043%2bdeb11u2_all.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/w/wget/wget_1.21-1%2bdeb11u2_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/x/xz-utils/xz-utils_5.2.5-2.1%7edeb11u2_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nghttp2/libnghttp2-14_1.43.0-1%2bdeb11u3_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/c/curl/libcurl4_7.74.0-1.3%2bdeb11u16_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/c/curl/curl_7.74.0-1.3%2bdeb11u16_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libconfig-inifiles-perl/libconfig-inifiles-perl_3.000003-1%2bdeb11u1_all.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libd/libdbi-perl/libdbi-perl_1.643-3%2bdeb11u2_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-common_10.5.29-0%2bdeb11u1_all.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/libmariadb3_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/i/icu/libicu67_67.1-7%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libs/libsodium/libsodium23_1.0.18-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libx/libxml2/libxml2_2.9.10%2bdfsg-6.7%2bdeb11u10_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libx/libxslt/libxslt1.1_1.1.34-4%2bdeb11u3_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-client-core-10.5_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-client-10.5_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-client_10.5.29-0%2bdeb11u1_all.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-common_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-json_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-opcache_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-readline_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-cli_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-fpm_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4_7.4.33-1%2bdeb11u12_all.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-curl_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-mbstring_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-mysql_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-xml_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/u/unzip/unzip_6.0-26%2bdeb11u2_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+#16 5.464 E: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
+#16 ERROR: process "/bin/sh -c apt-get update && apt-get install -y     php7.4     php7.4-mysql     php7.4-curl     php7.4-fpm     php7.4-xml     php7.4-mbstring     mariadb-client     curl     unzip     wget     && apt-get clean     && rm -rf /var/lib/apt/lists/*" did not complete successfully: exit code: 100
 
 #14 [mariadb 2/8] RUN apt-get update && 	apt-get upgrade -y && 	apt-get install -y mariadb-server &&     apt-get clean && rm -rf /var/lib/apt/lists/*
 #14 ERROR: process "/bin/sh -c apt-get update && \tapt-get upgrade -y && \tapt-get install -y mariadb-server &&     apt-get clean && rm -rf /var/lib/apt/lists/*" did not complete successfully: exit code: 100
 ------
  > [wordpress 2/8] RUN apt-get update && apt-get install -y     php7.4     php7.4-mysql     php7.4-curl     php7.4-fpm     php7.4-xml     php7.4-mbstring     mariadb-client     curl     unzip     wget     && apt-get clean     && rm -rf /var/lib/apt/lists/*:
-5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-readline_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-cli_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-fpm_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4_7.4.33-1%2bdeb11u12_all.deb  404  Not Found [IP: 146.75.38.132 80]
-5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-curl_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-mbstring_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-mysql_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-xml_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-5.561 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/u/unzip/unzip_6.0-26%2bdeb11u2_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-5.561 E: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
+5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-readline_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-cli_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-fpm_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4_7.4.33-1%2bdeb11u12_all.deb  404  Not Found [IP: 140.248.150.132 80]
+5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-curl_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-mbstring_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-mysql_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/p/php7.4/php7.4-xml_7.4.33-1%2bdeb11u12_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+5.464 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/u/unzip/unzip_6.0-26%2bdeb11u2_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+5.464 E: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
 ------
 ------
  > [nginx 2/6] RUN apt-get update && apt-get install -y     nginx     openssl     && apt-get clean && rm -rf /var/lib/apt/lists/*:
-4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libx/libxslt/libxslt1.1_1.1.34-4%2bdeb11u3_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-http-xslt-filter_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-mail_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-stream_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-stream-geoip_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libcap2/libpam-cap_2.44-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/nginx-core_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/nginx_1.18.0-6.1%2bdeb11u8_all.deb  404  Not Found [IP: 146.75.30.132 80]
-4.087 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/o/openssl/openssl_1.1.1w-0%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
-4.087 E: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
+4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libx/libxslt/libxslt1.1_1.1.34-4%2bdeb11u3_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-http-xslt-filter_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-mail_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-stream_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/libnginx-mod-stream-geoip_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libcap2/libpam-cap_2.44-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/nginx-core_1.18.0-6.1%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/nginx/nginx_1.18.0-6.1%2bdeb11u8_all.deb  404  Not Found [IP: 146.75.30.132 80]
+4.119 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/o/openssl/openssl_1.1.1w-0%2bdeb11u8_amd64.deb  404  Not Found [IP: 146.75.30.132 80]
+4.119 E: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
 ------
 ------
  > [mariadb 2/8] RUN apt-get update && 	apt-get upgrade -y && 	apt-get install -y mariadb-server &&     apt-get clean && rm -rf /var/lib/apt/lists/*:
-4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-client-10.5_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-server-core-10.5_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/r/rsync/rsync_3.2.3-4%2bdeb11u4_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-server-10.5_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libh/libhtml-parser-perl/libhtml-parser-perl_3.75-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libf/libfcgi/libfcgi0ldbl_2.4.2-2%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libf/libfcgi/libfcgi-bin_2.4.2-2%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libcap2/libpam-cap_2.44-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 146.75.38.132 80]
-4.717 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-server_10.5.29-0%2bdeb11u1_all.deb  404  Not Found [IP: 146.75.38.132 80]
-4.717 E: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
+5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-client-10.5_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-server-core-10.5_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/r/rsync/rsync_3.2.3-4%2bdeb11u4_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-server-10.5_10.5.29-0%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libh/libhtml-parser-perl/libhtml-parser-perl_3.75-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libf/libfcgi/libfcgi0ldbl_2.4.2-2%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libf/libfcgi/libfcgi-bin_2.4.2-2%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/libc/libcap2/libpam-cap_2.44-1%2bdeb11u1_amd64.deb  404  Not Found [IP: 140.248.150.132 80]
+5.174 E: Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/m/mariadb-10.5/mariadb-server_10.5.29-0%2bdeb11u1_all.deb  404  Not Found [IP: 140.248.150.132 80]
+5.174 E: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
 ------
-Dockerfile:3
+Dockerfile:5
 
 --------------------
 
-   2 |     
+   4 |     # 필수 패키지 설치
 
-   3 | >>> RUN apt-get update && \
+   5 | >>> RUN apt-get update && apt-get install -y \
 
-   4 | >>> 	apt-get upgrade -y && \
+   6 | >>>     nginx \
 
-   5 | >>> 	apt-get install -y mariadb-server && \
+   7 | >>>     openssl \
 
-   6 | >>>     apt-get clean && rm -rf /var/lib/apt/lists/*
+   8 | >>>     && apt-get clean && rm -rf /var/lib/apt/lists/*
 
-   7 |     
+   9 |     
 
 --------------------
 
-target mariadb: failed to solve: process "/bin/sh -c apt-get update && \tapt-get upgrade -y && \tapt-get install -y mariadb-server &&     apt-get clean && rm -rf /var/lib/apt/lists/*" did not complete successfully: exit code: 100
+target nginx: failed to solve: process "/bin/sh -c apt-get update && apt-get install -y     nginx     openssl     && apt-get clean && rm -rf /var/lib/apt/lists/*" did not complete successfully: exit code: 100
 
 make[1]: *** [Makefile:9: up] Error 1
 make[1]: Leaving directory '/home/runner/inception'

@@ -1,0 +1,4 @@
+[1;32m$[0m echo | openssl s_client -connect yeoshin.42.fr:443 -tls1_2 2>/dev/null | grep -E "Protocol|Cipher is"; echo | openssl s_client -connect yeoshin.42.fr:443 -tls1_3 2>/dev/null | grep -E "Protocol|Cipher is"; echo "--- TLS 1.1 시도 ---"; echo | openssl s_client -connect yeoshin.42.fr:443 -tls1_1 2>&1 | grep -iE "alert|error|no protocols" | head -n 3
+--- TLS 1.1 시도 ---
+40B7864EFD7B0000:error:8000006F:system library:BIO_connect:Connection refused:../crypto/bio/bio_sock2.c:183:calling connect()
+40B7864EFD7B0000:error:10000067:BIO routines:BIO_connect:connect error:../crypto/bio/bio_sock2.c:185:

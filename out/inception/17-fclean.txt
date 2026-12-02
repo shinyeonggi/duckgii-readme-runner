@@ -1,0 +1,8 @@
+[1;32m$[0m make fclean
+make clean
+make[1]: Entering directory '/home/runner/inception'
+docker compose -f srcs/docker-compose.yaml down --rmi all
+make[1]: Leaving directory '/home/runner/inception'
+docker volume rm mariadbDB
+Error response from daemon: get mariadbDB: no such volume
+make: *** [Makefile:22: fclean] Error 1

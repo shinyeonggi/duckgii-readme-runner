@@ -1,0 +1,2 @@
+[1;32m$[0m curl -sS -m 5 http://yeoshin.42.fr || true
+curl: (7) Failed to connect to yeoshin.42.fr port 80 after 0 ms: Could not connect to server

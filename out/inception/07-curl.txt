@@ -1,0 +1,5 @@
+[1;32m$[0m curl -kI https://yeoshin.42.fr
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0
+curl: (7) Failed to connect to yeoshin.42.fr port 443 after 1 ms: Could not connect to server

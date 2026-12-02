@@ -1,0 +1,6 @@
+#title: Terminal: 식사 횟수 인자 (집계)
+#max: 30
+[1;32m$[0m for i in 1 2 3; do ./philo 5 800 200 200 7 > eat.txt; echo "#$i 식사 횟수: $(grep 'is eating' eat.txt | awk '{print $2}' | sort | uniq -c | awk '{printf "%s번 ", $1}')/ died: $(grep -c died eat.txt)"; done
+#1 식사 횟수: 7번 7번 7번 8번 7번 / died: 0
+#2 식사 횟수: 7번 7번 7번 8번 7번 / died: 0
+#3 식사 횟수: 7번 7번 7번 8번 7번 / died: 0

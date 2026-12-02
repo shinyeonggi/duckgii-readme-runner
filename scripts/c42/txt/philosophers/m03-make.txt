@@ -1,0 +1,6 @@
+#title: Terminal: make (-Werror 빼고)
+#max: 20
+[1;32m$[0m make CFLAGS='-Wall -Wextra' 2>&1 | tail -n 2; ls -l philo
+cc -Wall -Wextra  -c thread_mutex_print.c -o thread_mutex_print.o
+cc -Wall -Wextra -o philo main.o free.o free2.o ft_atoi.o ft_strncmp.o init_info.o init_one_philo.o init_philo_array.o thread_main.o thread_status.o thread_utile.o thread_utile2.o thread_mutex_print.o
+-rwxr-xr-x  1 runner  staff  35944 Dec  2 19:42 philo

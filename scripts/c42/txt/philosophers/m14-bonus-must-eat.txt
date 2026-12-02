@@ -1,0 +1,5 @@
+#title: Terminal: 보너스 식사 횟수 인자
+#max: 30
+[1;32m$[0m ./philo_bonus 5 800 200 200 7 > eat.txt; echo "종료 코드: $?"; grep 'is eating' eat.txt | awk '{print "철학자 " $2}' | sort | uniq -c; echo "died: $(grep -c died eat.txt)"
+종료 코드: 0
+died: 0

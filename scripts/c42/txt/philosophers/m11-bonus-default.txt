@@ -1,0 +1,9 @@
+#title: Terminal: make (보너스, 기본 플래그)
+#max: 20
+[1;32m$[0m make 2>&1 | tail -n 6
+      |                         ^
+child_main_bonus.c:83:7: error: variable 'idx' set but not used [-Werror,-Wunused-but-set-variable]
+   83 |         int             idx;
+      |                         ^
+2 errors generated.
+make: *** [child_main_bonus.o] Error 1

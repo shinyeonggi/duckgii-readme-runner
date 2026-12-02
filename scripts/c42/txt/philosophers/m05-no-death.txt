@@ -1,0 +1,21 @@
+#title: Terminal: 아무도 죽지 않는 경우 (5초 뒤 중단)
+#max: 40
+[1;32m$[0m stopafter 5 ./philo 5 800 200 200 > log.txt; echo "5초 동안 $(wc -l < log.txt | tr -d ' ')줄 출력, died: $(grep -c died log.txt)"; head -n 12 log.txt; echo ...; tail -n 3 log.txt
+bash: line 1:  1478 Alarm clock: 14         stopafter 5 ./philo 5 800 200 200 > log.txt
+5초 동안 201줄 출력, died: 0
+0 2 has taken a fork
+0 2 has taken a fork
+0 2 is eating
+0 5 has taken a fork
+0 4 has taken a fork
+0 4 has taken a fork
+0 4 is eating
+200 4 is sleeping
+200 2 is sleeping
+200 5 has taken a fork
+200 5 is eating
+200 3 has taken a fork
+...
+4265 2 has taken a fork
+4346 1 is sleeping
+434

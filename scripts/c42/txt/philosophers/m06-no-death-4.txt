@@ -1,0 +1,7 @@
+#title: Terminal: 4명, 410 200 200 (5초 뒤 중단)
+#max: 30
+[1;32m$[0m stopafter 5 ./philo 4 410 200 200 > log.txt; echo "5초 동안 $(wc -l < log.txt | tr -d ' ')줄 출력, died: $(grep -c died log.txt)"; tail -n 3 log.txt
+5초 동안 18줄 출력, died: 1
+401 2 is thinking
+401 2 has taken a fork
+410 2 died

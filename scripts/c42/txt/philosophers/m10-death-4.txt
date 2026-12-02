@@ -1,0 +1,19 @@
+#title: Terminal: 4명, 310 200 100 (사망)
+#max: 40
+[1;32m$[0m ./philo 4 310 200 100
+0 4 has taken a fork
+0 4 has taken a fork
+0 4 is eating
+0 2 has taken a fork
+0 2 has taken a fork
+0 2 is eating
+200 2 is sleeping
+200 1 has taken a fork
+224 4 is sleeping
+224 3 has taken a fork
+224 3 has taken a fork
+224 3 is eating
+224 1 has taken a fork
+224 1 is eating
+325 4 is thinking
+325 4 died

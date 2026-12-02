@@ -1,0 +1,33 @@
+name: c42
+on:
+  push:
+    paths: ['.github/workflows/c42.yml', 'scripts/c42/**']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: c42
+  cancel-in-progress: false
+jobs:
+  mac:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: 실행 캡처 (macOS)
+        run: bash scripts/c42/run_mac.sh
+      - name: 결과 커밋
+        run: |
+          source scripts/common.sh
+          commit_out
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: 빌드 확인 (Ubuntu)
+        run: bash scripts/c42/run_linux.sh
+      - name: 결과 커밋
+        run: |
+          source scripts/common.sh
+          commit_out

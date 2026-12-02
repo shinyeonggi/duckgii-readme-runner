@@ -1,77 +1,79 @@
 start ./fractol Mandelbrot wid=2097153 app=
-grab m-mandelbrot mean=0.202515
+grab m-mandelbrot mean=0.202515 md5=28c13211
 wheel 314 472 3
-grab m-mandelbrot-zoom3 mean=0.0413915
+grab m-mandelbrot-zoom3 mean=0.041392 md5=307af5f4
 wheelup 500 500 3
-grab m-mandelbrot-zoomout mean=0.202518
+grab m-mandelbrot-zoomout mean=0.202518 md5=c1765c14
+key Escape
+ESC: exited
 start ./fractol Julia -0.4 0.6 wid=2097153 app=
-grab m-julia mean=0.22066
+grab m-julia mean=0.22066 md5=d74a50b5
 start ./fractol_bonus Mandelbrot wid=2097153 app=
-grab b-mandelbrot mean=0.0811798
+grab b-mandelbrot mean=0.0811798 md5=c6c76de2
 wheel 314 472 2
-grab b-mandelbrot-zoom2 mean=0.0826545
+grab b-mandelbrot-zoom2 mean=0.0826545 md5=d81cea56
 wheel 314 472 4
-grab b-mandelbrot-zoom6 mean=0.0388629
+grab b-mandelbrot-zoom6 mean=0.0388631 md5=32c5755d
 start ./fractol_bonus Mandelbrot wid=2097153 app=
-key 204
-key 204
-key 204
-grab b-move-left3 mean=0.0811798
-key 206
-key 206
-grab b-move-down2 mean=0.0811798
+key Left
+key Left
+key Left
+grab b-move-left3 mean=0.0814193 md5=53af9573
+key Down
+key Down
+grab b-move-down2 mean=0.0815548 md5=e8cacd63
 start ./fractol_bonus Mandelbrot wid=2097153 app=
-key 200
-grab b-color-q mean=0.0811798
-key 201
-grab b-color-w mean=0.0811798
-key 202
-grab b-color-e mean=0.0811798
-key 203
-grab b-color-r mean=0.0811798
-key 208
-ESC: still running
+key q
+grab b-color-q mean=0.140627 md5=271dc4d9
+key w
+grab b-color-w mean=0.260747 md5=58bc082c
+key e
+grab b-color-e mean=0.239021 md5=79c23bc5
+key r
+grab b-color-r mean=0.285575 md5=8e0d5326
+key Escape
+ESC: exited
 start ./fractol_bonus Julia -0.4 0.6 wid=2097153 app=
-grab b-julia-1 mean=0.0969284
+grab b-julia-1 mean=0.0969284 md5=f3356005
 start ./fractol_bonus Julia -0.8 0.156 wid=2097153 app=
-grab b-julia-2 mean=0.0958205
+grab b-julia-2 mean=0.0958205 md5=3e9e7e3b
 start ./fractol_bonus Julia 0.285 0.01 wid=2097153 app=
-grab b-julia-3 mean=0.0955343
+grab b-julia-3 mean=0.0955343 md5=fb50897c
 start ./fractol_bonus Julia -0.70176 -0.3842 wid=2097153 app=
-grab b-julia-4 mean=0.0971859
+grab b-julia-4 mean=0.0971859 md5=00507020
 start ./fractol_bonus Julia 0 0.8 wid=2097153 app=
-grab b-julia-5 mean=0.0973466
+grab b-julia-5 mean=0.0973466 md5=16e8c289
 start ./fractol_bonus Burning_ship wid=2097153 app=
-grab b-burning mean=0.0795855
-wheel 60 500 3
-grab b-burning-zoom3 mean=0.106003
+grab b-burning mean=0.0795855 md5=ced11620
+wheel 60 497 5
+grab b-burning-zoom5 mean=0.225616 md5=a0243f4e
 /home/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/fract_ol/img:
-total 1484
-drwxr-xr-x 2 runner runner   4096 Dec  2 19:07 .
-drwxr-xr-x 4 runner runner   4096 Dec  2 19:05 ..
--rw-r--r-- 1 runner runner  83704 Dec  2 19:07 b-burning-zoom3.png
--rw-r--r-- 1 runner runner  50644 Dec  2 19:07 b-burning.png
--rw-r--r-- 1 runner runner  38058 Dec  2 19:06 b-color-e.png
--rw-r--r-- 1 runner runner  38058 Dec  2 19:06 b-color-q.png
--rw-r--r-- 1 runner runner  38058 Dec  2 19:06 b-color-r.png
--rw-r--r-- 1 runner runner  38058 Dec  2 19:06 b-color-w.png
--rw-r--r-- 1 runner runner 114623 Dec  2 19:06 b-julia-1.png
--rw-r--r-- 1 runner runner 114530 Dec  2 19:07 b-julia-2.png
--rw-r--r-- 1 runner runner  85506 Dec  2 19:07 b-julia-3.png
--rw-r--r-- 1 runner runner  71073 Dec  2 19:07 b-julia-4.png
--rw-r--r-- 1 runner runner  56144 Dec  2 19:07 b-julia-5.png
--rw-r--r-- 1 runner runner  96357 Dec  2 19:05 b-mandelbrot-zoom2.png
--rw-r--r-- 1 runner runner  89614 Dec  2 19:06 b-mandelbrot-zoom6.png
--rw-r--r-- 1 runner runner  38058 Dec  2 19:05 b-mandelbrot.png
--rw-r--r-- 1 runner runner  38058 Dec  2 19:06 b-move-down2.png
--rw-r--r-- 1 runner runner  38058 Dec  2 19:06 b-move-left3.png
--rw-r--r-- 1 runner runner 190525 Dec  2 19:05 m-julia.png
--rw-r--r-- 1 runner runner 116350 Dec  2 19:05 m-mandelbrot-zoom3.png
--rw-r--r-- 1 runner runner  69395 Dec  2 19:05 m-mandelbrot-zoomout.png
--rw-r--r-- 1 runner runner  69324 Dec  2 19:05 m-mandelbrot.png
+total 1536
+drwxr-xr-x 2 runner runner   4096 Dec  2 19:25 .
+drwxr-xr-x 4 runner runner   4096 Dec  2 19:21 ..
+-rw-r--r-- 1 runner runner 138567 Dec  2 19:25 b-burning-zoom5.png
+-rw-r--r-- 1 runner runner  50644 Dec  2 19:25 b-burning.png
+-rw-r--r-- 1 runner runner  38058 Dec  2 19:24 b-color-e.png
+-rw-r--r-- 1 runner runner  38058 Dec  2 19:24 b-color-q.png
+-rw-r--r-- 1 runner runner  38058 Dec  2 19:24 b-color-r.png
+-rw-r--r-- 1 runner runner  38058 Dec  2 19:24 b-color-w.png
+-rw-r--r-- 1 runner runner 114623 Dec  2 19:25 b-julia-1.png
+-rw-r--r-- 1 runner runner 114530 Dec  2 19:25 b-julia-2.png
+-rw-r--r-- 1 runner runner  85506 Dec  2 19:25 b-julia-3.png
+-rw-r--r-- 1 runner runner  71073 Dec  2 19:25 b-julia-4.png
+-rw-r--r-- 1 runner runner  56144 Dec  2 19:25 b-julia-5.png
+-rw-r--r-- 1 runner runner  96357 Dec  2 19:24 b-mandelbrot-zoom2.png
+-rw-r--r-- 1 runner runner  89620 Dec  2 19:24 b-mandelbrot-zoom6.png
+-rw-r--r-- 1 runner runner  38058 Dec  2 19:23 b-mandelbrot.png
+-rw-r--r-- 1 runner runner  37991 Dec  2 19:24 b-move-down2.png
+-rw-r--r-- 1 runner runner  38058 Dec  2 19:24 b-move-left3.png
+-rw-r--r-- 1 runner runner 190525 Dec  2 19:23 m-julia.png
+-rw-r--r-- 1 runner runner 116347 Dec  2 19:23 m-mandelbrot-zoom3.png
+-rw-r--r-- 1 runner runner  69395 Dec  2 19:23 m-mandelbrot-zoomout.png
+-rw-r--r-- 1 runner runner  69324 Dec  2 19:23 m-mandelbrot.png
 
 /home/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/miniRT/img:
 total 80
-drwxr-xr-x 2 runner runner  4096 Dec  2 19:07 .
-drwxr-xr-x 4 runner runner  4096 Dec  2 19:04 ..
--rw-r--r-- 1 runner runner 71467 Dec  2 19:07 rt-scene.png
+drwxr-xr-x 2 runner runner  4096 Dec  2 19:21 .
+drwxr-xr-x 4 runner runner  4096 Dec  2 19:21 ..
+-rw-r--r-- 1 runner runner 71467 Dec  2 19:25 rt-scene.png

@@ -1,4 +1,4 @@
 start ./miniRT wid=2097153 app=
-grab rt-scene mean=0.562029
-key 208
-ESC: still running
+grab rt-scene mean=0.562029 md5=e73205c7
+key Escape
+ESC: exited

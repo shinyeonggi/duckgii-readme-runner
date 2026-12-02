@@ -1,0 +1,7 @@
+[1;32m$[0m grep -E '^[A-Z_]+=' .env.local | sed -E 's/^([A-Z_]*(KEY|SECRET)[A-Z_]*)=.+/\1=****(자동 입력됨)/'
+NEXT_PUBLIC_SUPABASE_URL=http://127.0.0.1:54321
+NEXT_PUBLIC_SUPABASE_ANON_KEY=****(자동 입력됨)
+ANTHROPIC_API_KEY=
+DOCKER_SUPABASE_URL=http://host.docker.internal:54321
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=

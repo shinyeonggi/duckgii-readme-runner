@@ -1,0 +1,9 @@
+[1;32m$[0m make fclean 2>&1 | tail -8
+ Image chang-bbo-dev:latest Removed 
+npx supabase stop --no-backup
+Stopping containers...
+Stopped supabase local development setup.
+A new version of Supabase CLI is available: v3.5.0 (currently installed v2.122.1)
+We recommend updating regularly for new features and bug fixes: https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli
+rm -rf .next
+→ 모두 정리했어요. (.env.local과 node_modules는 남겨둠)

@@ -1,0 +1,8 @@
+[1;32m$[0m make stop
+docker compose --env-file .env.local --profile dev --profile prod down --remove-orphans
+ Container chang-bbo-dev-1 Stopping 
+ Container chang-bbo-dev-1 Stopped 
+ Container chang-bbo-dev-1 Removing 
+ Container chang-bbo-dev-1 Removed 
+ Network chang-bbo_default Removing 
+ Network chang-bbo_default Removed 

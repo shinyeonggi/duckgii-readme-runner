@@ -1,0 +1,8 @@
+saved 10-home http://localhost:3000/login
+saved 11-ideas http://localhost:3000/login
+saved 12-login http://localhost:3000/login
+code found true
+after login http://localhost:3000/ideas
+saved 18-idea-new http://localhost:3000/ideas/new
+saved 19-projects http://localhost:3000/projects
+saved 20-me http://localhost:3000/me

@@ -1,0 +1,3 @@
+[1;32m$[0m make fclean
+rm -f ./mandatory/main.o ./mandatory/utile.o ./mandatory/vector/vec_div_mul.o ./mandatory/vector/vec_init.o ./mandatory/vector/vec_plus_minus.o ./mandatory/vector/vec_pro.o ./mandatory/vector/vec_utile.o ./mandatory/ray/cam.o ./mandatory/ray/ray.o ./mandatory/ray/light.o ./mandatory/ray/phong_light.o ./mandatory/ray/shadow.o ./mandatory/sphere/sphere.o ./mandatory/sphere/object.o ./mandatory/sphere/plane.o ./mandatory/sphere/cylinder.o ./mandatory/hit/hit.o
+rm -f miniRT

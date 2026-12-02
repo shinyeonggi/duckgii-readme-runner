@@ -1,0 +1,1 @@
+[1;32m$[0m ./fractol Julia 5 0.3

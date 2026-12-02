@@ -1,0 +1,8 @@
+[1;32m$[0m make
+cc -Imlx  -Imlx -c mandatory/main.c -o mandatory/main.o 
+In file included from mandatory/main.c:13:
+mandatory/minirt.h:16:11: fatal error: 'mlx.h' file not found
+   16 | # include <mlx.h>
+      |           ^~~~~~~
+1 error generated.
+make: *** [mandatory/main.o] Error 1

@@ -1,0 +1,3 @@
+[1;32m$[0m ./fractol
+bash: ./fractol: No such file or directory
+

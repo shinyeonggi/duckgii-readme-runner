@@ -1,0 +1,2 @@
+[1;32m$[0m ls -l miniRT
+ls: miniRT: No such file or directory

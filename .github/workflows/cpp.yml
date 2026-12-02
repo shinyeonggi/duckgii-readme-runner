@@ -1,34 +1,32 @@
 name: cpp
+# 실행 캡처(scripts/cpp/run_*.sh)는 끝났고 결과는 out/cpp/ 에 있다.
+# 지금은 out/cpp/*.txt 를 이미지로 렌더링해 assets/<레포>/ 에 저장한다.
 on:
   push:
-    paths: ['.github/workflows/cpp.yml', 'scripts/cpp/**']
+    paths: ['.github/workflows/cpp.yml']
   workflow_dispatch: {}
 permissions:
   contents: write
 jobs:
-  run:
+  render:
     runs-on: macos-latest
-    timeout-minutes: 40
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: CPP
-        continue-on-error: true
-        run: bash scripts/cpp/run_cpp.sh
-      - name: Design-Pattern
-        continue-on-error: true
-        run: bash scripts/cpp/run_dp.sh
-      - name: Word_test
-        continue-on-error: true
-        run: bash scripts/cpp/run_wt.sh
-      - name: advent-of-code-2024
-        continue-on-error: true
-        run: bash scripts/cpp/run_aoc.sh
-      - name: boj
-        continue-on-error: true
-        run: bash scripts/cpp/run_boj.sh
-      - name: commit
-        if: always()
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: render
         run: |
-          source scripts/common.sh
-          rm -rf out/cpp/_inv
-          commit_out
+          cd scripts/cpp/render
+          npm install --no-audit --no-fund
+          npx playwright install chromium
+          OUT_ROOT=$GITHUB_WORKSPACE/out/cpp ASSET_ROOT=$GITHUB_WORKSPACE/assets node render.mjs manifest.json
+      - name: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/CPP assets/Design-Pattern assets/Word_test assets/advent-of-code-2024
+          git commit -q -m "cpp 그룹 실행 화면 이미지 갱신" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((RANDOM % 10 + 3)); done
+          exit 1

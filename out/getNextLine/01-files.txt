@@ -1,0 +1,5 @@
+[1;32m$[0m git clone https://github.com/duckgii/pushswap.git gnl-src && ls gnl-src/get_next_line
+Cloning into 'gnl-src'...
+get_next_line_utils.c
+get_next_line.c
+get_next_line.h

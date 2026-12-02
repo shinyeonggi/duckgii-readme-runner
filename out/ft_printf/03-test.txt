@@ -1,0 +1,2 @@
+[1;32m$[0m cc -Wall -Wextra -Werror main.c printf.a -o printf_test && ./printf_test
+ft_printf | A bash: line 1:  2202 Segmentation fault: 11  ./printf_test

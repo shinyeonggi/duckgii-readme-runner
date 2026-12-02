@@ -1,0 +1,6 @@
+[1;32m$[0m cat -e sample.txt
+first line$
+second line$
+$
+fourth line after empty line$
+last line without newline

@@ -1,0 +1,2 @@
+[1;32m$[0m ./philo 4 310 200 100
+bash: ./philo: No such file or directory

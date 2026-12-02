@@ -1,0 +1,23 @@
+[1;32m$[0m cc -Wall -Wextra -Werror main.c -L. -lft -o libft_test && ./libft_test
+ft_strlen("hello")           = 5
+ft_atoi("   -42abc")         = -42
+ft_isalpha('a'), isdigit('7')  = 1, 1
+ft_strchr("libft", 'f')    = ft
+ft_strrchr("a/b/c", '/')   = /c
+ft_strnstr("42 Seoul","Se") = Seoul
+ft_strncmp("abc","abd",3)  = -1
+ft_strlcpy(dst[8], "overflow!") = 9, dst = overflo
+ft_memset(dst, '*', 3)       = ***rflo
+ft_itoa(INT_MIN)             = -2147483648
+ft_substr(..., 6, 7)         = project
+ft_strjoin("42", "Seoul")    = 42Seoul
+ft_strtrim("***hello***")    = hello
+ft_striteri(toupper)         = HELLO LIBFT
+ft_split[0]                  = split
+ft_split[1]                  = by
+ft_split[2]                  = spaces
+ft_lstsize(list)             = 3
+  node: zero
+  node: first
+  node: second
+ft_putendl_fd: done

@@ -1,0 +1,8 @@
+[1;32m$[0m git clone https://github.com/duckgii/ft_printf.git && cd ft_printf && ls
+Cloning into 'ft_printf'...
+ft_printf.c
+ft_printf.h
+Makefile
+print_format.c
+print_format2.c
+README.md

@@ -1,0 +1,4 @@
+[1;32m$[0m ./philo 5 800 200 200 7 | grep 'is eating' | awk '{print "철학자 " $2}' | sort | uniq -c; ./philo 5 800 200 200 7 | grep -c died
+bash: ./philo: No such file or directory
+bash: ./philo: No such file or directory
+0

@@ -1,0 +1,2 @@
+[1;32m$[0m ./gnl no_such_file.txt
+[fd -1] NULL (끝)

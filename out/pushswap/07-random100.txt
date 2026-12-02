@@ -1,0 +1,21 @@
+[1;32m$[0m for i in 1 2 3 4 5; do ARG=$(python3 -c "import random; print(*random.sample(range(-5000, 5000), 100))"); echo "100개 #$i: $(./push_swap $ARG | wc -l | tr -d " ")회, checker: $(./push_swap $ARG | ./checker $ARG)"; done
+bash: ./push_swap: No such file or directory
+bash: ./push_swap: No such file or directory
+bash: ./checker: No such file or directory
+100개 #1: 0회, checker: 
+bash: ./push_swap: No such file or directory
+bash: ./push_swap: No such file or directory
+bash: ./checker: No such file or directory
+100개 #2: 0회, checker: 
+bash: ./push_swap: No such file or directory
+bash: ./checker: No such file or directory
+bash: ./push_swap: No such file or directory
+100개 #3: 0회, checker: 
+bash: ./push_swap: No such file or directory
+bash: ./push_swap: No such file or directory
+bash: ./checker: No such file or directory
+100개 #4: 0회, checker: 
+bash: ./push_swap: No such file or directory
+bash: ./push_swap: No such file or directory
+bash: ./checker: No such file or directory
+100개 #5: 0회, checker: 

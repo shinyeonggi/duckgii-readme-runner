@@ -1,0 +1,15 @@
+[1;32m$[0m for bs in 42 9999; do cc -Wall -Wextra -Werror -D BUFFER_SIZE=$bs main.c get_next_line.c get_next_line_utils.c -o gnl && echo "== BUFFER_SIZE=$bs" && ./gnl sample.txt; done
+== BUFFER_SIZE=42
+[fd 3] first line
+[fd 3] second line
+[fd 3] 
+[fd 3] fourth line after empty line
+[fd 3] last line without newline  (개행 없이 끝난 줄)
+[fd 3] NULL (끝)
+== BUFFER_SIZE=9999
+[fd 3] first line
+[fd 3] second line
+[fd 3] 
+[fd 3] fourth line after empty line
+[fd 3] last line without newline  (개행 없이 끝난 줄)
+[fd 3] NULL (끝)

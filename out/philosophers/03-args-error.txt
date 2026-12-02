@@ -1,0 +1,5 @@
+[1;32m$[0m ./philo 5 800 200; echo "exit code: $?"; ./philo 5 -800 200 200; echo "exit code: $?"
+bash: ./philo: No such file or directory
+exit code: 127
+bash: ./philo: No such file or directory
+exit code: 127

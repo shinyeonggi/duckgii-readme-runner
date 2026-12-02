@@ -1,0 +1,13 @@
+[1;32m$[0m make
+cc -Wall -Wextra -Werror  -c main_bonus.c -o main_bonus.o
+cc -Wall -Wextra -Werror  -c parse_bonus.c -o parse_bonus.o
+cc -Wall -Wextra -Werror  -c utile_bonus.c -o utile_bonus.o
+cc -Wall -Wextra -Werror  -c child_main_bonus.c -o child_main_bonus.o
+child_main_bonus.c:82:7: error: variable 'count' set but not used [-Werror,-Wunused-but-set-variable]
+   82 |         int             count;
+      |                         ^
+child_main_bonus.c:83:7: error: variable 'idx' set but not used [-Werror,-Wunused-but-set-variable]
+   83 |         int             idx;
+      |                         ^
+2 errors generated.
+make: *** [child_main_bonus.o] Error 1

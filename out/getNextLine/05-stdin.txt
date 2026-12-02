@@ -1,0 +1,4 @@
+[1;32m$[0m printf 'typed 1\ntyped 2\n' | ./gnl
+[fd 0] typed 1
+[fd 0] typed 2
+[fd 0] NULL (끝)

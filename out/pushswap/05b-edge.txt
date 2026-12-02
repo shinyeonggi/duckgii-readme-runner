@@ -1,0 +1,7 @@
+[1;32m$[0m ./push_swap; echo "(인자 없음: 출력 없음, exit $?)"; ./push_swap 1 2 3 4 5 | wc -l; ./push_swap 42; ./push_swap "3 2 1"
+bash: ./push_swap: No such file or directory
+(인자 없음: 출력 없음, exit 127)
+bash: ./push_swap: No such file or directory
+       0
+bash: ./push_swap: No such file or directory
+bash: ./push_swap: No such file or directory

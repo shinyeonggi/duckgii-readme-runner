@@ -1,0 +1,2 @@
+[1;32m$[0m ls -l libft.a
+-rw-r--r--  1 runner  staff  41248 Dec  2 18:15 libft.a

@@ -1,0 +1,3 @@
+[1;32m$[0m SECONDS=0; ./philo 5 800 200 200 | head -n 300 > log.txt; echo "$(wc -l < log.txt | tr -d ' ')줄 출력 (약 ${SECONDS}초), died: $(grep -c died log.txt)"; tail -n 5 log.txt
+bash: ./philo: No such file or directory
+0줄 출력 (약 0초), died: 0

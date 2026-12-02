@@ -1,0 +1,7 @@
+[1;32m$[0m make bonus
+cc -Wall -Wextra -Werror  -c checker.c -o checker.o
+checker.c:99:20: error: cast to smaller integer type 'int' from 'void *' [-Werror,-Wvoid-pointer-to-int-cast]
+   99 |                 num_arr[idx++] = (int)temp->content;
+      |                                  ^~~~~~~~~~~~~~~~~~
+1 error generated.
+make: *** [checker.o] Error 1

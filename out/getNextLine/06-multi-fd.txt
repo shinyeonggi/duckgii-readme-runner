@@ -1,0 +1,8 @@
+[1;32m$[0m ./gnl a.txt b.txt
+[fd 3] A-1
+[fd 4] B-1
+[fd 3] A-2
+[fd 4] B-2
+[fd 3] A-3
+[fd 4] NULL (끝)
+[fd 3] NULL (끝)

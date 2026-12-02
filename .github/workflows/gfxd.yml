@@ -5,20 +5,22 @@ on:
   workflow_dispatch: {}
 permissions:
   contents: write
+concurrency:
+  group: gfxd
+  cancel-in-progress: true
 jobs:
-  decode:
+  render:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: base64 PNG를 out/<레포>/term/ 으로 풀기
+      - name: 터미널 출력을 PNG로
         run: |
           source scripts/common.sh
-          for f in $(find scripts/gfxd -name '*.png.b64'); do
-            rel=${f#scripts/gfxd/}
-            repo=${rel%%/*}
-            name=$(basename "$f" .b64)
-            mkdir -p out/$repo/term
-            base64 -d "$f" > out/$repo/term/$name
-          done
-          ls -la out/*/term || true
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk fonts-dejavu-core >/dev/null 2>&1
+          mkdir -p /tmp/r && cd /tmp/r && npm init -y >/dev/null && npm i -s playwright@1 >/dev/null 2>&1 && npx playwright install --with-deps chromium >/dev/null 2>&1
+          cd $GITHUB_WORKSPACE
+          cp scripts/gfxd/render.mjs /tmp/r/render.mjs
+          NODE_PATH=/tmp/r/node_modules node /tmp/r/render.mjs || (cd /tmp/r && ln -sf $GITHUB_WORKSPACE/scripts scripts && ln -sf $GITHUB_WORKSPACE/out out && node render.mjs)
+          ls -la out/gfx-term/*
           commit_out

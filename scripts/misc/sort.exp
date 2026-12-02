@@ -1,0 +1,10 @@
+set timeout 20
+log_user 1
+send_user "\033\[1;32m$\033\[0m swipl -s hw5a.pl\n"
+spawn -noecho swipl -s hw5a.pl
+expect "?- "
+send "sorting(\[11, 33, 23, 45, 13, 25, 8, 135\], X).\r"
+expect -re "X = \\\[8.*\\\]\\."
+expect "?- "
+send "halt.\r"
+expect eof

@@ -1,0 +1,31 @@
+name: misc
+on:
+  push:
+    paths: ['.github/workflows/misc.yml', 'scripts/misc/**']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  under-the-see:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/misc/uts.sh
+      - if: always()
+        run: |
+          source scripts/common.sh
+          commit_out
+  programming-ranguage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq flex bison sbcl swi-prolog-nox expect >/dev/null
+      - run: bash scripts/misc/pl.sh
+      - if: always()
+        run: |
+          source scripts/common.sh
+          commit_out

@@ -1,0 +1,20 @@
+set timeout 20
+log_user 1
+send_user "\033\[1;32m$\033\[0m swipl -s hw5b.pl\n"
+spawn -noecho swipl -s hw5b.pl
+expect "?- "
+send "n_queen(4, X).\r"
+expect -re "X = \\\[.*\\\]"
+sleep 0.5
+send ";"
+expect -re "X = \\\[.*\\\]"
+sleep 0.5
+send ";"
+expect {
+  -re "false\\." {}
+  -re "X = \\\[.*\\\]" { sleep 0.5; send "." }
+  timeout {}
+}
+expect "?- "
+send "halt.\r"
+expect eof

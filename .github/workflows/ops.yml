@@ -19,6 +19,7 @@ jobs:
         run: |
           source scripts/common.sh
           O=$GITHUB_WORKSPACE/out/inception; mkdir -p $O
+          PW=$GITHUB_WORKSPACE/scripts/ops/pw.mjs
           # CI 전용 준비: 호스트 데이터 경로 권한, 도메인
           sudo mkdir -p /home/yeoshin && sudo chown $USER /home/yeoshin
           echo '127.0.0.1 yeoshin.42.fr' | sudo tee -a /etc/hosts >/dev/null
@@ -57,11 +58,11 @@ jobs:
           shot $O/07-curl.txt ~/inception 'curl -kI https://yeoshin.42.fr'
           shot $O/08-tls.txt ~/inception 'echo | openssl s_client -connect yeoshin.42.fr:443 -tls1_2 2>/dev/null | grep -E "Protocol|Cipher is"; echo | openssl s_client -connect yeoshin.42.fr:443 -tls1_3 2>/dev/null | grep -E "Protocol|Cipher is"; echo "--- TLS 1.1 시도 ---"; echo | openssl s_client -connect yeoshin.42.fr:443 -tls1_1 2>&1 | grep -iE "alert|error|no protocols" | head -n 3'
           shot $O/09-http80.txt ~/inception 'curl -sS -m 5 http://yeoshin.42.fr || true'
-          node scripts/ops/pw.mjs https://yeoshin.42.fr/ $O/10-home.png || true
-          node $GITHUB_WORKSPACE/scripts/ops/pw.mjs https://yeoshin.42.fr/ $O/10-home.png
-          node $GITHUB_WORKSPACE/scripts/ops/pw.mjs login https://yeoshin.42.fr/wp-login.php wpcli change-me-admin $O/11-login.png $O/12-dashboard.png
-          shot $O/13-restart.txt ~/inception 'make clean && make && sleep 20 && docker ps --format "{{.Names}}: {{.Status}}" && curl -ks https://yeoshin.42.fr/ | grep -o "<title>[^<]*</title>"'
-          shot $O/14-fclean.txt ~/inception 'make fclean'
+          node $PW https://yeoshin.42.fr/ $O/10-home.png || true
+          node $PW login https://yeoshin.42.fr/wp-login.php wpcli change-me-admin $O/11-login.png $O/12-dashboard.png || true
+          bash $GITHUB_WORKSPACE/scripts/ops/extra.sh $O
+          shot $O/16-restart.txt ~/inception 'make clean && make && sleep 20 && docker ps --format "{{.Names}}: {{.Status}}" && curl -ks https://yeoshin.42.fr/ | grep -o "<title>[^<]*</title>"'
+          shot $O/17-fclean.txt ~/inception 'make fclean'
       - run: source scripts/common.sh && commit_out
         if: always()
   blog:
@@ -78,6 +79,7 @@ jobs:
         run: |
           source scripts/common.sh
           O=$GITHUB_WORKSPACE/out/blog; mkdir -p $O
+          PW=$GITHUB_WORKSPACE/scripts/ops/pw.mjs
           cd ~
           shot $O/01-clone.txt ~ 'git clone https://github.com/duckgii/duckgii.github.io.git && ls duckgii.github.io'
           shot $O/02-ruby.txt ~ 'ruby -v && bundle -v'
@@ -85,10 +87,11 @@ jobs:
           shot $O/04-build.txt ~/duckgii.github.io 'bundle exec jekyll build'
           shot $O/05-serve.txt ~/duckgii.github.io 'bundle exec jekyll serve --detach'
           sleep 5
-          node $GITHUB_WORKSPACE/scripts/ops/pw.mjs http://127.0.0.1:4000/ $O/06-local-home.png
+          node $PW http://127.0.0.1:4000/ $O/06-local-home.png || true
           P=$(ls ~/duckgii.github.io/_posts | sort | tail -n 1 | sed -E 's/^[0-9]{4}-[0-9]{2}-[0-9]{2}-(.*)\.md$/\1/')
-          node $GITHUB_WORKSPACE/scripts/ops/pw.mjs http://127.0.0.1:4000/posts/$P/ $O/07-local-post.png
-          shot $O/08-newpost.txt ~/duckgii.github.io 'ls _posts | tail -n 3 && head -n 8 _posts/$(ls _posts | tail -n 1)'
-          shot $O/09-stop.txt ~/duckgii.github.io 'pkill -f "jekyll serve" && echo "서버 종료"'
+          node $PW http://127.0.0.1:4000/posts/$P/ $O/07-local-post.png || true
+          node $PW http://127.0.0.1:4000/tags/ $O/08-local-tags.png || true
+          shot $O/09-newpost.txt ~/duckgii.github.io 'ls _posts | tail -n 3 && head -n 8 _posts/$(ls _posts | tail -n 1)'
+          shot $O/10-stop.txt ~/duckgii.github.io 'pkill -f "jekyll serve" && echo "서버 종료"'
       - run: source scripts/common.sh && commit_out
         if: always()

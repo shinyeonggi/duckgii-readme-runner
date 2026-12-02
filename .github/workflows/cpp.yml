@@ -1,0 +1,17 @@
+name: cpp
+on:
+  push:
+    paths: ['.github/workflows/cpp.yml', 'scripts/cpp/**']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: inventory
+        run: |
+          source scripts/common.sh
+          bash scripts/cpp/inventory.sh
+          commit_out

@@ -1,0 +1,24 @@
+name: gfxd
+on:
+  push:
+    paths: ['.github/workflows/gfxd.yml', 'scripts/gfxd/**']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: base64 PNG를 out/<레포>/term/ 으로 풀기
+        run: |
+          source scripts/common.sh
+          for f in $(find scripts/gfxd -name '*.png.b64'); do
+            rel=${f#scripts/gfxd/}
+            repo=${rel%%/*}
+            name=$(basename "$f" .b64)
+            mkdir -p out/$repo/term
+            base64 -d "$f" > out/$repo/term/$name
+          done
+          ls -la out/*/term || true
+          commit_out

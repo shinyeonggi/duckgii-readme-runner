@@ -26,7 +26,7 @@ cc $CF -Imlx_linux -Ibonus_file/include -Ilibft $BSRC $LINK -o miniRT_bonus > $T
 ls -l miniRT miniRT_bonus | tee -a $T/linux-build.txt
 tail -20 $T/linux-build.txt $T/linux-build-bonus.txt
 export DISPLAY=:99
-Xvfb :99 -screen 0 1400x1100x24 >/dev/null 2>&1 &
+Xvfb :99 -screen 0 2000x1200x24 >/dev/null 2>&1 &
 sleep 3
 timeout 20 python3 $XK map > /dev/null 2>&1
 LOG=$T/linux-run.txt
@@ -37,8 +37,9 @@ render() { # name binary scene
   echo "== render $name"
   ./$bin $scene > /tmp/app.log 2>&1 & APP=$!
   WID=""; for i in $(seq 1 60); do WID=$(timeout 5 xdotool search --name miniRT 2>/dev/null | head -1); [ -n "$WID" ] && break; kill -0 $APP 2>/dev/null || break; sleep 0.5; done
+  timeout 5 xdotool windowmove "$WID" 0 0 2>/dev/null
   local t0=$SECONDS ok=0
-  for i in $(seq 1 150); do
+  for i in $(seq 1 200); do
     [ -n "$WID" ] || break
     kill -0 $APP 2>/dev/null || break
     timeout 20 import -window "$WID" /tmp/w.png 2>/dev/null
@@ -65,5 +66,6 @@ shot $E/04-badline.txt ~/miniRT "cat scenes/err_bad_line.rt; timeout 10 ./miniRT
 shot $E/05-nocam.txt ~/miniRT "cat scenes/err_no_camera.rt; timeout 10 ./miniRT scenes/err_no_camera.rt"
 shot $E/06-twoamb.txt ~/miniRT "cat scenes/err_two_ambient.rt; timeout 10 ./miniRT scenes/err_two_ambient.rt"
 shot $E/07-unknown.txt ~/miniRT "cat scenes/err_unknown.rt; timeout 10 ./miniRT scenes/err_unknown.rt"
+mogrify -resize '1280x1280>' $T/img/*.png 2>/dev/null
 ls -la $T/img | tee -a $LOG
 commit_out

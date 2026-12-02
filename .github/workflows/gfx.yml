@@ -1,7 +1,7 @@
 name: gfx
 on:
   push:
-    paths: ['.github/workflows/gfx.yml', 'scripts/gfx/**', 'scripts/gfxl/**']
+    paths: ['.github/workflows/gfx.yml', 'scripts/gfx/*.sh', 'scripts/gfx/*.py', 'scripts/gfx/scenes/**', 'scripts/gfxl/**']
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -23,7 +23,7 @@ jobs:
       - run: bash scripts/gfxl/linux.sh
   team:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - run: bash scripts/gfxl/team.sh

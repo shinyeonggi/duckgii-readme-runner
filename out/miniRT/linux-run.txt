@@ -1,4 +1,4 @@
-start ./miniRT wid= app=scripts/gfx/linux.sh: line 35: ./miniRT: No such file or directory 
-skip rt-scene (no window)
+start ./miniRT wid=2097153 app=
+grab rt-scene mean=0.562029
 key 208
-ESC: exited
+ESC: still running

@@ -1,44 +1,77 @@
-start ./fractol Mandelbrot wid= app=scripts/gfx/linux.sh: line 35: ./fractol: No such file or directory 
-skip m-mandelbrot (no window)
-start ./fractol Julia -0.4 0.6 wid= app=scripts/gfx/linux.sh: line 35: ./fractol: No such file or directory 
-skip m-julia (no window)
-start ./fractol_bonus Mandelbrot wid= app=scripts/gfx/linux.sh: line 35: ./fractol_bonus: No such file or directory 
-skip b-mandelbrot (no window)
-skip b-mandelbrot-zoom2 (no window)
-skip b-mandelbrot-zoom6 (no window)
-start ./fractol_bonus Mandelbrot wid= app=scripts/gfx/linux.sh: line 35: ./fractol_bonus: No such file or directory 
+start ./fractol Mandelbrot wid=2097153 app=
+grab m-mandelbrot mean=0.202515
+wheel 314 472 3
+grab m-mandelbrot-zoom3 mean=0.0413915
+wheelup 500 500 3
+grab m-mandelbrot-zoomout mean=0.202518
+start ./fractol Julia -0.4 0.6 wid=2097153 app=
+grab m-julia mean=0.22066
+start ./fractol_bonus Mandelbrot wid=2097153 app=
+grab b-mandelbrot mean=0.0811798
+wheel 314 472 2
+grab b-mandelbrot-zoom2 mean=0.0826545
+wheel 314 472 4
+grab b-mandelbrot-zoom6 mean=0.0388629
+start ./fractol_bonus Mandelbrot wid=2097153 app=
 key 204
 key 204
 key 204
-skip b-move-left3 (no window)
-start ./fractol_bonus Mandelbrot wid= app=scripts/gfx/linux.sh: line 35: ./fractol_bonus: No such file or directory 
+grab b-move-left3 mean=0.0811798
+key 206
+key 206
+grab b-move-down2 mean=0.0811798
+start ./fractol_bonus Mandelbrot wid=2097153 app=
 key 200
-skip b-color-q (no window)
+grab b-color-q mean=0.0811798
 key 201
-skip b-color-w (no window)
+grab b-color-w mean=0.0811798
 key 202
-skip b-color-e (no window)
+grab b-color-e mean=0.0811798
 key 203
-skip b-color-r (no window)
+grab b-color-r mean=0.0811798
 key 208
-ESC: exited
-start ./fractol_bonus Julia -0.4 0.6 wid= app=scripts/gfx/linux.sh: line 35: ./fractol_bonus: No such file or directory 
-skip b-julia-1 (no window)
-start ./fractol_bonus Julia -0.8 0.156 wid= app=scripts/gfx/linux.sh: line 35: ./fractol_bonus: No such file or directory 
-skip b-julia-2 (no window)
-start ./fractol_bonus Julia 0.285 0.01 wid= app=scripts/gfx/linux.sh: line 35: ./fractol_bonus: No such file or directory 
-skip b-julia-3 (no window)
-start ./fractol_bonus Julia -0.70176 -0.3842 wid= app=scripts/gfx/linux.sh: line 35: ./fractol_bonus: No such file or directory 
-skip b-julia-4 (no window)
-start ./fractol_bonus Burning_ship wid= app=scripts/gfx/linux.sh: line 35: ./fractol_bonus: No such file or directory 
-skip b-burning (no window)
-skip b-burning-zoom3 (no window)
+ESC: still running
+start ./fractol_bonus Julia -0.4 0.6 wid=2097153 app=
+grab b-julia-1 mean=0.0969284
+start ./fractol_bonus Julia -0.8 0.156 wid=2097153 app=
+grab b-julia-2 mean=0.0958205
+start ./fractol_bonus Julia 0.285 0.01 wid=2097153 app=
+grab b-julia-3 mean=0.0955343
+start ./fractol_bonus Julia -0.70176 -0.3842 wid=2097153 app=
+grab b-julia-4 mean=0.0971859
+start ./fractol_bonus Julia 0 0.8 wid=2097153 app=
+grab b-julia-5 mean=0.0973466
+start ./fractol_bonus Burning_ship wid=2097153 app=
+grab b-burning mean=0.0795855
+wheel 60 500 3
+grab b-burning-zoom3 mean=0.106003
 /home/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/fract_ol/img:
-total 8
-drwxr-xr-x 2 runner runner 4096 Dec  2 18:30 .
-drwxr-xr-x 3 runner runner 4096 Dec  2 18:30 ..
+total 1484
+drwxr-xr-x 2 runner runner   4096 Dec  2 19:07 .
+drwxr-xr-x 4 runner runner   4096 Dec  2 19:05 ..
+-rw-r--r-- 1 runner runner  83704 Dec  2 19:07 b-burning-zoom3.png
+-rw-r--r-- 1 runner runner  50644 Dec  2 19:07 b-burning.png
+-rw-r--r-- 1 runner runner  38058 Dec  2 19:06 b-color-e.png
+-rw-r--r-- 1 runner runner  38058 Dec  2 19:06 b-color-q.png
+-rw-r--r-- 1 runner runner  38058 Dec  2 19:06 b-color-r.png
+-rw-r--r-- 1 runner runner  38058 Dec  2 19:06 b-color-w.png
+-rw-r--r-- 1 runner runner 114623 Dec  2 19:06 b-julia-1.png
+-rw-r--r-- 1 runner runner 114530 Dec  2 19:07 b-julia-2.png
+-rw-r--r-- 1 runner runner  85506 Dec  2 19:07 b-julia-3.png
+-rw-r--r-- 1 runner runner  71073 Dec  2 19:07 b-julia-4.png
+-rw-r--r-- 1 runner runner  56144 Dec  2 19:07 b-julia-5.png
+-rw-r--r-- 1 runner runner  96357 Dec  2 19:05 b-mandelbrot-zoom2.png
+-rw-r--r-- 1 runner runner  89614 Dec  2 19:06 b-mandelbrot-zoom6.png
+-rw-r--r-- 1 runner runner  38058 Dec  2 19:05 b-mandelbrot.png
+-rw-r--r-- 1 runner runner  38058 Dec  2 19:06 b-move-down2.png
+-rw-r--r-- 1 runner runner  38058 Dec  2 19:06 b-move-left3.png
+-rw-r--r-- 1 runner runner 190525 Dec  2 19:05 m-julia.png
+-rw-r--r-- 1 runner runner 116350 Dec  2 19:05 m-mandelbrot-zoom3.png
+-rw-r--r-- 1 runner runner  69395 Dec  2 19:05 m-mandelbrot-zoomout.png
+-rw-r--r-- 1 runner runner  69324 Dec  2 19:05 m-mandelbrot.png
 
 /home/runner/work/duckgii-readme-runner/duckgii-readme-runner/out/miniRT/img:
-total 8
-drwxr-xr-x 2 runner runner 4096 Dec  2 18:30 .
-drwxr-xr-x 3 runner runner 4096 Dec  2 18:31 ..
+total 80
+drwxr-xr-x 2 runner runner  4096 Dec  2 19:07 .
+drwxr-xr-x 4 runner runner  4096 Dec  2 19:04 ..
+-rw-r--r-- 1 runner runner 71467 Dec  2 19:07 rt-scene.png

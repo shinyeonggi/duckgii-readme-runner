@@ -1,31 +1,7 @@
-[1;32m$[0m cc -Wall -Wextra -Werror -Imlx_linux mandatory/*.c libft/libft.a printf/libftprintf.a -Lmlx_linux -lmlx -lXext -lX11 -lm -lz -o fractol
-mandatory/fractol.c: In function ‘prtimage’:
-mandatory/fractol.c:57:32: error: passing argument 2 of ‘mlx_key_hook’ from incompatible pointer type [-Wincompatible-pointer-types]
-   57 |         mlx_key_hook(vars.win, key_hook, &vars);
-      |                                ^~~~~~~~
-      |                                |
-      |                                int (*)(int,  t_vars *) {aka int (*)(int,  struct s_vars *)}
-In file included from mandatory/fractol.h:16,
-                 from mandatory/fractol.c:13:
-mlx_linux/mlx.h:85:44: note: expected ‘int (*)(int,  void *)’ but argument is of type ‘int (*)(int,  t_vars *)’ {aka ‘int (*)(int,  struct s_vars *)’}
-   85 | int     mlx_key_hook (void *win_ptr, int (*funct_ptr)(int keycode,void *param), void *param);
-      |                                      ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-mandatory/fractol.h:44:17: note: ‘key_hook’ declared here
-   44 | int             key_hook(int keycode, t_vars *vars);
-      |                 ^~~~~~~~
-mandatory/fractol.c:58:34: error: passing argument 2 of ‘mlx_mouse_hook’ from incompatible pointer type [-Wincompatible-pointer-types]
-   58 |         mlx_mouse_hook(vars.win, mouse_hook, &vars);
-      |                                  ^~~~~~~~~~
-      |                                  |
-      |                                  int (*)(int,  int,  int,  t_vars *) {aka int (*)(int,  int,  int,  struct s_vars *)}
-mlx_linux/mlx.h:84:46: note: expected ‘int (*)(int,  int,  int,  void *)’ but argument is of type ‘int (*)(int,  int,  int,  t_vars *)’ {aka ‘int (*)(int,  int,  int,  struct s_vars *)’}
-   84 | int     mlx_mouse_hook (void *win_ptr, int (*funct_ptr)(int button,int x,int y,void *param), void *param);
-      |                                        ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-mandatory/fractol.h:55:17: note: ‘mouse_hook’ declared here
-   55 | int             mouse_hook(int mouse_key, int x, int y, t_vars *vars);
-      |                 ^~~~~~~~~~
+[1;32m$[0m cc -Wall -Wextra -Wno-incompatible-pointer-types -Imlx_linux mandatory/*.c libft/libft.a printf/libftprintf.a -Lmlx_linux -lmlx -lXext -lX11 -lm -lz -o fractol
 mandatory/ft_atod.c: In function ‘atod’:
-mandatory/ft_atod.c:60:25: error: variable ‘len’ set but not used [-Werror=unused-but-set-variable]
+mandatory/ft_atod.c:60:25: warning: variable ‘len’ set but not used [-Wunused-but-set-variable]
    60 |         int             len;
       |                         ^~~
-cc1: all warnings being treated as errors
+-rwxr-xr-x 1 runner runner 42392 Dec  2 19:05 fractol
+-rwxr-xr-x 1 runner runner 42752 Dec  2 19:05 fractol_bonus

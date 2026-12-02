@@ -23,101 +23,72 @@ npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install
 cp .env.local.example .env.local
 → .env.local 생성됨
 v2.197.0: Pulling from supabase/gotrue
-2.8.1: Pulling from supabase/kong
-0.58.0-alpine: Pulling from supabase/vector
-v1.31.3: Pulling from supabase/mailpit
-17.11.0.006: Pulling from supabase/postgres
-v16.5: Pulling from supabase/postgrest
-v2.147.1: Pulling from supabase/realtime
 1.50.15: Pulling from supabase/logflare
-814dd06d26c7: Pulling fs layer
-531e3bd93090: Pulling fs layer
-213ec9aee27d: Pulling fs layer
-74c409e3506a: Pulling fs layer
-c0cb7126d877: Pulling fs layer
-f30f4fcb85f4: Pulling fs layer
-55afa1ecc21d: Pulling fs layer
-e5d190db8191: Pulling fs layer
-71eb50013731: Pulling fs layer
-a70653f7a2d5: Pulling fs layer
-6c11b30372ef: Pulling fs layer
-0a0b1cce89bf: Pulling fs layer
-2c8930190164: Pulling fs layer
-34f00a9e4358: Pulling fs layer
-ccb484805a69: Pulling fs layer
-d0c1d894c237: Pulling fs layer
-7a9de8db1ae4: Pulling fs layer
-d6eb3079a6b8: Pulling fs layer
-3bae7096b644: Pulling fs layer
-6d6a5e742013: Pulling fs layer
-66ffac8f063e: Pulling fs layer
-f882f159ba2c: Pulling fs layer
-01a208a0daa9: Pulling fs layer
-ac451ca09be2: Pulling fs layer
-80dbe1e330b7: Pulling fs layer
-b5546a5e966a: Pulling fs layer
-d5eb197bd5a2: Pulling fs layer
-9c9430dcdac8: Pulling fs layer
-32d5597f3429: Pulling fs layer
-893f255e72fd: Pulling fs layer
-1bffb3326151: Pulling fs layer
-1bfcfe3208d1: Pulling fs layer
-04c82ebe1a76: Pulling fs layer
-e7576a5f038c: Pulling fs layer
-22608d92fd8c: Pulling fs layer
-319b3ac0bd0c: Pulling fs layer
-a1ad30d8a0de: Pulling fs layer
-ab15e57881e2: Pulling fs layer
-301296535c3d: Pulling fs layer
-f59330250527: Pulling fs layer
-8cd5a74590e0: Pulling fs layer
-213ec9aee27d: Download complete
-814dd06d26c7: Download complete
-a70653f7a2d5: Download complete
-b03f939add7f: f2ba4e98874d: Pulling fs layer
-119d43eec815: Pulling fs layer
-a54a651cf647: Pulling fs layer
-8de6758ae3cd: Pulling fs layer
-6f529730c983: Pulling fs layer
+v2.147.1: Pulling from supabase/realtime
+0.58.0-alpine: Pulling from supabase/vector
+17.11.0.006: Pulling from supabase/postgres
+2.8.1: Pulling from supabase/kong
+b03f939add7f: Pulling fs layer
 f7be8c0cae2a: Pulling fs layer
 5d1c897c38a0: Pulling fs layer
-07e700c802b2: Pulling fs layer
 03c1d40cdb55: Pulling fs layer
 4f4fb700ef54: Pulling fs layer
-Pulling fs layer
-71eb50013731: Download complete
-74c409e3506a: Download complete
-c0cb7126d877: Download complete
-f30f4fcb85f4: Download complete
+119d43eec815: Pulling fs layer
+8de6758ae3cd: Pulling fs layer
+6f529730c983: Pulling fs layer
+a54a651cf647: Pulling fs layer
+07e700c802b2: Pulling fs layer
+v1.31.3: Pulling from supabase/mailpit
 4f4fb700ef54: Already exists
-319b3ac0bd0c: Download complete
-b03f939add7f: Download complete
-66ffac8f063e: Download complete
+6d6a5e742013: Pulling fs layer
+f59330250527: Pulling fs layer
+d0c1d894c237: Pulling fs layer
+f882f159ba2c: Pulling fs layer
+d6eb3079a6b8: Pulling fs layer
+80dbe1e330b7: Pulling fs layer
+ccb484805a69: Pulling fs layer
+22608d92fd8c: Pulling fs layer
+e7576a5f038c: Pulling fs layer
+1bffb3326151: Pulling fs layer
+d5eb197bd5a2: Pulling fs layer
+7a9de8db1ae4: Pulling fs layer
+32d5597f3429: Pulling fs layer
+2c8930190164: Pulling fs layer
+01a208a0daa9: Pulling fs layer
+1bfcfe3208d1: Pulling fs layer
+ab15e57881e2: Pulling fs layer
+301296535c3d: Pulling fs layer
+893f255e72fd: Pulling fs layer
+34f00a9e4358: Pulling fs layer
+9c9430dcdac8: Pulling fs layer
+ac451ca09be2: Pulling fs layer
+8cd5a74590e0: Pulling fs layer
+a1ad30d8a0de: Pulling fs layer
+319b3ac0bd0c: Pulling fs layer
+04c82ebe1a76: Pulling fs layer
+b5546a5e966a: Pulling fs layer
+3bae7096b644: Pulling fs layer
+66ffac8f063e: Pulling fs layer
+814dd06d26c7: Pulling fs layer
+213ec9aee27d: Pulling fs layer
+a70653f7a2d5: Pulling fs layer
+531e3bd93090: Pulling fs layer
 4f4fb700ef54: Pulling fs layer
-80af27af8935: Pulling fs layer
+7c115bed1203: Pulling fs layer
+30fdcf1539bd: Pulling fs layer
 55afa1ecc21d: Pulling fs layer
 921bfecda4c1: Pulling fs layer
-30fdcf1539bd: Pulling fs layer
-7c115bed1203: Pulling fs layer
-9c9430dcdac8: Download complete
-55afa1ecc21d: Download complete
-a1ad30d8a0de: Download complete
-6c11b30372ef: Download complete
-22608d92fd8c: Download complete
-ab15e57881e2: Download complete
-ac451ca09be2: Download complete
-b5546a5e966a: Download complete
-893f255e72fd: Download complete
-1bffb3326151: Download complete
-3bae7096b644: Download complete
-ccb484805a69: Download complete
-1bfcfe3208d1: Download complete
-f59330250527: Download complete
-7a9de8db1ae4: Download complete
-04c82ebe1a76: Download complete
-8cd5a74590e0: Download complete
-01a208a0daa9: Download complete
-2c8930190164: Download complete
+80af27af8935: Pulling fs layer
+55afa1ecc21d: Pulling fs layer
+f30f4fcb85f4: Pulling fs layer
+c0cb7126d877: Pulling fs layer
+74c409e3506a: Pulling fs layer
+e5d190db8191: Pulling fs layer
+71eb50013731: Pulling fs layer
+4f4fb700ef54: Already exists
+44136fa355b3: Already exists
+b03f939add7f: Download complete
+03c1d40cdb55: Download complete
 4f4fb700ef54: Pulling fs layer
 062e450697fa: Pulling fs layer
 aadc1df55248: Pulling fs layer
@@ -126,86 +97,137 @@ b470f3a22f61: Pulling fs layer
 2f8dc9fd16f0: Pulling fs layer
 e7e8db2397d8: Pulling fs layer
 2f95f9f41a30: Pulling fs layer
-32b7ef0c5fea: Pulling fs layer
-489e9bd155fb: Pulling fs layer
-115059bab117: Pulling fs layer
 87005268df2e: Pulling fs layer
-34f00a9e4358: Download complete
+489e9bd155fb: Pulling fs layer
+32b7ef0c5fea: Pulling fs layer
+115059bab117: Pulling fs layer
 6d6a5e742013: Download complete
-44136fa355b3: Already exists
-301296535c3d: Download complete
-8de6758ae3cd: 4f4fb700ef54: Already exists
+Error response from daemon: error from registry: Rate exceeded
+Retrying after 4s: public.ecr.aws/supabase/postgrest:v16.5
+f96f709b2bef: Download complete
+7c115bed1203: Download complete
+8de6758ae3cd: Download complete
+4f4fb700ef54: Already exists
+f7be8c0cae2a: Download complete
+8cd5a74590e0: Download complete
+04c82ebe1a76: Download complete
 32d5597f3429: Download complete
-Download complete
-80dbe1e330b7: Download complete
+f59330250527: Download complete
+22608d92fd8c: Download complete
 e7576a5f038c: Download complete
+ab15e57881e2: Download complete
+ccb484805a69: Download complete
+301296535c3d: Download complete
 d6eb3079a6b8: Download complete
+2c8930190164: Download complete
+34f00a9e4358: Download complete
+7a9de8db1ae4: Download complete
+80862ff61dbf: Download complete
+01a208a0daa9: Download complete
+1bfcfe3208d1: Download complete
+ac451ca09be2: Download complete
+893f255e72fd: Download complete
+1bffb3326151: Download complete
+f30f4fcb85f4: Download complete
+b5546a5e966a: Download complete
+319b3ac0bd0c: Download complete
+3bae7096b644: Download complete
+9c9430dcdac8: Download complete
+66ffac8f063e: Download complete
+a1ad30d8a0de: Download complete
+80dbe1e330b7: Download complete
 d5eb197bd5a2: Download complete
+115059bab117: Download complete
+921bfecda4c1: Download complete
+7b69c108b62c: Download complete
+87005268df2e: Download complete
+814dd06d26c7: Download complete
+30fdcf1539bd: Download complete
+a70653f7a2d5: Download complete
+74c409e3506a: Download complete
+c0cb7126d877: Download complete
+71eb50013731: Download complete
+d0c1d894c237: Download complete
+e7e8db2397d8: Download complete
+2f95f9f41a30: Download complete
+2f8dc9fd16f0: Download complete
+32b7ef0c5fea: Download complete
+213ec9aee27d: Download complete
+44136fa355b3: Already exists
 44136fa355b3: Already exists
 55afa1ecc21d: Download complete
-213ec9aee27d: Pull complete
-f7be8c0cae2a: Download complete
-03c1d40cdb55: Download complete
-44136fa355b3: Already exists
-44136fa355b3: Already exists
-4f4fb700ef54: Already exists
-921bfecda4c1: Download complete
-44136fa355b3: Already exists
-41e9f49dd3b3: Download complete
-30fdcf1539bd: Download complete
-7c115bed1203: 2f6472198157: Download complete
-Download complete
-80862ff61dbf: Download complete
-0a0b1cce89bf: Download complete
-f96f709b2bef: Download complete
-a70653f7a2d5: Pull complete
-7b69c108b62c: Download complete
-e7e8db2397d8: Download complete
-32b7ef0c5fea: Download complete
-87005268df2e: Download complete
-115059bab117: Download complete
-c7cc845f42b3: Download complete
-fae50da4c687: Download complete
-d0c1d894c237: Download complete
-71eb50013731: Pull complete
-2f8dc9fd16f0: Download complete
-2f95f9f41a30: Download complete
-55afa1ecc21d: Pull complete
-74c409e3506a: Pull complete
-d0c1d894c237: Pull complete
-921bfecda4c1: Pull complete
-e5d190db8191: Download complete
-d6eb3079a6b8: Pull complete
-0a0b1cce89bf: Pull complete
-a54a651cf647: Download complete
-f2ba4e98874d: Download complete
+55afa1ecc21d: Download complete
 489e9bd155fb: Download complete
-f2ba4e98874d: Pull complete
+a54a651cf647: Download complete
+5d1c897c38a0: Download complete
+07e700c802b2: Download complete
+d0c1d894c237: Pull complete
+119d43eec815: Download complete
+062e450697fa: Download complete
+aadc1df55248: Download complete
+b470f3a22f61: Download complete
+e5d190db8191: Download complete
+531e3bd93090: Download complete
+80af27af8935: Download complete
+213ec9aee27d: Pull complete
+6f529730c983: Download complete
+55afa1ecc21d: Pull complete
+44136fa355b3: Already exists
+c7cc845f42b3: Download complete
+41e9f49dd3b3: Download complete
+f882f159ba2c: Download complete
+a70653f7a2d5: Pull complete
+71eb50013731: Pull complete
+fae50da4c687: Download complete
+921bfecda4c1: Pull complete
+v16.5: Pulling from supabase/postgrest
 6d6a5e742013: Pull complete
+d6eb3079a6b8: Pull complete
+74c409e3506a: Pull complete
+6c11b30372ef: Pulling fs layer
+0a0b1cce89bf: Pulling fs layer
+44136fa355b3: Already exists
+2f6472198157: Download complete
+6c11b30372ef: Download complete
+f2ba4e98874d: Pulling fs layer
+0a0b1cce89bf: Download complete
+0a0b1cce89bf: Pull complete
+e5d190db8191: Pull complete
+119d43eec815: Pull complete
+f2ba4e98874d: Download complete
+062e450697fa: Pull complete
+80af27af8935: Pull complete
+531e3bd93090: Pull complete
+f2ba4e98874d: Pull complete
+30fdcf1539bd: Pull complete
+f30f4fcb85f4: Pull complete
 Digest: sha256:****
 Status: Downloaded newer image for public.ecr.aws/supabase/postgrest:v16.5
 public.ecr.aws/supabase/postgrest:v16.5
+814dd06d26c7: Pull complete
 6c11b30372ef: Pull complete
 Digest: sha256:****
 Status: Downloaded newer image for public.ecr.aws/supabase/mailpit:v1.31.3
+Digest: sha256:****
+Status: Downloaded newer image for public.ecr.aws/supabase/kong:2.8.1
+7c115bed1203: Pull complete
 public.ecr.aws/supabase/mailpit:v1.31.3
-119d43eec815: Download complete
-062e450697fa: Download complete
-b470f3a22f61: Download complete
-5d1c897c38a0: Download complete
-531e3bd93090: Download complete
-e5d190db8191: Pull complete
-v1.84.19: Pulling from supabase/storage-api
-v0.100.0: Pulling from supabase/postgres-meta
-07e700c802b2: Download complete
-80af27af8935: Download complete
-aadc1df55248: Download complete
-f30f4fcb85f4: Pull complete
-6f529730c983: Download complete
 c0cb7126d877: Pull complete
+public.ecr.aws/supabase/kong:2.8.1
 Digest: sha256:****
 Status: Downloaded newer image for public.ecr.aws/supabase/gotrue:v2.197.0
 public.ecr.aws/supabase/gotrue:v2.197.0
+4f4fb700ef54: Pull complete
+4f4fb700ef54: Pull complete
+Digest: sha256:****
+Status: Downloaded newer image for public.ecr.aws/supabase/vector:0.58.0-alpine
+public.ecr.aws/supabase/vector:0.58.0-alpine
+v1.84.19: Pulling from supabase/storage-api
+a54a651cf647: Pull complete
+v0.100.0: Pulling from supabase/postgres-meta
+2026.10.19-sha-b375769: Pulling from supabase/studio
+v1.77.8: Pulling from supabase/edge-runtime
+8de6758ae3cd: Pull complete
 f78b0d5104f0: Pulling fs layer
 cf21426a3250: Pulling fs layer
 5e9b4a97f639: Pulling fs layer
@@ -220,193 +242,173 @@ bf455cdbbabe: Pulling fs layer
 3ff3ea6b2983: Pulling fs layer
 c667ff9502fa: Pulling fs layer
 041cdd88dd6c: Pulling fs layer
-119d43eec815: Pull complete
 44136fa355b3: Already exists
-062e450697fa: Pull complete
 f78b0d5104f0: Download complete
-1d7631639670: Download complete
 041cdd88dd6c: Download complete
-402bbcbdc983: Download complete
-5e9b4a97f639: Download complete
-62e4715136ab: Download complete
-258ab0d9d5b1: Download complete
 cf21426a3250: Download complete
+5e9b4a97f639: Download complete
+402bbcbdc983: Download complete
+62e4715136ab: Download complete
 3006729b3e50: Download complete
-a54a651cf647: Pull complete
-531e3bd93090: Pull complete
+258ab0d9d5b1: Download complete
 bf455cdbbabe: Download complete
-80af27af8935: Pull complete
-716842ac9449: Download complete
-3ff3ea6b2983: Download complete
 44136fa355b3: Already exists
-a8de9fa05220: Pulling fs layer
-7fd1ebe418b5: Pulling fs layer
-c8706a120d79: Pulling fs layer
-d22c69a95cf4: Pulling fs layer
-3d7229f68518: Pulling fs layer
-f0400f4b55b0: Pulling fs layer
-86db7dae1346: Pulling fs layer
-ae5d6c6b373f: Pulling fs layer
-6de2243f7511: Pulling fs layer
-2cfab517365c: Pulling fs layer
+3ff3ea6b2983: Download complete
 720ffe7ad440: Download complete
-f882f159ba2c: Download complete
-5e9b4a97f639: Pull complete
-f1b6bcd7648d: Download complete
-c667ff9502fa: Download complete
-a8de9fa05220: Download complete
-c8706a120d79: Download complete
-40cafbe11ed2: Download complete
-7fd1ebe418b5: Download complete
+716842ac9449: Download complete
 aadc1df55248: Pull complete
-2026.10.19-sha-b375769: Pulling from supabase/studio
-3d7229f68518: Download complete
-86db7dae1346: Download complete
-6de2243f7511: Download complete
-2cfab517365c: Download complete
-d22c69a95cf4: Download complete
-f0400f4b55b0: Download complete
-ae5d6c6b373f: Download complete
-814dd06d26c7: Pull complete
-30fdcf1539bd: Pull complete
-8de6758ae3cd: Pull complete
-7c115bed1203: Pull complete
-Digest: sha256:****
-Status: Downloaded newer image for public.ecr.aws/supabase/kong:2.8.1
-public.ecr.aws/supabase/kong:2.8.1
-4f4fb700ef54: Pull complete
-4f4fb700ef54: Pull complete
-Digest: sha256:****
-Status: Downloaded newer image for public.ecr.aws/supabase/vector:0.58.0-alpine
-public.ecr.aws/supabase/vector:0.58.0-alpine
-7b69c108b62c: Pull complete
-b470f3a22f61: Pull complete
-2f8dc9fd16f0: Pull complete
-21c291b59dab: Pulling fs layer
+c667ff9502fa: Download complete
+023804b316e5: Pulling fs layer
+22e01904dccc: Pulling fs layer
+11422d7ca1a4: Pulling fs layer
+206a9af29bad: Pulling fs layer
+a8851c9149d0: Pulling fs layer
+a9106698e2b5: Pulling fs layer
+40cafbe11ed2: Download complete
+44136fa355b3: Already exists
+1d7631639670: Download complete
 7fd1ebe418b5: Pulling fs layer
+86db7dae1346: Pulling fs layer
+3d7229f68518: Pulling fs layer
+ae5d6c6b373f: Pulling fs layer
+2cfab517365c: Pulling fs layer
+6de2243f7511: Pulling fs layer
+a8de9fa05220: Pulling fs layer
+c8706a120d79: Pulling fs layer
 f0400f4b55b0: Pulling fs layer
 d22c69a95cf4: Pulling fs layer
-2cfab517365c: Pulling fs layer
+44136fa355b3: Already exists
+5e9b4a97f639: Pull complete
+6f529730c983: Pull complete
+21c291b59dab: Pulling fs layer
 a8de9fa05220: Pulling fs layer
 1aead86d619d: Pulling fs layer
 b11fcad29b50: Pulling fs layer
 fb0b6b9da364: Pulling fs layer
-v1.77.8: Pulling from supabase/edge-runtime
-44136fa355b3: Already exists
-7fd1ebe418b5: Download complete
-f0400f4b55b0: Download complete
-a8de9fa05220: Download complete
-d22c69a95cf4: Download complete
-2cfab517365c: Download complete
-e7e8db2397d8: Pull complete
-fb0b6b9da364: Download complete
-2f95f9f41a30: Pull complete
-63a700fbe94d: Download complete
-32b7ef0c5fea: Pull complete
-115059bab117: Pull complete
-22e01904dccc: Pulling fs layer
-a9106698e2b5: Pulling fs layer
-a8851c9149d0: Pulling fs layer
-11422d7ca1a4: Pulling fs layer
-206a9af29bad: Pulling fs layer
-023804b316e5: Pulling fs layer
-7fd1ebe418b5: Pull complete
-b11fcad29b50: Download complete
-22e01904dccc: Download complete
-44136fa355b3: Already exists
-f0400f4b55b0: Pull complete
+f0400f4b55b0: Pulling fs layer
+7fd1ebe418b5: Pulling fs layer
+d22c69a95cf4: Pulling fs layer
+2cfab517365c: Pulling fs layer
+f1b6bcd7648d: Download complete
 fb7603e47116: Download complete
 023804b316e5: Download complete
+22e01904dccc: Download complete
+a8de9fa05220: Download complete
+a8851c9149d0: Download complete
+86db7dae1346: Download complete
+a8de9fa05220: Download complete
+f882f159ba2c: Pull complete
+d22c69a95cf4: Download complete
+d22c69a95cf4: Download complete
+3d7229f68518: Download complete
+7fd1ebe418b5: Download complete
 11422d7ca1a4: Download complete
+7fd1ebe418b5: Download complete
+ae5d6c6b373f: Download complete
+2cfab517365c: Download complete
+6de2243f7511: Download complete
+2cfab517365c: Download complete
+a9106698e2b5: Download complete
+206a9af29bad: Download complete
+c8706a120d79: Download complete
+f0400f4b55b0: Download complete
+63a700fbe94d: Download complete
+f0400f4b55b0: Download complete
+b11fcad29b50: Download complete
+21c291b59dab: Download complete
+1aead86d619d: Download complete
+fb0b6b9da364: Download complete
+f7be8c0cae2a: Pull complete
+b470f3a22f61: Pull complete
+7b69c108b62c: Pull complete
+80dbe1e330b7: Pull complete
+d5eb197bd5a2: Pull complete
+2f8dc9fd16f0: Pull complete
+32d5597f3429: Pull complete
+1bfcfe3208d1: Pull complete
+e7e8db2397d8: Pull complete
+04c82ebe1a76: Pull complete
+2f95f9f41a30: Pull complete
+893f255e72fd: Pull complete
+22608d92fd8c: Pull complete
+115059bab117: Pull complete
+32b7ef0c5fea: Pull complete
+8cd5a74590e0: Pull complete
+5d1c897c38a0: Pull complete
+2c8930190164: Pull complete
+1bffb3326151: Pull complete
+ab15e57881e2: Pull complete
+34f00a9e4358: Pull complete
+ccb484805a69: Pull complete
+7fd1ebe418b5: Pull complete
+11422d7ca1a4: Pull complete
+e7576a5f038c: Pull complete
+f0400f4b55b0: Pull complete
+7a9de8db1ae4: Pull complete
+07e700c802b2: Pull complete
+319b3ac0bd0c: Pull complete
 489e9bd155fb: Pull complete
+716842ac9449: Pull complete
+3bae7096b644: Pull complete
 87005268df2e: Pull complete
+3006729b3e50: Pull complete
+03c1d40cdb55: Pull complete
+01a208a0daa9: Pull complete
+66ffac8f063e: Pull complete
+4f4fb700ef54: Pull complete
+b03f939add7f: Pull complete
+402bbcbdc983: Pull complete
 Digest: sha256:****
 Status: Downloaded newer image for public.ecr.aws/supabase/realtime:v2.147.1
 public.ecr.aws/supabase/realtime:v2.147.1
-206a9af29bad: Download complete
-716842ac9449: Pull complete
-a8851c9149d0: Download complete
-3006729b3e50: Pull complete
-402bbcbdc983: Pull complete
-11422d7ca1a4: Pull complete
-d22c69a95cf4: Pull complete
-2cfab517365c: Pull complete
-a8de9fa05220: Pull complete
-3d7229f68518: Pull complete
-21c291b59dab: Download complete
-1aead86d619d: Download complete
-86db7dae1346: Pull complete
-206a9af29bad: Pull complete
-22e01904dccc: Pull complete
-a9106698e2b5: Download complete
-6f529730c983: Pull complete
-f7be8c0cae2a: Pull complete
-5d1c897c38a0: Pull complete
-40cafbe11ed2: Pull complete
-07e700c802b2: Pull complete
-ae5d6c6b373f: Pull complete
-62e4715136ab: Pull complete
-03c1d40cdb55: Pull complete
-cf21426a3250: Pull complete
-6de2243f7511: Pull complete
-4f4fb700ef54: Pull complete
-a8851c9149d0: Pull complete
-258ab0d9d5b1: Pull complete
-c8706a120d79: Pull complete
-Digest: sha256:****
-Status: Downloaded newer image for public.ecr.aws/supabase/postgres-meta:v0.100.0
-public.ecr.aws/supabase/postgres-meta:v0.100.0
-b03f939add7f: Pull complete
 Digest: sha256:****
 Status: Downloaded newer image for public.ecr.aws/supabase/logflare:1.50.15
 public.ecr.aws/supabase/logflare:1.50.15
+ac451ca09be2: Pull complete
+301296535c3d: Pull complete
+b5546a5e966a: Pull complete
+9c9430dcdac8: Pull complete
+f59330250527: Pull complete
+a1ad30d8a0de: Pull complete
+Digest: sha256:****
+Status: Downloaded newer image for public.ecr.aws/supabase/postgres:17.11.0.006
+public.ecr.aws/supabase/postgres:17.11.0.006
+206a9af29bad: Pull complete
+22e01904dccc: Pull complete
+d22c69a95cf4: Pull complete
+2cfab517365c: Pull complete
+a8de9fa05220: Pull complete
+86db7dae1346: Pull complete
+3d7229f68518: Pull complete
+a8851c9149d0: Pull complete
+cf21426a3250: Pull complete
+62e4715136ab: Pull complete
+40cafbe11ed2: Pull complete
+258ab0d9d5b1: Pull complete
+a9106698e2b5: Pull complete
 720ffe7ad440: Pull complete
 bf455cdbbabe: Pull complete
-1aead86d619d: Pull complete
-b11fcad29b50: Pull complete
-fb0b6b9da364: Pull complete
-a9106698e2b5: Pull complete
+ae5d6c6b373f: Pull complete
 023804b316e5: Pull complete
 Digest: sha256:****
 Status: Downloaded newer image for public.ecr.aws/supabase/edge-runtime:v1.77.8
 public.ecr.aws/supabase/edge-runtime:v1.77.8
-f882f159ba2c: Pull complete
-80dbe1e330b7: Pull complete
-d5eb197bd5a2: Pull complete
-1bfcfe3208d1: Pull complete
-04c82ebe1a76: Pull complete
-32d5597f3429: Pull complete
-22608d92fd8c: Pull complete
-893f255e72fd: Pull complete
-8cd5a74590e0: Pull complete
-1bffb3326151: Pull complete
-2c8930190164: Pull complete
-ab15e57881e2: Pull complete
-34f00a9e4358: Pull complete
-ccb484805a69: Pull complete
-e7576a5f038c: Pull complete
-319b3ac0bd0c: Pull complete
-7a9de8db1ae4: Pull complete
-3bae7096b644: Pull complete
-66ffac8f063e: Pull complete
-ac451ca09be2: Pull complete
-b5546a5e966a: Pull complete
-01a208a0daa9: Pull complete
-301296535c3d: Pull complete
-9c9430dcdac8: Pull complete
-a1ad30d8a0de: Pull complete
-f59330250527: Pull complete
+6de2243f7511: Pull complete
+c8706a120d79: Pull complete
 Digest: sha256:****
-Status: Downloaded newer image for public.ecr.aws/supabase/postgres:17.11.0.006
-public.ecr.aws/supabase/postgres:17.11.0.006
-c667ff9502fa: Pull complete
+Status: Downloaded newer image for public.ecr.aws/supabase/postgres-meta:v0.100.0
+public.ecr.aws/supabase/postgres-meta:v0.100.0
+1aead86d619d: Pull complete
+b11fcad29b50: Pull complete
+fb0b6b9da364: Pull complete
 21c291b59dab: Pull complete
 Digest: sha256:****
 Status: Downloaded newer image for public.ecr.aws/supabase/studio:2026.10.19-sha-b375769
 public.ecr.aws/supabase/studio:2026.10.19-sha-b375769
-3ff3ea6b2983: Pull complete
-041cdd88dd6c: Pull complete
+c667ff9502fa: Pull complete
 f78b0d5104f0: Pull complete
+041cdd88dd6c: Pull complete
+3ff3ea6b2983: Pull complete
 Digest: sha256:****
 Status: Downloaded newer image for public.ecr.aws/supabase/storage-api:v1.84.19
 public.ecr.aws/supabase/storage-api:v1.84.19
@@ -481,14 +483,11 @@ docker buildx build --load --target dev --no-cache-filter dev -t chang-bbo-dev:l
 #1 transferring dockerfile: 1.80kB done
 #1 DONE 0.0s
 
-#2 [internal] load metadata for docker.io/library/node:24-alpine
-#2 ...
+#2 [auth] library/node:pull token for registry-1.docker.io
+#2 DONE 0.0s
 
-#3 [auth] library/node:pull token for registry-1.docker.io
-#3 DONE 0.0s
-
-#2 [internal] load metadata for docker.io/library/node:24-alpine
-#2 DONE 0.9s
+#3 [internal] load metadata for docker.io/library/node:24-alpine
+#3 DONE 0.7s
 
 #4 [internal] load .dockerignore
 #4 transferring context: 174B done
@@ -501,70 +500,71 @@ docker buildx build --load --target dev --no-cache-filter dev -t chang-bbo-dev:l
 #6 [base 1/2] FROM docker.io/library/node:24-alpine@sha256:****
 #6 resolve docker.io/library/node:24-alpine@sha256:**** 0.0s done
 #6 sha256:**** 442B / 442B 0.1s done
+#6 sha256:**** 0B / 1.26MB 0.2s
 #6 sha256:**** 1.26MB / 1.26MB 0.2s done
-#6 sha256:**** 0B / 3.85MB 0.2s
-#6 sha256:**** 0B / 57.63MB 0.2s
+#6 sha256:**** 41.94MB / 57.63MB 0.3s
 #6 sha256:**** 3.85MB / 3.85MB 0.2s done
-#6 sha256:**** 31.46MB / 57.63MB 0.3s
 #6 extracting sha256:****
-#6 sha256:**** 57.63MB / 57.63MB 0.4s done
+#6 sha256:**** 57.63MB / 57.63MB 0.5s
 #6 extracting sha256:**** 0.1s done
+#6 sha256:**** 57.63MB / 57.63MB 0.7s done
 #6 extracting sha256:****
 #6 extracting sha256:**** 0.7s done
-#6 DONE 1.1s
+#6 DONE 1.3s
 
 #6 [base 1/2] FROM docker.io/library/node:24-alpine@sha256:****
 #6 extracting sha256:**** 0.0s done
 #6 extracting sha256:**** done
-#6 DONE 1.1s
+#6 DONE 1.4s
 
 #7 [base 2/2] WORKDIR /app
-#7 DONE 0.1s
+#7 DONE 1.0s
 
 #8 [deps 1/2] COPY package.json package-lock.json ./
 #8 DONE 0.0s
 
 #9 [deps 2/2] RUN --mount=type=cache,target=/root/.npm     npm ci --ignore-scripts --prefer-offline --fetch-retries=5 --fetch-retry-mintimeout=5000
-#9 4.408 npm warn deprecated eslint@9.39.5: This version is no longer supported. Please see https://eslint.org/version-support for other options.
-#9 7.651 
-#9 7.651 added 363 packages, and audited 370 packages in 7s
-#9 7.651 
-#9 7.651 148 packages are looking for funding
-#9 7.651   run `npm fund` for details
-#9 7.675 
-#9 7.675 4 vulnerabilities (1 moderate, 2 high, 1 critical)
-#9 7.675 
-#9 7.675 To address issues that do not require attention, run:
-#9 7.675   npm audit fix
-#9 7.675 
-#9 7.675 To address all issues (including breaking changes), run:
-#9 7.675   npm audit fix --force
-#9 7.675 
-#9 7.675 Run `npm audit` for details.
-#9 7.677 npm notice
-#9 7.677 npm notice New major version of npm available! 11.21.3 -> 12.2.3
-#9 7.677 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
-#9 7.677 npm notice To update run: npm install -g npm@12.2.3
-#9 7.677 npm notice
-#9 DONE 10.0s
+#9 3.894 npm warn deprecated eslint@9.39.5: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+#9 7.145 
+#9 7.145 added 363 packages, and audited 370 packages in 7s
+#9 7.145 
+#9 7.146 148 packages are looking for funding
+#9 7.146   run `npm fund` for details
+#9 7.168 
+#9 7.168 4 vulnerabilities (1 moderate, 2 high, 1 critical)
+#9 7.168 
+#9 7.168 To address issues that do not require attention, run:
+#9 7.168   npm audit fix
+#9 7.168 
+#9 7.168 To address all issues (including breaking changes), run:
+#9 7.168   npm audit fix --force
+#9 7.168 
+#9 7.168 Run `npm audit` for details.
+#9 7.169 npm notice
+#9 7.169 npm notice New major version of npm available! 11.21.3 -> 12.2.3
+#9 7.169 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#9 7.169 npm notice To update run: npm install -g npm@12.2.3
+#9 7.169 npm notice
+#9 DONE 11.5s
 
 #10 [dev 1/2] COPY --from=deps /app/node_modules ./node_modules
-#10 DONE 2.9s
+#10 DONE 6.0s
 
 #11 [dev 2/2] COPY . .
-#11 DONE 0.1s
+#11 DONE 0.2s
 
 #12 exporting to image
 #12 exporting layers
-#12 exporting layers 15.8s done
+#12 exporting layers 13.9s done
+#12 exporting manifest sha256:****
 #12 exporting manifest sha256:**** done
 #12 exporting config sha256:**** done
 #12 exporting attestation manifest sha256:**** done
 #12 exporting manifest list sha256:**** done
 #12 naming to docker.io/library/chang-bbo-dev:latest done
 #12 unpacking to docker.io/library/chang-bbo-dev:latest
-#12 unpacking to docker.io/library/chang-bbo-dev:latest 3.0s done
-#12 DONE 18.8s
+#12 unpacking to docker.io/library/chang-bbo-dev:latest 3.6s done
+#12 DONE 17.5s
 docker compose --env-file .env.local --profile dev up -d --force-recreate --no-build
  Network chang-bbo_default Creating 
  Network chang-bbo_default Created 

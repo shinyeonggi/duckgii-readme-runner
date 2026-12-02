@@ -1,0 +1,30 @@
+name: cpp-render
+on:
+  push:
+    paths: ['.github/workflows/cpp-render.yml', 'scripts/cpp/render/**']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: render
+        run: |
+          cd scripts/cpp/render
+          npm install --no-audit --no-fund
+          npx playwright install chromium
+          OUT_ROOT=$GITHUB_WORKSPACE/out/cpp ASSET_ROOT=$GITHUB_WORKSPACE/assets node render.mjs manifest.json
+      - name: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/CPP assets/Design-Pattern assets/Word_test assets/advent-of-code-2024
+          git commit -q -m "cpp 그룹 실행 화면 이미지 갱신" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((RANDOM % 10 + 3)); done
+          exit 1

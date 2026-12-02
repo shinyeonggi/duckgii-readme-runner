@@ -9,18 +9,18 @@ concurrency: { group: ops, cancel-in-progress: true }
 jobs:
   inception:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - name: playwright
         run: |
+          sudo apt-get install -y -qq fonts-noto-cjk >/dev/null 2>&1 || true
           cd scripts/ops && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium >/dev/null 2>&1
       - name: inception
         run: |
           source scripts/common.sh
-          O=$GITHUB_WORKSPACE/out/inception; mkdir -p $O
+          O=$GITHUB_WORKSPACE/out/inception; rm -rf $O; mkdir -p $O
           PW=$GITHUB_WORKSPACE/scripts/ops/pw.mjs
-          # CI 전용 준비: 호스트 데이터 경로 권한, 도메인
           sudo mkdir -p /home/yeoshin && sudo chown $USER /home/yeoshin
           echo '127.0.0.1 yeoshin.42.fr' | sudo tee -a /etc/hosts >/dev/null
           cd ~
@@ -49,22 +49,74 @@ jobs:
           EOF
           sed -i 's/^ *//' ~/inception/srcs/.env
           shot $O/02-env.txt ~/inception 'cat srcs/.env'
-          # Debian 11(bullseye) 보안 업데이트 패키지가 archive.debian.org로 옮겨져 apt-get이 404로 실패한다.
-          # 각 Dockerfile의 FROM 바로 아래에 저장소 주소를 바꾸는 한 줄을 넣는다.
-          shot $O/02b-patch.txt ~/inception 'for f in srcs/requirements/*/Dockerfile; do sed -i "/^FROM debian:bullseye/a RUN sed -i \"s|deb.debian.org/debian-security|archive.debian.org/debian-security|\" /etc/apt/sources.list" $f; done && git diff --stat && git diff srcs/requirements/nginx/Dockerfile'
-          shot $O/03-make.txt ~/inception 'make'
-          for i in $(seq 1 72); do curl -ks -o /dev/null -w '%{http_code}' https://yeoshin.42.fr/ | grep -q 200 && break; sleep 5; done
+          # 문제 1: Debian 11 보안 업데이트 패키지가 archive.debian.org로 옮겨져 apt-get이 404
+          shot $O/03-fail-apt.txt ~/inception 'docker build -t nginx-test srcs/requirements/nginx 2>&1 | grep -E "404|E: Unable|ERROR|failed to solve" | head -n 6'
+          shot $O/04-patch-apt.txt ~/inception 'for f in srcs/requirements/*/Dockerfile; do sed -i "/^FROM debian:bullseye/a RUN sed -i \"s|deb.debian.org/debian-security|archive.debian.org/debian-security|\" /etc/apt/sources.list" $f; done && git diff srcs/requirements/nginx/Dockerfile'
+          # 문제 2: 최신 wp-cli는 한국어판 zip을 풀 때 PHP zip 확장이 필요
+          docker build -q -t wp-nozip srcs/requirements/wordpress >/dev/null 2>&1 || true
+          shot $O/05-fail-zip.txt ~/inception 'docker run --rm --entrypoint sh wp-nozip -c "cd /tmp && wp core download --locale=ko_KR --allow-root" 2>&1 | tail -n 3'
+          shot $O/06-patch-zip.txt ~/inception 'sed -i "/archive.debian.org/a RUN apt-get update && apt-get install -y php7.4-zip" srcs/requirements/wordpress/Dockerfile && git diff srcs/requirements/wordpress/Dockerfile'
+          shot $O/07-make.txt ~/inception 'make'
+          for i in $(seq 1 90); do curl -ks -o /dev/null -w '%{http_code}' https://yeoshin.42.fr/ | grep -q 200 && break; sleep 5; done
           sleep 5
-          shot $O/04-ps.txt ~/inception 'docker ps --format "table {{.Names}}\t{{.Image}}\t{{.Status}}\t{{.Ports}}"'
-          shot $O/05-logs.txt ~/inception 'docker logs wordpress 2>&1 | tail -n 15'
-          shot $O/06-volume.txt ~/inception 'docker volume ls && ls /home/yeoshin/data/wordpress | head -n 12'
-          shot $O/07-curl.txt ~/inception 'curl -kI https://yeoshin.42.fr'
-          shot $O/08-tls.txt ~/inception 'echo | openssl s_client -connect yeoshin.42.fr:443 -tls1_2 2>/dev/null | grep -E "Protocol|Cipher is"; echo | openssl s_client -connect yeoshin.42.fr:443 -tls1_3 2>/dev/null | grep -E "Protocol|Cipher is"; echo "--- TLS 1.1 시도 ---"; echo | openssl s_client -connect yeoshin.42.fr:443 -tls1_1 2>&1 | grep -iE "alert|error|no protocols" | head -n 3'
-          shot $O/09-http80.txt ~/inception 'curl -sS -m 5 http://yeoshin.42.fr || true'
-          node $PW https://yeoshin.42.fr/ $O/10-home.png || true
-          node $PW login https://yeoshin.42.fr/wp-login.php wpcli change-me-admin $O/11-login.png $O/12-dashboard.png || true
-          bash $GITHUB_WORKSPACE/scripts/ops/extra.sh $O
-          shot $O/16-restart.txt ~/inception 'make clean && make && sleep 25 && docker ps --format "{{.Names}}: {{.Status}}" && curl -ks https://yeoshin.42.fr/ | grep -o "<title>[^<]*</title>"'
-          shot $O/17-fclean.txt ~/inception 'make fclean'
-      - run: source scripts/common.sh && commit_out
+          shot $O/08-ps.txt ~/inception 'docker ps --format "table {{.Names}}\t{{.Image}}\t{{.Status}}\t{{.Ports}}"'
+          shot $O/09-logs.txt ~/inception 'docker logs wordpress 2>&1 | tail -n 12'
+          shot $O/10-volume.txt ~/inception 'docker volume ls && ls /home/yeoshin/data/wordpress | head -n 12'
+          shot $O/11-curl.txt ~/inception 'curl -skI https://yeoshin.42.fr'
+          shot $O/12-tls.txt ~/inception 'echo | openssl s_client -connect yeoshin.42.fr:443 -tls1_2 2>/dev/null | grep -E "^New|Protocol  :"; echo | openssl s_client -connect yeoshin.42.fr:443 -tls1_3 2>/dev/null | grep -E "^New|Protocol  :"; echo "--- TLS 1.1 시도 ---"; echo | openssl s_client -connect yeoshin.42.fr:443 -tls1_1 2>&1 | grep -iE "no protocols" | head -n 1'
+          shot $O/13-http80.txt ~/inception 'curl -sS -m 5 http://yeoshin.42.fr || true'
+          node $PW https://yeoshin.42.fr/ $O/20-home.png || true
+          node $PW 'https://yeoshin.42.fr/?p=1' $O/21-post.png || true
+          node $PW login https://yeoshin.42.fr/wp-login.php wpcli change-me-admin $O/22-login.png $O/23-dashboard.png || true
+          node $PW login-goto https://yeoshin.42.fr/wp-login.php wpcli change-me-admin https://yeoshin.42.fr/wp-admin/edit.php $O/24-admin-posts.png || true
+          node $PW login-goto https://yeoshin.42.fr/wp-login.php wpcli change-me-admin https://yeoshin.42.fr/wp-admin/users.php $O/25-admin-users.png || true
+          shot $O/14-restart.txt ~/inception 'make clean && make > /dev/null 2>&1 && sleep 25 && docker ps --format "{{.Names}}: {{.Status}}" && curl -ks https://yeoshin.42.fr/ | grep -o "<title>[^<]*</title>"'
+          shot $O/15-fclean.txt ~/inception 'make fclean'
+      - name: render
+        if: always()
+        run: |
+          A=$GITHUB_WORKSPACE/assets/inception; mkdir -p $A
+          for f in out/inception/*.txt; do n=$(basename $f .txt); node scripts/ops/term.mjs $f $A/$n.png inception 28 || true; done
+          cp out/inception/*.png $A/ 2>/dev/null || true
+          ls $A
+      - run: git add assets && source scripts/common.sh && commit_out
+        if: always()
+  assets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: playwright
+        run: |
+          sudo apt-get install -y -qq fonts-noto-cjk >/dev/null 2>&1 || true
+          cd scripts/ops && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium >/dev/null 2>&1
+      - name: blog and news
+        run: |
+          B=assets/duckgii.github.io; N=assets/news-scraper-bot; mkdir -p $B $N
+          R() { node scripts/ops/term.mjs "$1" "$2" "$3" "${4:-26}" || true; }
+          R out/blog/01-clone.txt $B/01-clone.png duckgii.github.io
+          R out/blog/02-ruby.txt $B/02-ruby.png duckgii.github.io
+          R out/blog/03-bundle.txt $B/03-bundle.png duckgii.github.io
+          R out/blog/04-build.txt $B/04-build.png duckgii.github.io
+          R out/blog/05-serve.txt $B/05-serve.png duckgii.github.io
+          R out/blog/09-newpost.txt $B/08-post-file.png duckgii.github.io
+          cp out/blog/06-local-home.png $B/06-local-home.png; cp out/blog/07-local-post.png $B/07-local-post.png; cp out/blog/08-local-tags.png $B/09-local-tags.png
+          node scripts/ops/pub.mjs blog $B || true
+          R out/news/01-clone.txt $N/01-clone.png news-scraper-bot
+          R out/news/02-python.txt $N/02-venv.png news-scraper-bot
+          R out/news/03-pip.txt $N/03-pip.png news-scraper-bot 24
+          # 출력 순서 정리: run.py가 찍는 안내 줄이 버퍼 때문에 뒤로 밀려 있어 앞으로 옮긴다
+          python3 - <<'PY'
+          p='out/news/04-nokey.txt'; L=open(p).read().split('\n')
+          k=[i for i,l in enumerate(L) if l.startswith('▶')]
+          if k: L.insert(1, L.pop(k[0]))
+          open('/tmp/04.txt','w').write('\n'.join(L))
+          L=open('out/news/05-envfile.txt').read().split('\n'); L[0]='\x1b[1;32m$\x1b[0m cat .env'
+          open('/tmp/05.txt','w').write('\n'.join(L))
+          PY
+          R /tmp/04.txt $N/04-nokey.png news-scraper-bot
+          R /tmp/05.txt $N/05-envfile.png news-scraper-bot
+          node scripts/ops/pub.mjs news $N || true
+          ls $B $N
+      - run: git add assets && source scripts/common.sh && commit_out
         if: always()

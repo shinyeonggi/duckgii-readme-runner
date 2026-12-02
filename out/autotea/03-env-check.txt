@@ -1,5 +1,5 @@
 [1;32m$[0m grep -E '^(JWT_SECRET|GOOGLE_CLIENT_ID|CORS_ALLOWED_ORIGINS|FRONTEND_PORT)=' infra/.env | sed -E 's/^(JWT_SECRET=.{6}).*/\1...(생략)/'
-JWT_SECRET=/dq+eh...(생략)
+JWT_SECRET=JmDLfl...(생략)
 GOOGLE_CLIENT_ID=1234567890-example.apps.googleusercontent.com
 CORS_ALLOWED_ORIGINS=http://localhost:5174
 FRONTEND_PORT=5174

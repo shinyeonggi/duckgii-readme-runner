@@ -8,8 +8,8 @@ docker compose -f infra/docker-compose.yml down
  Container autotea-v2-backend-1 Stopped 
  Container autotea-v2-backend-1 Removing 
  Container autotea-v2-backend-1 Removed 
- Container autotea-v2-python-engine-1 Stopping 
  Container autotea-v2-db-1 Stopping 
+ Container autotea-v2-python-engine-1 Stopping 
  Container autotea-v2-db-1 Stopped 
  Container autotea-v2-db-1 Removing 
  Container autotea-v2-db-1 Removed 

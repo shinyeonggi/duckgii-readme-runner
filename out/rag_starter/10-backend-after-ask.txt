@@ -6,8 +6,8 @@
 [33mPress CTRL+C to quit[0m
  * Restarting with stat
  * Debugger is active!
- * Debugger PIN: 994-870-716
-127.0.0.1 - - [02/Dec/2026 18:16:41] "POST /api/chat HTTP/1.1" 200 -
+ * Debugger PIN: 980-797-804
+127.0.0.1 - - [02/Dec/2026 18:31:08] "POST /api/chat HTTP/1.1" 200 -
 Debugging middleware caught exception in streamed response at a point where response headers were already sent.
 Traceback (most recent call last):
   File "/home/runner/rag_starter/.venv/lib/python3.11/site-packages/werkzeug/wsgi.py", line 272, in __next__
@@ -39,4 +39,37 @@ Traceback (most recent call last):
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/runner/rag_starter/.venv/lib/python3.11/site-packages/anthropic/_base_client.py", line 1353, in _request
     raise self._make_status_error_from_response(response) from None
-anthropic.AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdMfR4wXEuKGEeJ3Z5aG'}
+anthropic.AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdNmL9Yq6uqSh8n5bSr4'}
+127.0.0.1 - - [02/Dec/2026 18:31:30] "POST /api/chat HTTP/1.1" 200 -
+Debugging middleware caught exception in streamed response at a point where response headers were already sent.
+Traceback (most recent call last):
+  File "/home/runner/rag_starter/.venv/lib/python3.11/site-packages/werkzeug/wsgi.py", line 272, in __next__
+    return self._next()
+           ^^^^^^^^^^^^
+  File "/home/runner/rag_starter/.venv/lib/python3.11/site-packages/werkzeug/wrappers/response.py", line 32, in _iter_encoded
+    for item in iterable:
+  File "/home/runner/rag_starter/.venv/lib/python3.11/site-packages/flask/helpers.py", line 132, in generator
+    yield from gen
+  File "/home/runner/rag_starter/backend/app.py", line 38, in generate
+    for event in run_agent(user_message, client):
+  File "/home/runner/rag_starter/agent.py", line 388, in run
+    tier, ru = classify(question, client)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/rag_starter/agent.py", line 252, in classify
+    resp = client.messages.create(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/rag_starter/.venv/lib/python3.11/site-packages/anthropic/_utils/_utils.py", line 294, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/rag_starter/.venv/lib/python3.11/site-packages/anthropic/resources/messages/messages.py", line 1270, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/home/runner/rag_starter/.venv/lib/python3.11/site-packages/anthropic/_base_client.py", line 1699, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/rag_starter/.venv/lib/python3.11/site-packages/anthropic/_base_client.py", line 1250, in request
+    return self._request(cast_to, options, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/rag_starter/.venv/lib/python3.11/site-packages/anthropic/_base_client.py", line 1353, in _request
+    raise self._make_status_error_from_response(response) from None
+anthropic.AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdNnyYrzmhEbJ5vzgQNL'}

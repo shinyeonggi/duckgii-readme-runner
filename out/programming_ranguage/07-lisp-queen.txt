@@ -1,0 +1,111 @@
+[1;32m$[0m sbcl --script hw4a.lisp
+
+; file: /home/runner/programming_ranguage/sbj3/hw4a.lisp
+; in: SETQ QUEEN
+;     (SETQ QUEEN 'NIL)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::QUEEN
+; 
+; compilation unit finished
+;   Undefined variable:
+;     QUEEN
+;   caught 1 WARNING condition
+
+; file: /home/runner/programming_ranguage/sbj3/hw4a.lisp
+; in: DEFUN NQUEEN
+;     (- PRE_I APPEND_I)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::APPEND_I
+
+;     (> APPEND_I 0)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::APPEND_I
+
+;     (SETQ APPEND_I (LENGTH LST))
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::APPEND_I
+
+;     (= COMP_I COMP_J)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::COMP_I
+
+;     (SETQ COMP_I (ABS (- PRE_I APPEND_I)))
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::COMP_I
+
+;     (= COMP_I COMP_J)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::COMP_J
+
+;     (SETQ COMP_J (ABS (- PRE_J APPEND_J)))
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::COMP_J
+
+;     (SETQ FLAG 1)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::FLAG
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::FLAG
+
+;     (SETQ FLAG 0)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::FLAG
+
+; 
+; caught WARNING:
+;   1 more use of undefined variable FLAG
+
+
+; file: /home/runner/programming_ranguage/sbj3/hw4a.lisp
+; in: DEFUN NQUEEN
+;     (SETQ PRE_I (+ PRE_I 1))
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::PRE_I
+
+;     (- PRE_I APPEND_I)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::PRE_I
+
+;     (SETQ PRE_I 0)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::PRE_I
+
+; 
+; caught WARNING:
+;   1 more use of undefined variable PRE_I
+
+
+; file: /home/runner/programming_ranguage/sbj3/hw4a.lisp
+; in: DEFUN NQUEEN
+;     (NQUEEN RETLIST)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::RETLIST
+
+;     (SETQ RETLIST (APPEND LST (LIST APPEND_J)))
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::RETLIST
+; 
+; compilation unit finished
+;   Undefined variables:
+;     APPEND_I COMP_I COMP_J FLAG PRE_I RETLIST
+;   caught 17 WARNING conditions
+
+NQueen size = 4
+2 4 1 3 
+3 1 4 2 

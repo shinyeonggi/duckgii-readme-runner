@@ -1,0 +1,31 @@
+[1;32m$[0m head -n 30 test.c
+#include <stdio.h>
+
+#define a 3123
+
+struct t_list;
+
+struct k_list {
+	int aa;
+};
+
+union Data {
+    int    i;
+    float  f;
+    char   str[20];
+};
+/*
+int aa;
+int bb;
+int cccc;
+*/
+
+typedef struct t_list {
+	int aa;
+} s_list;
+
+typedef enum Point {
+	RED
+} Point;
+
+typedef union qwe qwe;

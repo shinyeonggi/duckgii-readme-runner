@@ -1,0 +1,174 @@
+[1;32m$[0m sbcl --script hw4b.lisp
+
+; file: /home/runner/programming_ranguage/sbj3/hw4b.lisp
+; in: SETQ TC1
+;     (SETQ TC1 (LIST 11 33 23 45 13 25 8 135))
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::TC1
+; 
+; compilation unit finished
+;   Undefined variable:
+;     TC1
+;   caught 1 WARNING condition
+
+; file: /home/runner/programming_ranguage/sbj3/hw4b.lisp
+; in: SETQ TC2
+;     (SETQ TC2 (LIST 83 72 65 54 47 33 29 11))
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::TC2
+; 
+; compilation unit finished
+;   Undefined variable:
+;     TC2
+;   caught 1 WARNING condition
+
+; file: /home/runner/programming_ranguage/sbj3/hw4b.lisp
+; in: DEFUN INSERTSORT
+;     (SETQ FLAG 1)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::FLAG
+
+;     (= FLAG 0)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::FLAG
+
+;     (SETQ FLAG 0)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::FLAG
+
+; 
+; caught WARNING:
+;   1 more use of undefined variable FLAG
+
+
+; file: /home/runner/programming_ranguage/sbj3/hw4b.lisp
+; in: DEFUN INSERTSORT
+;     (LIST LSTNUM)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::LSTNUM
+
+;     (< LSTNUM TARGET)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::LSTNUM
+
+;     (SETQ LSTNUM (CAR TMPLIST))
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::LSTNUM
+
+; 
+; caught WARNING:
+;   2 more uses of undefined variable LSTNUM
+
+
+; file: /home/runner/programming_ranguage/sbj3/hw4b.lisp
+; in: DEFUN INSERTSORT
+;     (APPEND RETLIST (LIST LSTNUM))
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::RETLIST
+
+;     (SETQ RETLIST (APPEND RETLIST (LIST LSTNUM)))
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::RETLIST
+
+;     (SETQ RETLIST 'NIL)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::RETLIST
+
+; 
+; caught WARNING:
+;   8 more uses of undefined variable RETLIST
+
+
+; file: /home/runner/programming_ranguage/sbj3/hw4b.lisp
+; in: DEFUN INSERTSORT
+;     (LIST TARGET LSTNUM)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::TARGET
+
+;     (< LSTNUM TARGET)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::TARGET
+
+;     (SETQ TARGET (CAR TMPLIST))
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::TARGET
+
+;     (CDR TMPLIST)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::TMPLIST
+
+;     (SETQ TMPLIST (CDR TMPLIST))
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::TMPLIST
+
+;     (SETQ TMPLIST LST)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::TMPLIST
+
+; 
+; caught WARNING:
+;   8 more uses of undefined variable TMPLIST
+; 
+; compilation unit finished
+;   Undefined variables:
+;     FLAG LSTNUM RETLIST TARGET TMPLIST
+;   caught 19 WARNING conditions
+
+Insertsort
+
+TC1 : (11 33 23 45 13 25 8 135)
+
+step 1 : (11 33 23 45 13 25 8 135)
+step 2 : (11 23 33 45 13 25 8 135)
+step 3 : (11 23 33 45 13 25 8 135)
+step 4 : (11 13 23 33 45 25 8 135)
+step 5 : (11 13 23 25 33 45 8 135)
+step 6 : (8 11 13 23 25 33 45 135)
+step 7 : (8 11 13 23 25 33 45 135)
+
+finish : (8 11 13 23 25 33 45 135)
+
+; file: /home/runner/programming_ranguage/sbj3/hw4b.lisp
+; in: SETQ RETLIST
+;     (SETQ RETLIST 'NIL)
+; 
+; caught WARNING:
+;   undefined variable: COMMON-LISP-USER::RETLIST
+; 
+; compilation unit finished
+;   Undefined variable:
+;     RETLIST
+;   caught 1 WARNING condition
+
+
+
+TC2 : (83 72 65 54 47 33 29 11)
+
+step 1 : (72 83 65 54 47 33 29 11)
+step 2 : (65 72 83 54 47 33 29 11)
+step 3 : (54 65 72 83 47 33 29 11)
+step 4 : (47 54 65 72 83 33 29 11)
+step 5 : (33 47 54 65 72 83 29 11)
+step 6 : (29 33 47 54 65 72 83 11)
+step 7 : (11 29 33 47 54 65 72 83)
+
+finish : (11 29 33 47 54 65 72 83)
+
+

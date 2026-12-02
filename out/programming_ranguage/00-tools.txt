@@ -1,0 +1,5 @@
+[1;32m$[0m flex --version; bison --version | head -1; sbcl --version; swipl --version
+flex 2.6.4
+bison (GNU Bison) 3.8.2
+SBCL 2.6.0.debian
+SWI-Prolog version 9.2.9 for x86_64-linux

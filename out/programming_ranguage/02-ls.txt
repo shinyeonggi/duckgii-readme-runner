@@ -1,0 +1,18 @@
+[1;32m$[0m ls sbj2 sbj3 hw6
+hw6:
+Readme.md
+hw5a.pl
+hw5b.pl
+
+sbj2:
+Makefile
+hw3.l
+hw3.pdf
+hw3.tex
+hw3.y
+test.c
+
+sbj3:
+hw4.tex
+hw4a.lisp
+hw4b.lisp

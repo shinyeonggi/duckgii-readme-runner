@@ -1,0 +1,20 @@
+[1;32m$[0m swipl -s hw5a.pl
+Welcome to SWI-Prolog (threaded, 64 bits, version 9.2.9)
+SWI-Prolog comes with ABSOLUTELY NO WARRANTY. This is free software.
+Please run ?- license. for legal details.
+
+For online help and background, visit https://www.swi-prolog.org
+For built-in help, use ?- help(Topic). or ?- apropos(Word).
+
+sorting([11, 33, 23, 45, 13, 25, 8, 135], X).
+?- sorting([11, 33, 23, 45, 13, 25, 8, 135?- sorting([11, 33, 23, 45, 13, 25, 8, 135]?- sorting([11, 33, 23, 45, 13, 25, 8, 135], X?- sorting([11, 33, 23, 45, 13, 25, 8, 135], X)?- sorting([11, 33, 23, 45, 13, 25, 8, 135], X).
+X = [11,33].
+X = [11,23,33].
+X = [11,23,33,45].
+X = [11,13,23,33,45].
+X = [11,13,23,25,33,45].
+X = [8,11,13,23,25,33,45].
+X = [8,11,13,23,25,33,45,135].
+X = [8, 11, 13, 23, 25, 33, 45, 135].
+
+?- halt.

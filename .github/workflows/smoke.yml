@@ -22,3 +22,4 @@ jobs:
           DISPLAY=:99 import -window root out/smoke/x11.png
           ls -la out/smoke
           commit_out
+# rerun 1

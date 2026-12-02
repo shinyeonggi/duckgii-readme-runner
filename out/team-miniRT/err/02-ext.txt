@@ -1,2 +1,2 @@
 [1;32m$[0m timeout 10 ./miniRT scenes/scene.txt
-timeout: failed to execute process: No such file or directory (os error 2)
+miniRT: scenes/scene.txt: Is not valid file extention

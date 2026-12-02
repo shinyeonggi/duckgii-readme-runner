@@ -6,18 +6,5 @@ mandatory/ray/phong_light.c: In function ‘phong_lighting’:
 mandatory/ray/phong_light.c:19:26: warning: variable ‘l’ set but not used [-Wunused-but-set-variable]
    19 |         t_light         *l;
       |                          ^
-mandatory/main.c: In function ‘main’:
-mandatory/main.c:43:38: error: passing argument 2 of ‘mlx_key_hook’ from incompatible pointer type [-Wincompatible-pointer-types]
-   43 |         mlx_key_hook(data->vars.win, key_hook, &data->vars);
-      |                                      ^~~~~~~~
-      |                                      |
-      |                                      int (*)(int,  t_vars *) {aka int (*)(int,  struct s_vars *)}
-In file included from mandatory/include/rt_parser.h:20,
-                 from mandatory/include/minirt.h:16,
-                 from mandatory/main.c:13:
-mlx_linux/mlx.h:85:44: note: expected ‘int (*)(int,  void *)’ but argument is of type ‘int (*)(int,  t_vars *)’ {aka ‘int (*)(int,  struct s_vars *)’}
-   85 | int     mlx_key_hook (void *win_ptr, int (*funct_ptr)(int keycode,void *param), void *param);
-      |                                      ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-mandatory/include/minirt.h:23:17: note: ‘key_hook’ declared here
-   23 | int             key_hook(int keycode, t_vars *vars);
-      |                 ^~~~~~~~
+-rwxr-xr-x 1 runner runner 132368 Dec  2 19:05 miniRT
+-rwxr-xr-x 1 runner runner 132624 Dec  2 19:05 miniRT_bonus

@@ -1,2 +1,2 @@
 [1;32m$[0m timeout 10 ./miniRT nothing.rt
-timeout: failed to execute process: No such file or directory (os error 2)
+miniRT: nothing.rt: No such file or directory

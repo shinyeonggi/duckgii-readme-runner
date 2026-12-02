@@ -2,4 +2,4 @@
 A 0.2 255,255,255
 L -10,10,-10 0.7 255,255,255
 sp 0,0,10 10 255,0,0
-timeout: failed to execute process: No such file or directory (os error 2)
+miniRT: camera: Camera data is required

@@ -3,4 +3,4 @@ A 0.2 255,255,255
 A 0.3 255,255,255
 C 0,0,-20 0,0,1 70
 L -10,10,-10 0.7 255,255,255
-timeout: failed to execute process: No such file or directory (os error 2)
+miniRT: ambient light: Resource temporarily unavailable

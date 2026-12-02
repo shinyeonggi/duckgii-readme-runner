@@ -10,18 +10,3 @@ bonus_file/ray/phong_light_bonus.c: In function ‘phong_lighting’:
 bonus_file/ray/phong_light_bonus.c:19:26: warning: variable ‘l’ set but not used [-Wunused-but-set-variable]
    19 |         t_light         *l;
       |                          ^
-bonus_file/main_bonus.c: In function ‘main’:
-bonus_file/main_bonus.c:85:38: error: passing argument 2 of ‘mlx_key_hook’ from incompatible pointer type [-Wincompatible-pointer-types]
-   85 |         mlx_key_hook(data->vars.win, key_hook, &data->vars);
-      |                                      ^~~~~~~~
-      |                                      |
-      |                                      int (*)(int,  t_vars *) {aka int (*)(int,  struct s_vars *)}
-In file included from bonus_file/include/rt_parser_bonus.h:20,
-                 from bonus_file/include/minirt_bonus.h:17,
-                 from bonus_file/main_bonus.c:13:
-mlx_linux/mlx.h:85:44: note: expected ‘int (*)(int,  void *)’ but argument is of type ‘int (*)(int,  t_vars *)’ {aka ‘int (*)(int,  struct s_vars *)’}
-   85 | int     mlx_key_hook (void *win_ptr, int (*funct_ptr)(int keycode,void *param), void *param);
-      |                                      ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-bonus_file/include/minirt_bonus.h:24:17: note: ‘key_hook’ declared here
-   24 | int             key_hook(int keycode, t_vars *vars);
-      |                 ^~~~~~~~

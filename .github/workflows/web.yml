@@ -39,8 +39,9 @@ jobs:
           echo "demo user id=$UID_"
           (cd /tmp/pw && node autotea.mjs $O ${UID_:-1}) > $O/19-shots-log.txt 2>&1 || true
           cd $GITHUB_WORKSPACE
-          shot $O/09-logs.txt ~/autotea-v2 "docker compose -f infra/docker-compose.yml logs backend --tail 15 --no-log-prefix"
+          shot $O/09-logs.txt ~/autotea-v2 "docker compose -f infra/docker-compose.yml logs backend --no-log-prefix | grep -E 'Started|Tomcat started|Flyway|Successfully applied' | tail -8"
           shot $O/10-clean.txt ~/autotea-v2 "make clean"
+          sed -i -E 's/(security password: ).*/\1****/' $O/*.txt
           commit_out
   chang:
     runs-on: ubuntu-latest
@@ -69,4 +70,7 @@ jobs:
           (cd /tmp/pw && node chang.mjs $O) > $O/09-shots-log.txt 2>&1 || true
           shot $O/21-stop.txt ~/chang-bbo "make stop"
           shot $O/22-fclean.txt ~/chang-bbo "make fclean 2>&1 | tail -8"
+          # supabase start가 출력하는 로컬 키는 가린다(푸시 보호에도 걸림)
+          sed -i -E 's/(sb_(secret|publishable)_)[A-Za-z0-9_-]+/\1****/g; s/eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+/eyJ****/g; s/\b[0-9a-fA-F]{32,}\b/****/g' $O/*.txt
+          sed -i -E 's/^(.*(Secret|Key|key|secret)[^:│|]*[:│|][[:space:]]*).{8,}$/\1****/' $O/*.txt
           commit_out
